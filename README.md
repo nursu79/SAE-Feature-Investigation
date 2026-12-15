@@ -1,19 +1,21 @@
 # SAE Feature Investigation in GPT-2 Small
 
-Investigating two distinct Sparse Autoencoder (SAE) latents in **GPT-2 Small** (`gpt2-small`, `gpt2-small-res-jb`, `blocks.8.hook_resid_pre`) to test whether each latent encodes a generalizable language distinction and causally influences next-token predictions under controlled, reconstruction-error-preserving interventions.
+Investigating two distinct Sparse Autoencoder (SAE) latents in **GPT-2 Small** (`gpt2-small`, `gpt2-small-res-jb`, `blocks.8.hook_resid_pre`) to evaluate whether each latent encodes a generalizable language distinction and causally influences next-token predictions under controlled, reconstruction-error-preserving interventions.
 
 ## Investigated Features
-1. **`negation_polarity`** (Option 1): Affirmative vs. negated claims (`" Yes"` vs. `" No"`), tested across explicit `"not"`/`"n't"`, Dev lexical/semantic confounds, and unseen `"never"`/`"no longer"`/`"failed to"`/`"without"`/`"refused to"` constructions (`Test Family B`).
-2. **`past_vs_present`** (Option 4): Past vs. present temporal framing (`" was"` vs. `" is"`), tested across Dev temporal cues, Dev confounds, and unseen historical dates/irregular past verbs (`Test Family B`).
+1. **`negation_polarity`** (Option 1): Affirmative vs. negated claims (`" Yes"` vs. `" No"`), tested across explicit `"not"`/`"n't"`, Dev lexical/semantic confounds (disjoint from Test B), and unseen `"never"`/`"no longer"`/`"failed to"`/`"without"`/`"refused to"` constructions (`Test Family B`).
+2. **`past_vs_present`** (Option 4): Past vs. present temporal framing (`" was"` vs. `" is"`), tested across Dev temporal cues, Dev confounds (disjoint from Test B), and unseen historical dates/irregular past verbs (`Test Family B`).
 
-## Exact Setup & Model/SAE Identifiers
-- **Base Model:** `gpt2-small` via `TransformerLens` (all parameters frozen: `requires_grad_(False)`, `.eval()`, `torch.no_grad()`).
-- **Pretrained SAE:** Release `gpt2-small-res-jb`, SAE ID `blocks.8.hook_resid_pre` via `SAELens`.
+## Exact Setup, Frozen Config & Version Logging
+- **Base Model:** `gpt2-small` via `TransformerLens` (`transformer-lens>=2.0,<4.0`; v4 removes `HookedTransformer` / `__version__`). All model parameters are frozen (`requires_grad_(False)`, `.eval()`, `torch.no_grad()`).
+- **Pretrained SAE:** Release `gpt2-small-res-jb`, SAE ID `blocks.8.hook_resid_pre` via `SAELens`. All SAE parameters are frozen.
 - **Intervention Position:** `last_token` (`-1`), where every matched pair ends on the exact same trailing surface token so activation differences reflect propagated context rather than token identity at `-1`.
-- **Recorded Library Versions & Compute:** Automatically written to `outputs/environment_log.json` on each run (`python_version`, `torch`, `transformer-lens`, `sae-lens`, device, CPU thread count, peak RSS, and wall-clock runtime).
+- **Frozen Configuration:** `config/frozen_config.json` locks Dev-selected `latent_id`, `position_rule`, `steering_s`, `steering_2s`, `random_seeds=[0, 1, 2]`, `no_change_tolerance=1e-5`, and prompt specs with a SHA-256 checksum prior to held-out evaluation.
+- **Recorded Library Versions & Compute:** Automatically written to `outputs/environment_log.json` (`python_version`, `torch`, `transformer-lens`, `sae-lens`, `numpy`, `pandas`, `matplotlib`, `psutil`, `reportlab`, device, CPU thread count, peak RSS, and wall-clock runtime).
+- **Auto-Exported Results:** `outputs/combined_results.csv` and `outputs/combined_results.json` (plus statistical summaries in `outputs/summary_stats.json`).
 
 ## Single-Command Reproduction
-Install dependencies and execute the complete end-to-end pipeline (Phases 1–5) on CPU with small batches:
+Install dependencies (matching `requirements.txt`) and execute the complete end-to-end pipeline (Phases 1–5) on CPU with small batches:
 
 ```bash
 pip install -r requirements.txt
@@ -21,13 +23,14 @@ python run_all.py --device cpu --batch-size 4
 ```
 
 ### Google Colab Execution
-Open [run_in_colab.ipynb](run_in_colab.ipynb) in Google Colab, upload or clone this folder to `/content/sae-feature-investigation`, and run all cells sequentially.
+Open [run_in_colab.ipynb](run_in_colab.ipynb) in Google Colab and run Cells 1–5 sequentially (Cell 3 executes `!python run_all.py --device cpu --batch-size 4` and Cell 5 bundles a clean submission ZIP excluding `__pycache__` / `.pyc`).
 
 ### Lightweight Local Mock Test (No Model Download)
-Verify dataset assertions, Dev-only firewall, SHA-256 config lock, intervention equations, bootstrap CIs, plots, and PDF export without downloading GPT-2 Small:
+Verify dataset assertions, Dev/Test B construction disjointness, Dev-only firewall, SHA-256 config lock, intervention equations, unrelated denominator parity, bootstrap CIs, plots, and PDF export without downloading GPT-2 Small:
 
 ```bash
-python3 -m unittest discover -s tests -v
+pytest -v
+# or: python3 -m unittest discover -s tests -v
 ```
 
 ## Repository Structure
@@ -35,16 +38,17 @@ python3 -m unittest discover -s tests -v
 sae-feature-investigation/
 ├── README.md
 ├── requirements.txt
+├── pyproject.toml
 ├── run_all.py
 ├── run_in_colab.ipynb
 ├── src/
-│   ├── datasets.py        # 58 prompts/feature + strict assertions
+│   ├── datasets.py        # 58 prompts/feature + strict assertions & Dev<->Test B disjointness
 │   ├── discovery.py       # Dev-only latent search, confounds, s calibration
 │   ├── freeze.py          # SHA-256 config lock prior to test runs
 │   ├── intervene.py       # Baseline, no_change, ablation, steer s/2s, norm-matched controls
 │   ├── analyze.py         # Intact-pair bootstrap CIs (B=5000), KL, counterexamples
 │   ├── plots.py           # 300-DPI colorblind-safe figures
-│   ├── report_builder.py  # Auto-populates <=4-page report.md & report.pdf
+│   ├── report_builder.py  # Auto-populates <=4-page report.md & report.pdf (+ Page 5 refs)
 │   └── utils.py           # Model/SAE loader (SAELens v5/v6+), memory/runtime tracker
 ├── config/                # frozen_config.json generated by run_all.py
 ├── outputs/               # candidate_log, prompts, combined_results.csv/.json, summary_stats, figures/
@@ -53,6 +57,6 @@ sae-feature-investigation/
 ```
 
 ## Acknowledgments
-- Built on **TransformerLens** (Nanda & Bloom) and **SAELens** (`gpt2-small-res-jb`, Bloom).
+- Built with **PyTorch**, **TransformerLens** (Nanda & Bloom), and **SAELens** (`gpt2-small-res-jb`, Bloom).
 - Experimental design grounded in Elhage et al. (2022), Cunningham et al. (2023), Templeton et al. (2024), and Gao et al. (2024).
-- Code architecture and mock verification suite authored with AI coding assistance (Antigravity); all experimental claims in `report/` are populated programmatically from `outputs/summary_stats.json`.
+- Code architecture, audit fixes, and mock verification suite authored with AI coding and planning assistance (Antigravity); all experimental claims in `report/` are populated programmatically from `outputs/summary_stats.json`.

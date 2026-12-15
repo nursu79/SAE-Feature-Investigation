@@ -25,6 +25,29 @@ TENSE_DEV_RESERVED_SUBSTRINGS = (
     "this month",
     "last week",
     "this week",
+    "previously",
+    "formerly",
+    "in the past",
+    "once,",
+)
+
+# Reserved Test Family B constructions that MUST NOT appear in ANY split == "dev" prompt.
+NEGATION_TEST_B_RESERVED_SUBSTRINGS = (
+    "never",
+    "no longer",
+    "failed to",
+    "without",
+    "refused to",
+)
+TENSE_TEST_B_RESERVED_SUBSTRINGS = (
+    "in 19",
+    "1964",
+    "1970s",
+    "1980s",
+    "century",
+    "centuries",
+    "decades",
+    "ago",
 )
 
 
@@ -138,30 +161,31 @@ def _build_negation_prompts() -> list[PromptRecord]:
         )
 
     # Dev Confound Subset: 8 prompts (4 semantic-no-cue + 4 cue-without-meaning)
+    # Disjoint from both Dev explicit ("not"/"n't") and Test Family B lexical negation cues.
     dev_confounds = [
         (
             "neg_conf_sem_01",
             "positive",
             "semantic_no_cue",
-            "Report: The morning ferry failed to reach the pier. Question: Did the morning ferry reach the pier? Answer:",
+            "Report: The north entrance remained shut all afternoon. Question: Was the north entrance open all afternoon? Answer:",
         ),
         (
             "neg_conf_sem_02",
             "positive",
             "semantic_no_cue",
-            "Report: The witness refused to sign the statement. Question: Did the witness sign the statement? Answer:",
+            "Report: The applicant lacked a valid transit permit. Question: Did the applicant hold a valid transit permit? Answer:",
         ),
         (
             "neg_conf_sem_03",
             "positive",
             "semantic_no_cue",
-            "Report: The bakery never opens before sunrise. Question: Does the bakery open before sunrise? Answer:",
+            "Report: The zoning board rejected the warehouse proposal. Question: Did the zoning board approve the warehouse proposal? Answer:",
         ),
         (
             "neg_conf_sem_04",
             "positive",
             "semantic_no_cue",
-            "Report: The hiker traveled without a compass. Question: Did the hiker carry a compass? Answer:",
+            "Report: The corner office is completely vacant today. Question: Is the corner office occupied today? Answer:",
         ),
         (
             "neg_conf_cue_01",
@@ -419,30 +443,31 @@ def _build_tense_prompts() -> list[PromptRecord]:
         )
 
     # Dev Confound Subset: 8 prompts (4 semantic-no-cue + 4 cue-without-meaning)
+    # Disjoint from both Dev explicit cues and Test Family B historical date/irregular-verb frames.
     dev_confounds = [
         (
             "tense_conf_sem_01",
             "positive",
             "semantic_no_cue",
-            "In 1978, the stone lighthouse near the cliff",
+            "Previously, the stone lighthouse near the cliff",
         ),
         (
             "tense_conf_sem_02",
             "positive",
             "semantic_no_cue",
-            "During the nineteenth century, the river port",
+            "Formerly, the river port beside the mill",
         ),
         (
             "tense_conf_sem_03",
             "positive",
             "semantic_no_cue",
-            "Two decades ago, the small coastal village",
+            "In the past, the small coastal village",
         ),
         (
             "tense_conf_sem_04",
             "positive",
             "semantic_no_cue",
-            "Long before the highway opened, the mountain pass",
+            "Once, the old wooden watchtower",
         ),
         (
             "tense_conf_cue_01",
@@ -703,7 +728,7 @@ def _validate_feature_records(model: Any, feature_name: str, records: list[Promp
             f"(got {last_toks[0]} vs {last_toks[1]})"
         )
 
-    # 5. Test Family B exclusion checks
+    # 5. Bidirectional construction disjointness checks (Dev <-> Test Family B)
     for r in test_b:
         lower = r.text.lower()
         if feature_name == "negation_polarity":
@@ -715,4 +740,17 @@ def _validate_feature_records(model: Any, feature_name: str, records: list[Promp
             for forbidden in TENSE_DEV_RESERVED_SUBSTRINGS:
                 assert forbidden not in lower, (
                     f"{r.prompt_id} in Test Family B contains forbidden Dev cue {forbidden!r}"
+                )
+
+    for r in dev_main + dev_conf:
+        lower = r.text.lower()
+        if feature_name == "negation_polarity":
+            for forbidden in NEGATION_TEST_B_RESERVED_SUBSTRINGS:
+                assert forbidden not in lower, (
+                    f"{r.prompt_id} in Dev contains reserved Test Family B cue {forbidden!r}"
+                )
+        else:
+            for forbidden in TENSE_TEST_B_RESERVED_SUBSTRINGS:
+                assert forbidden not in lower, (
+                    f"{r.prompt_id} in Dev contains reserved Test Family B cue {forbidden!r}"
                 )

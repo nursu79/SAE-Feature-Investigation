@@ -110,7 +110,7 @@ def run_pipeline(
     print(f"  - Total exported rows: {len(rows)}")
     print(f"  - Figures rendered: {len(fig_paths)}")
     print(f"  - Runtime: {env_log['runtime_seconds']}s | Peak RSS: {env_log['peak_rss_mb']} MB")
-    print(f"  - Report generated ({rep_info['pdf_engine']}): {rep_info['report_pdf']}")
+    print(f"  - Report generated ({rep_info['pdf_engine']}, {rep_info['total_pages']} pages): {rep_info['report_pdf']}")
 
     return {
         "prompts": str(prompts_path),

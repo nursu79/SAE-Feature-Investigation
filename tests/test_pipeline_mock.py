@@ -17,7 +17,16 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from run_all import run_pipeline  # noqa: E402
-from src.datasets import build_and_validate_datasets  # noqa: E402
+from src.analyze import analyze_results  # noqa: E402
+from src.datasets import (  # noqa: E402
+    NEGATION_TEST_B_RESERVED_SUBSTRINGS,
+    TENSE_TEST_B_RESERVED_SUBSTRINGS,
+    _build_negation_prompts,
+    _build_tense_prompts,
+    _build_unrelated_prompts,
+    _validate_feature_records,
+    build_and_validate_datasets,
+)
 from src.discovery import run_discovery  # noqa: E402
 from src.freeze import verify_frozen_config  # noqa: E402
 from src.intervene import RESULT_COLUMNS  # noqa: E402
@@ -86,7 +95,7 @@ class MockGPT2:
             toks_str = " ".join(self._id_to_tok.get(int(t), "") for t in tokens[b].tolist())
             lower = toks_str.lower()
 
-            # Negation signal: fires strongly on "not"/"n't", partially on "never"/"failed",
+            # Negation signal: fires strongly on "not"/"n't", partially on "never"/"failed"/lexical confounds,
             # and stays 0 on "without" so ablation exercises the f_j(h)==0 branch!
             neg_strength = 0.0
             if " not " in f" {lower} " or "n't" in lower:
@@ -94,7 +103,7 @@ class MockGPT2:
                     neg_strength = 0.2
                 else:
                     neg_strength = 2.0
-            elif "never" in lower or "failed" in lower or "refused" in lower or "no longer" in lower:
+            elif any(k in lower for k in ("never", "failed", "refused", "no longer", "shut", "lacked", "rejected", "vacant")):
                 neg_strength = 1.2
             elif "without" in lower:
                 neg_strength = 0.0  # intentional inactive positive example!
@@ -108,7 +117,7 @@ class MockGPT2:
                     tense_strength = 0.15
                 else:
                     tense_strength = 2.2
-            elif any(k in lower for k in ("1978", "1964", "1980s", "1970s", "nineteenth", "decades ago", "centuries ago", "long before")):
+            elif any(k in lower for k in ("1964", "1980s", "1970s", "decades ago", "centuries ago", "previously", "formerly", "in the past", "once,")):
                 tense_strength = 1.4
             elif any(k in lower for k in ("this year", "today", "right now", "at present", "this month", "this week", "currently", "nowadays", "at this moment", "every morning", "as of now")):
                 tense_strength = -1.6
@@ -244,6 +253,143 @@ class TestMockPipeline(unittest.TestCase):
 
         res_mutated = run_discovery(model, sae, mutated, device="cpu", batch_size=4)
         self.assertEqual(res_clean, res_mutated)
+
+    def test_dev_and_test_b_construction_disjointness(self) -> None:
+        model = MockGPT2(d_model=32)
+        prompts = build_and_validate_datasets(model)
+
+        for p in prompts:
+            if p["split"] == "dev":
+                lower = p["text"].lower()
+                reserved = (
+                    NEGATION_TEST_B_RESERVED_SUBSTRINGS
+                    if p["feature_name"] == "negation_polarity"
+                    else TENSE_TEST_B_RESERVED_SUBSTRINGS
+                )
+                for kw in reserved:
+                    self.assertNotIn(kw, lower)
+
+        # Negative test: leaking a Test Family B cue into dev_confound must raise AssertionError
+        bad_neg = _build_negation_prompts() + _build_unrelated_prompts("negation_polarity")
+        for r in bad_neg:
+            if r.prompt_id == "neg_conf_sem_01":
+                r.text = "Report: The ferry failed to reach the pier. Question: Did it arrive? Answer:"
+                break
+        with self.assertRaises(AssertionError):
+            _validate_feature_records(model, "negation_polarity", bad_neg)
+
+        bad_tense = _build_tense_prompts() + _build_unrelated_prompts("past_vs_present")
+        for r in bad_tense:
+            if r.prompt_id == "tense_conf_sem_01":
+                r.text = "In 1978, the stone lighthouse near the cliff"
+                break
+        with self.assertRaises(AssertionError):
+            _validate_feature_records(model, "past_vs_present", bad_tense)
+
+    def test_weak_or_zero_dev_examples_uses_all_dev(self) -> None:
+        model = MockGPT2(d_model=32)
+        sae = MockSAE(d_model=32, d_sae=64)
+        prompts = build_and_validate_datasets(model)
+        res = run_discovery(model, sae, prompts, device="cpu", batch_size=4)
+
+        for feat in ("negation_polarity", "past_vs_present"):
+            fres = res["features"][feat]
+            weak_all = fres["weak_or_zero_dev_examples"]
+            weak_pos = fres["weakest_positive_dev_examples"]
+            self.assertEqual(len(weak_all), 3)
+            self.assertEqual(len(weak_pos), 3)
+            # Negative dev prompts have 0.0 activation while all positive dev prompts are > 0 in MockGPT2
+            self.assertEqual([x["activation"] for x in weak_all], [0.0, 0.0, 0.0])
+            self.assertTrue(any(x["label"] == "negative" for x in weak_all))
+            self.assertEqual(fres["zero_activation_positive_dev_count"], 0)
+            self.assertTrue(all(x["activation"] > 0.0 for x in weak_pos))
+
+    def test_unrelated_ablation_denominator_parity(self) -> None:
+        model = MockGPT2(d_model=32)
+        prompts = build_and_validate_datasets(model)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            csv_path = Path(tmp) / "combined.csv"
+            summary_path = Path(tmp) / "summary.json"
+            rows: list[dict[str, Any]] = []
+
+            for feat in ("negation_polarity", "past_vs_present"):
+                # Minimal test pair so analyze_results runs cleanly for test split
+                test_recs = [p for p in prompts if p["feature_name"] == feat and p["family"].startswith("test_A")][:2]
+                for rec in test_recs:
+                    for cond in ("baseline", "ablation", "steer_s", "steer_2s"):
+                        rows.append({
+                            "feature_name": feat, "latent_id": 5, "prompt_id": rec["prompt_id"],
+                            "split": "test", "family": rec["family"], "pair_id": rec["pair_id"],
+                            "label": rec["label"], "intervention_pos": 5, "prompt_token_len": 6,
+                            "target_token": rec["target_token"], "contrast_token": rec["contrast_token"],
+                            "target_id": 2, "contrast_id": 3, "condition": cond,
+                            "is_random_control": False, "control_seed": "",
+                            "activation": 1.0, "strength": 1.0, "perturbation_norm": 1.0,
+                            "baseline_logit_diff": 1.0, "logit_diff": 1.0, "delta_logit_diff": 0.0,
+                            "baseline_top1_id": 2, "intervened_top1_id": 2,
+                            "top1_changed": False, "kl_div_from_baseline": 0.0,
+                        })
+
+                unrel_recs = [p for p in prompts if p["feature_name"] == feat and p["split"] == "unrelated"]
+                assert len(unrel_recs) == 10
+                for idx, rec in enumerate(unrel_recs):
+                    active = idx < 2  # Only 2 of 10 unrelated prompts are active
+                    act_val = 2.0 if active else 0.0
+                    kl_val = 0.5 if active else 0.0
+                    flip_val = True if active else False
+                    rows.append({
+                        "feature_name": feat, "latent_id": 5, "prompt_id": rec["prompt_id"],
+                        "split": "unrelated", "family": "unrelated", "pair_id": rec["pair_id"],
+                        "label": "unrelated", "intervention_pos": 5, "prompt_token_len": 6,
+                        "target_token": "", "contrast_token": "", "target_id": "", "contrast_id": "",
+                        "condition": "baseline", "is_random_control": False, "control_seed": "",
+                        "activation": act_val, "strength": 0.0, "perturbation_norm": 0.0,
+                        "baseline_logit_diff": "", "logit_diff": "", "delta_logit_diff": "",
+                        "baseline_top1_id": 6, "intervened_top1_id": 6,
+                        "top1_changed": False, "kl_div_from_baseline": 0.0,
+                    })
+                    rows.append({
+                        "feature_name": feat, "latent_id": 5, "prompt_id": rec["prompt_id"],
+                        "split": "unrelated", "family": "unrelated", "pair_id": rec["pair_id"],
+                        "label": "unrelated", "intervention_pos": 5, "prompt_token_len": 6,
+                        "target_token": "", "contrast_token": "", "target_id": "", "contrast_id": "",
+                        "condition": "ablation", "is_random_control": False, "control_seed": "",
+                        "activation": act_val, "strength": -act_val, "perturbation_norm": act_val,
+                        "baseline_logit_diff": "", "logit_diff": "", "delta_logit_diff": "",
+                        "baseline_top1_id": 6, "intervened_top1_id": 7 if flip_val else 6,
+                        "top1_changed": flip_val, "kl_div_from_baseline": kl_val,
+                    })
+                    if active:
+                        for seed in (0, 1, 2):
+                            rows.append({
+                                "feature_name": feat, "latent_id": 5, "prompt_id": rec["prompt_id"],
+                                "split": "unrelated", "family": "unrelated", "pair_id": rec["pair_id"],
+                                "label": "unrelated", "intervention_pos": 5, "prompt_token_len": 6,
+                                "target_token": "", "contrast_token": "", "target_id": "", "contrast_id": "",
+                                "condition": f"ablation_rand_seed{seed}", "is_random_control": True,
+                                "control_seed": seed, "activation": act_val, "strength": -act_val,
+                                "perturbation_norm": act_val, "baseline_logit_diff": "", "logit_diff": "",
+                                "delta_logit_diff": "", "baseline_top1_id": 6,
+                                "intervened_top1_id": 7, "top1_changed": True,
+                                "kl_div_from_baseline": 0.5,
+                            })
+
+            with csv_path.open("w", newline="", encoding="utf-8") as fh:
+                writer = csv.DictWriter(fh, fieldnames=RESULT_COLUMNS)
+                writer.writeheader()
+                writer.writerows(rows)
+
+            summary = analyze_results(csv_path, prompts, summary_path)
+            u_abl = summary["features"]["negation_polarity"]["unrelated_collateral_damage"]["ablation"]
+            self.assertEqual(u_abl["n"], 10)
+            self.assertEqual(u_abl["rand_n_nonzero_prompts"], 2)
+            self.assertAlmostEqual(u_abl["kl_mean"], 0.1, places=6)
+            self.assertAlmostEqual(u_abl["rand_kl_mean"], 0.1, places=6)
+            self.assertAlmostEqual(u_abl["top1_flip_rate"], 0.2, places=4)
+            self.assertAlmostEqual(u_abl["rand_top1_flip_rate"], 0.2, places=4)
+            self.assertAlmostEqual(u_abl["real_active_kl_mean"], 0.5, places=6)
+            self.assertAlmostEqual(u_abl["rand_active_kl_mean"], 0.5, places=6)
 
 
 if __name__ == "__main__":

@@ -206,20 +206,37 @@ def analyze_results(
             }
             if cond in MAIN_INTERVENTIONS:
                 rsub = unrel_df[unrel_df["condition"].str.startswith(f"{cond}_rand_seed")]
-                if len(rsub) > 0:
-                    rkls = rsub["kl_div_from_baseline"].to_numpy(dtype=np.float64)
-                    rflips = rsub["top1_changed"].astype(bool).to_numpy()
+                all_pids = csub["prompt_id"].tolist()
+                if len(rsub) > 0 and len(all_pids) > 0:
+                    per_pid_kl = rsub.groupby("prompt_id")["kl_div_from_baseline"].mean().to_dict()
+                    per_pid_flip = (
+                        rsub.groupby("prompt_id")["top1_changed"]
+                        .apply(lambda s: s.astype(bool).mean())
+                        .to_dict()
+                    )
+                    full_rkls = np.array([per_pid_kl.get(pid, 0.0) for pid in all_pids], dtype=np.float64)
+                    full_rflips = np.array([per_pid_flip.get(pid, 0.0) for pid in all_pids], dtype=np.float64)
+                    active_pids = set(per_pid_kl.keys())
+                    active_real = csub[csub["prompt_id"].isin(active_pids)]["kl_div_from_baseline"].to_numpy(dtype=np.float64)
+                    active_rand = np.array([per_pid_kl[pid] for pid in all_pids if pid in active_pids], dtype=np.float64)
+
                     entry["rand_n_runs"] = int(len(rsub))
-                    entry["rand_top1_flip_rate"] = round(float(np.mean(rflips)), 4)
-                    entry["rand_kl_mean"] = round(float(np.mean(rkls)), 6)
-                    entry["rand_kl_median"] = round(float(np.median(rkls)), 6)
-                    entry["rand_kl_max"] = round(float(np.max(rkls)), 6)
+                    entry["rand_n_nonzero_prompts"] = int(len(per_pid_kl))
+                    entry["rand_top1_flip_rate"] = round(float(np.mean(full_rflips)), 4)
+                    entry["rand_kl_mean"] = round(float(np.mean(full_rkls)), 6)
+                    entry["rand_kl_median"] = round(float(np.median(full_rkls)), 6)
+                    entry["rand_kl_max"] = round(float(np.max(full_rkls)), 6)
+                    entry["real_active_kl_mean"] = round(float(np.mean(active_real)) if len(active_real) else 0.0, 6)
+                    entry["rand_active_kl_mean"] = round(float(np.mean(active_rand)) if len(active_rand) else 0.0, 6)
                 else:
                     entry["rand_n_runs"] = 0
+                    entry["rand_n_nonzero_prompts"] = 0
                     entry["rand_top1_flip_rate"] = 0.0
                     entry["rand_kl_mean"] = 0.0
                     entry["rand_kl_median"] = 0.0
                     entry["rand_kl_max"] = 0.0
+                    entry["real_active_kl_mean"] = 0.0
+                    entry["rand_active_kl_mean"] = 0.0
             unrelated_stats[cond] = entry
 
         # 5. Inactive cases, baseline failures, and counterexamples (zero filtering)

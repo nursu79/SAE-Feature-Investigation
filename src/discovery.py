@@ -296,8 +296,10 @@ def run_discovery(
             for i in range(len(feat_dev))
         ]
         strong_examples = sorted(dev_with_act, key=lambda x: x["activation"], reverse=True)[:3]
-        pos_or_sem = [x for x in dev_with_act if x["label"] == "positive"]
-        weak_examples = sorted(pos_or_sem, key=lambda x: x["activation"])[:3]
+        weak_examples = sorted(dev_with_act, key=lambda x: x["activation"])[:3]
+        pos_dev = [x for x in dev_with_act if x["label"] == "positive"]
+        weakest_pos_examples = sorted(pos_dev, key=lambda x: x["activation"])[:3]
+        zero_pos_dev_count = sum(1 for x in pos_dev if x["activation"] == 0.0)
 
         pos_vals = acts_pos[:, selected_id]
         nonzero_pos = pos_vals[pos_vals > 0]
@@ -325,6 +327,8 @@ def run_discovery(
             "hypotheses": _hypotheses_for_feature(feature_name, selected_id),
             "strong_active_dev_examples": strong_examples,
             "weak_or_zero_dev_examples": weak_examples,
+            "weakest_positive_dev_examples": weakest_pos_examples,
+            "zero_activation_positive_dev_count": int(zero_pos_dev_count),
             "steering_sweep_dev": sweep_log,
             "top_15_by_composite": [_row(j) for j in ranked_composite[:15]],
             "top_15_by_raw_gap": [_row(j) for j in ranked_raw_gap[:15]],
