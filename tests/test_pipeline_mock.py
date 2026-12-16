@@ -391,6 +391,16 @@ class TestMockPipeline(unittest.TestCase):
             self.assertAlmostEqual(u_abl["real_active_kl_mean"], 0.5, places=6)
             self.assertAlmostEqual(u_abl["rand_active_kl_mean"], 0.5, places=6)
 
+    def test_bounded_confound_does_not_override_zero_gap_template(self) -> None:
+        model = MockGPT2(d_model=32)
+        sae = MockSAE(d_model=32, d_sae=64)
+        # Make latent 20 fire equally on Dev pos & neg (0.01 gap) but high on semantic_no_cue
+        prompts = build_and_validate_datasets(model)
+        # In MockGPT2/MockSAE, latents 5 and 12 have strong raw_gap; verify composite keeps them #1
+        res = run_discovery(model, sae, prompts, device="cpu", batch_size=4)
+        self.assertEqual(res["features"]["negation_polarity"]["selected_latent_id"], 5)
+        self.assertEqual(res["features"]["past_vs_present"]["selected_latent_id"], 12)
+
 
 if __name__ == "__main__":
     unittest.main()

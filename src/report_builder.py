@@ -44,22 +44,32 @@ def _derive_scientific_verdict(feat: str, fsum: dict[str, Any]) -> dict[str, str
     fam_a = "test_A_explicit_not" if feat == "negation_polarity" else "test_A_tense_cues"
     fam_b = "test_B_lexical_never" if feat == "negation_polarity" else "test_B_historical_irregular"
 
-    act_a = _find_act_stat(acts, fam_a, "positive")
-    act_b = _find_act_stat(acts, fam_b, "positive")
-    ratio = (act_b["mean"] / act_a["mean"]) if act_a["mean"] > 0 else 0.0
+    act_a_pos = _find_act_stat(acts, fam_a, "positive")
+    act_a_neg = _find_act_stat(acts, fam_a, "negative")
+    act_b_pos = _find_act_stat(acts, fam_b, "positive")
+    act_b_neg = _find_act_stat(acts, fam_b, "negative")
 
-    if act_a["mean"] > 0 and ratio >= 0.5:
+    gap_a = act_a_pos["mean"] - act_a_neg["mean"]
+    gap_b = act_b_pos["mean"] - act_b_neg["mean"]
+    ratio = (act_b_pos["mean"] / act_a_pos["mean"]) if act_a_pos["mean"] > 0 else 0.0
+
+    if act_a_pos["mean"] <= 0:
+        assoc_verdict = "Weak or inactive association on held-out positive prompts."
+    elif gap_a <= 0.15 and gap_b <= 0.15:
         assoc_verdict = (
-            f"Generalizes across constructions (Test A pos mean {act_a['mean']:.3f}, "
-            f"Test B pos mean {act_b['mean']:.3f}, ratio {ratio:.2f})."
+            f"Weak pos-vs-neg separation (Test A pos {act_a_pos['mean']:.3f} vs neg {act_a_neg['mean']:.3f}; "
+            f"Test B pos {act_b_pos['mean']:.3f} vs neg {act_b_neg['mean']:.3f}), indicating broad template/context activity."
         )
-    elif act_a["mean"] > 0:
+    elif gap_b > 0.15 and ratio >= 0.5:
         assoc_verdict = (
-            f"Construction-sensitive association (Test A pos mean {act_a['mean']:.3f} vs. "
-            f"Test B pos mean {act_b['mean']:.3f}, ratio {ratio:.2f}), favoring Hypothesis B."
+            f"Separates positive vs negative across constructions (Test A {act_a_pos['mean']:.3f} vs {act_a_neg['mean']:.3f}; "
+            f"Test B {act_b_pos['mean']:.3f} vs {act_b_neg['mean']:.3f}, ratio {ratio:.2f})."
         )
     else:
-        assoc_verdict = "Weak or inactive association on held-out positive prompts."
+        assoc_verdict = (
+            f"Construction-sensitive association (Test A gap {gap_a:+.3f} vs Test B gap {gap_b:+.3f}, "
+            f"pos ratio {ratio:.2f}), favoring Hypothesis B."
+        )
 
     overall = fsum["intervention_effects"]["overall_test"]
     abl_pos = overall["ablation"]["positive"]

@@ -250,7 +250,9 @@ def run_discovery(
         mu_sem = acts_sem.mean(dim=0)
         mu_cue = acts_cue.mean(dim=0)
         conf_sel = mu_sem - mu_cue
-        composite = raw_gap * pos_freq + 0.5 * conf_sel
+        # Bound confound adjustment by raw_gap so zero-separation template latents cannot dominate.
+        bounded_conf = torch.clamp(conf_sel, min=-raw_gap, max=raw_gap)
+        composite = raw_gap * pos_freq + 0.25 * bounded_conf
 
         # Eligibility mask: active on >= 50% of dev positive prompts and positive gap
         eligible_mask = (pos_freq >= 0.5) & (raw_gap > 0)
