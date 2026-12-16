@@ -1,0 +1,982 @@
+{
+  "features": {
+    "negation_polarity": {
+      "selected_latent_id": 15008,
+      "position_rule": "last_token",
+      "mu_pos_active": 1.6309,
+      "steering_s": 4.8927,
+      "steering_2s": 9.7854,
+      "dev_baseline_summary": {
+        "dev_pos_mean_logit_diff": 0.2836,
+        "dev_neg_mean_logit_diff": 0.1328,
+        "dev_pair_separation_accuracy": 1.0
+      },
+      "selected_latent_stats": {
+        "latent_id": 15008,
+        "mu_pos": 1.6309,
+        "mu_neg": 1.2251,
+        "raw_gap": 0.4058,
+        "pos_active_freq": 1.0,
+        "neg_active_freq": 1.0,
+        "mu_confound_semantic_no_cue": 1.0641,
+        "mu_confound_cue_without_meaning": 0.6034,
+        "confound_selectivity": 0.4607,
+        "composite_score": 0.5072
+      },
+      "hypotheses": {
+        "hypothesis_A_semantic": "Latent 15008 encodes generalized claim negation / polarity inversion propagated to the answer position, independent of the literal word 'not'.",
+        "hypothesis_B_lexical": "Latent 15008 acts primarily as a surface lexical detector for explicit 'not'/'n't' constructions rather than abstract negation meaning.",
+        "test_family_B_prediction": "If Hypothesis A holds, Latent 15008 should remain active and causally shift logits on Test Family B ('never', 'no longer', 'failed to', 'without', 'refused to'), which contains zero 'not'/'n't' tokens. If Hypothesis B holds, Test Family B activations and ablation effects will drop sharply toward zero."
+      },
+      "strong_active_dev_examples": [
+        {
+          "prompt_id": "neg_dev_01_pos",
+          "family": "dev_explicit_not",
+          "label": "positive",
+          "confound_type": "",
+          "text": "Statement: The museum is not open today. Question: Is the museum open today? Answer:",
+          "activation": 2.8755,
+          "baseline_logit_diff": 0.5649
+        },
+        {
+          "prompt_id": "neg_dev_01_neg",
+          "family": "dev_explicit_not",
+          "label": "negative",
+          "confound_type": "",
+          "text": "Statement: The museum is open today. Question: Is the museum open today? Answer:",
+          "activation": 2.1683,
+          "baseline_logit_diff": 0.2616
+        },
+        {
+          "prompt_id": "neg_dev_05_pos",
+          "family": "dev_explicit_not",
+          "label": "positive",
+          "confound_type": "",
+          "text": "Statement: The river water is not safe to drink. Question: Is the river water safe to drink? Answer:",
+          "activation": 1.9517,
+          "baseline_logit_diff": 0.1773
+        }
+      ],
+      "weak_or_zero_dev_examples": [
+        {
+          "prompt_id": "neg_conf_cue_02",
+          "family": "dev_confound",
+          "label": "negative",
+          "confound_type": "cue_without_meaning",
+          "text": "Report: It is not impossible to finish the puzzle today. Question: Is it possible to finish the puzzle today? Answer:",
+          "activation": 0.0,
+          "baseline_logit_diff": -0.2131
+        },
+        {
+          "prompt_id": "neg_dev_09_neg",
+          "family": "dev_explicit_not",
+          "label": "negative",
+          "confound_type": "",
+          "text": "Statement: The streetlamp is working properly. Question: Is the streetlamp working properly? Answer:",
+          "activation": 0.4305,
+          "baseline_logit_diff": 0.0004
+        },
+        {
+          "prompt_id": "neg_conf_cue_03",
+          "family": "dev_confound",
+          "label": "negative",
+          "confound_type": "cue_without_meaning",
+          "text": "Report: Not a single student missed the field trip; everyone attended. Question: Did every student attend the field trip? Answer:",
+          "activation": 0.5646,
+          "baseline_logit_diff": 0.8654
+        }
+      ],
+      "weakest_positive_dev_examples": [
+        {
+          "prompt_id": "neg_conf_sem_01",
+          "family": "dev_confound",
+          "label": "positive",
+          "confound_type": "semantic_no_cue",
+          "text": "Report: The north entrance remained shut all afternoon. Question: Was the north entrance open all afternoon? Answer:",
+          "activation": 0.6469,
+          "baseline_logit_diff": 0.9138
+        },
+        {
+          "prompt_id": "neg_conf_sem_02",
+          "family": "dev_confound",
+          "label": "positive",
+          "confound_type": "semantic_no_cue",
+          "text": "Report: The applicant lacked a valid transit permit. Question: Did the applicant hold a valid transit permit? Answer:",
+          "activation": 0.893,
+          "baseline_logit_diff": 0.4095
+        },
+        {
+          "prompt_id": "neg_dev_02_pos",
+          "family": "dev_explicit_not",
+          "label": "positive",
+          "confound_type": "",
+          "text": "Statement: The front gate is not locked tonight. Question: Is the front gate locked tonight? Answer:",
+          "activation": 1.0634,
+          "baseline_logit_diff": 0.1638
+        }
+      ],
+      "zero_activation_positive_dev_count": 0,
+      "steering_sweep_dev": [
+        {
+          "multiplier": 0.5,
+          "candidate_s": 0.8155,
+          "dev_neg_mean_delta_score": 0.0285,
+          "dev_neg_mean_kl": 0.0001
+        },
+        {
+          "multiplier": 1.0,
+          "candidate_s": 1.6309,
+          "dev_neg_mean_delta_score": 0.057,
+          "dev_neg_mean_kl": 0.0004
+        },
+        {
+          "multiplier": 1.5,
+          "candidate_s": 2.4464,
+          "dev_neg_mean_delta_score": 0.0856,
+          "dev_neg_mean_kl": 0.0009
+        },
+        {
+          "multiplier": 2.0,
+          "candidate_s": 3.2618,
+          "dev_neg_mean_delta_score": 0.1141,
+          "dev_neg_mean_kl": 0.0016
+        },
+        {
+          "multiplier": 3.0,
+          "candidate_s": 4.8927,
+          "dev_neg_mean_delta_score": 0.1712,
+          "dev_neg_mean_kl": 0.0037
+        }
+      ],
+      "top_15_by_composite": [
+        {
+          "latent_id": 15008,
+          "mu_pos": 1.6309,
+          "mu_neg": 1.2251,
+          "raw_gap": 0.4058,
+          "pos_active_freq": 1.0,
+          "neg_active_freq": 1.0,
+          "mu_confound_semantic_no_cue": 1.0641,
+          "mu_confound_cue_without_meaning": 0.6034,
+          "confound_selectivity": 0.4607,
+          "composite_score": 0.5072
+        },
+        {
+          "latent_id": 21067,
+          "mu_pos": 0.9475,
+          "mu_neg": 0.6553,
+          "raw_gap": 0.2922,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.6,
+          "mu_confound_semantic_no_cue": 0.9576,
+          "mu_confound_cue_without_meaning": 0.1518,
+          "confound_selectivity": 0.8058,
+          "composite_score": 0.2776
+        },
+        {
+          "latent_id": 6242,
+          "mu_pos": 1.1818,
+          "mu_neg": 0.9515,
+          "raw_gap": 0.2303,
+          "pos_active_freq": 0.9,
+          "neg_active_freq": 0.9,
+          "mu_confound_semantic_no_cue": 0.3761,
+          "mu_confound_cue_without_meaning": 0.2345,
+          "confound_selectivity": 0.1417,
+          "composite_score": 0.2427
+        },
+        {
+          "latent_id": 13867,
+          "mu_pos": 1.1291,
+          "mu_neg": 0.9411,
+          "raw_gap": 0.1881,
+          "pos_active_freq": 0.9,
+          "neg_active_freq": 0.9,
+          "mu_confound_semantic_no_cue": 0.3137,
+          "mu_confound_cue_without_meaning": 0.0433,
+          "confound_selectivity": 0.2704,
+          "composite_score": 0.2163
+        },
+        {
+          "latent_id": 24316,
+          "mu_pos": 0.4698,
+          "mu_neg": 0.2811,
+          "raw_gap": 0.1887,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.6,
+          "mu_confound_semantic_no_cue": 0.1467,
+          "mu_confound_cue_without_meaning": 0.0,
+          "confound_selectivity": 0.1467,
+          "composite_score": 0.1688
+        },
+        {
+          "latent_id": 23944,
+          "mu_pos": 0.5448,
+          "mu_neg": 0.3876,
+          "raw_gap": 0.1572,
+          "pos_active_freq": 0.8,
+          "neg_active_freq": 0.6,
+          "mu_confound_semantic_no_cue": 0.8032,
+          "mu_confound_cue_without_meaning": 0.317,
+          "confound_selectivity": 0.4862,
+          "composite_score": 0.1651
+        },
+        {
+          "latent_id": 493,
+          "mu_pos": 0.5137,
+          "mu_neg": 0.2863,
+          "raw_gap": 0.2274,
+          "pos_active_freq": 0.6,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.0,
+          "mu_confound_cue_without_meaning": 0.0,
+          "confound_selectivity": 0.0,
+          "composite_score": 0.1364
+        },
+        {
+          "latent_id": 3843,
+          "mu_pos": 0.3907,
+          "mu_neg": 0.2011,
+          "raw_gap": 0.1896,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.3,
+          "mu_confound_semantic_no_cue": 0.0,
+          "mu_confound_cue_without_meaning": 0.0,
+          "confound_selectivity": 0.0,
+          "composite_score": 0.1327
+        },
+        {
+          "latent_id": 4733,
+          "mu_pos": 10.2432,
+          "mu_neg": 10.075,
+          "raw_gap": 0.1682,
+          "pos_active_freq": 1.0,
+          "neg_active_freq": 1.0,
+          "mu_confound_semantic_no_cue": 10.1486,
+          "mu_confound_cue_without_meaning": 10.703,
+          "confound_selectivity": -0.5543,
+          "composite_score": 0.1261
+        },
+        {
+          "latent_id": 6792,
+          "mu_pos": 1.3646,
+          "mu_neg": 1.2669,
+          "raw_gap": 0.0977,
+          "pos_active_freq": 1.0,
+          "neg_active_freq": 1.0,
+          "mu_confound_semantic_no_cue": 1.0013,
+          "mu_confound_cue_without_meaning": 0.897,
+          "confound_selectivity": 0.1042,
+          "composite_score": 0.1221
+        },
+        {
+          "latent_id": 11302,
+          "mu_pos": 0.4408,
+          "mu_neg": 0.2837,
+          "raw_gap": 0.1571,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.515,
+          "mu_confound_cue_without_meaning": 0.0227,
+          "confound_selectivity": 0.4923,
+          "composite_score": 0.1178
+        },
+        {
+          "latent_id": 13819,
+          "mu_pos": 0.5032,
+          "mu_neg": 0.4041,
+          "raw_gap": 0.0991,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.7,
+          "mu_confound_semantic_no_cue": 0.1421,
+          "mu_confound_cue_without_meaning": 0.0,
+          "confound_selectivity": 0.1421,
+          "composite_score": 0.0942
+        },
+        {
+          "latent_id": 2216,
+          "mu_pos": 2.1706,
+          "mu_neg": 2.0986,
+          "raw_gap": 0.072,
+          "pos_active_freq": 1.0,
+          "neg_active_freq": 1.0,
+          "mu_confound_semantic_no_cue": 2.0593,
+          "mu_confound_cue_without_meaning": 1.9114,
+          "confound_selectivity": 0.1479,
+          "composite_score": 0.09
+        },
+        {
+          "latent_id": 21076,
+          "mu_pos": 0.1892,
+          "mu_neg": 0.0931,
+          "raw_gap": 0.0961,
+          "pos_active_freq": 0.6,
+          "neg_active_freq": 0.4,
+          "mu_confound_semantic_no_cue": 1.0172,
+          "mu_confound_cue_without_meaning": 0.1094,
+          "confound_selectivity": 0.9078,
+          "composite_score": 0.0817
+        },
+        {
+          "latent_id": 24064,
+          "mu_pos": 0.6039,
+          "mu_neg": 0.5253,
+          "raw_gap": 0.0786,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.7,
+          "mu_confound_semantic_no_cue": 0.7847,
+          "mu_confound_cue_without_meaning": 0.5203,
+          "confound_selectivity": 0.2644,
+          "composite_score": 0.0747
+        }
+      ],
+      "top_15_by_raw_gap": [
+        {
+          "latent_id": 15008,
+          "mu_pos": 1.6309,
+          "mu_neg": 1.2251,
+          "raw_gap": 0.4058,
+          "pos_active_freq": 1.0,
+          "neg_active_freq": 1.0,
+          "mu_confound_semantic_no_cue": 1.0641,
+          "mu_confound_cue_without_meaning": 0.6034,
+          "confound_selectivity": 0.4607,
+          "composite_score": 0.5072
+        },
+        {
+          "latent_id": 21067,
+          "mu_pos": 0.9475,
+          "mu_neg": 0.6553,
+          "raw_gap": 0.2922,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.6,
+          "mu_confound_semantic_no_cue": 0.9576,
+          "mu_confound_cue_without_meaning": 0.1518,
+          "confound_selectivity": 0.8058,
+          "composite_score": 0.2776
+        },
+        {
+          "latent_id": 6242,
+          "mu_pos": 1.1818,
+          "mu_neg": 0.9515,
+          "raw_gap": 0.2303,
+          "pos_active_freq": 0.9,
+          "neg_active_freq": 0.9,
+          "mu_confound_semantic_no_cue": 0.3761,
+          "mu_confound_cue_without_meaning": 0.2345,
+          "confound_selectivity": 0.1417,
+          "composite_score": 0.2427
+        },
+        {
+          "latent_id": 493,
+          "mu_pos": 0.5137,
+          "mu_neg": 0.2863,
+          "raw_gap": 0.2274,
+          "pos_active_freq": 0.6,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.0,
+          "mu_confound_cue_without_meaning": 0.0,
+          "confound_selectivity": 0.0,
+          "composite_score": 0.1364
+        },
+        {
+          "latent_id": 17505,
+          "mu_pos": 0.888,
+          "mu_neg": 0.687,
+          "raw_gap": 0.2009,
+          "pos_active_freq": 0.6,
+          "neg_active_freq": 0.7,
+          "mu_confound_semantic_no_cue": 0.2749,
+          "mu_confound_cue_without_meaning": 1.279,
+          "confound_selectivity": -1.004,
+          "composite_score": 0.0703
+        },
+        {
+          "latent_id": 3843,
+          "mu_pos": 0.3907,
+          "mu_neg": 0.2011,
+          "raw_gap": 0.1896,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.3,
+          "mu_confound_semantic_no_cue": 0.0,
+          "mu_confound_cue_without_meaning": 0.0,
+          "confound_selectivity": 0.0,
+          "composite_score": 0.1327
+        },
+        {
+          "latent_id": 24316,
+          "mu_pos": 0.4698,
+          "mu_neg": 0.2811,
+          "raw_gap": 0.1887,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.6,
+          "mu_confound_semantic_no_cue": 0.1467,
+          "mu_confound_cue_without_meaning": 0.0,
+          "confound_selectivity": 0.1467,
+          "composite_score": 0.1688
+        },
+        {
+          "latent_id": 13867,
+          "mu_pos": 1.1291,
+          "mu_neg": 0.9411,
+          "raw_gap": 0.1881,
+          "pos_active_freq": 0.9,
+          "neg_active_freq": 0.9,
+          "mu_confound_semantic_no_cue": 0.3137,
+          "mu_confound_cue_without_meaning": 0.0433,
+          "confound_selectivity": 0.2704,
+          "composite_score": 0.2163
+        },
+        {
+          "latent_id": 4733,
+          "mu_pos": 10.2432,
+          "mu_neg": 10.075,
+          "raw_gap": 0.1682,
+          "pos_active_freq": 1.0,
+          "neg_active_freq": 1.0,
+          "mu_confound_semantic_no_cue": 10.1486,
+          "mu_confound_cue_without_meaning": 10.703,
+          "confound_selectivity": -0.5543,
+          "composite_score": 0.1261
+        },
+        {
+          "latent_id": 23944,
+          "mu_pos": 0.5448,
+          "mu_neg": 0.3876,
+          "raw_gap": 0.1572,
+          "pos_active_freq": 0.8,
+          "neg_active_freq": 0.6,
+          "mu_confound_semantic_no_cue": 0.8032,
+          "mu_confound_cue_without_meaning": 0.317,
+          "confound_selectivity": 0.4862,
+          "composite_score": 0.1651
+        },
+        {
+          "latent_id": 11302,
+          "mu_pos": 0.4408,
+          "mu_neg": 0.2837,
+          "raw_gap": 0.1571,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.515,
+          "mu_confound_cue_without_meaning": 0.0227,
+          "confound_selectivity": 0.4923,
+          "composite_score": 0.1178
+        },
+        {
+          "latent_id": 8751,
+          "mu_pos": 0.1606,
+          "mu_neg": 0.0474,
+          "raw_gap": 0.1132,
+          "pos_active_freq": 0.6,
+          "neg_active_freq": 0.3,
+          "mu_confound_semantic_no_cue": 0.0,
+          "mu_confound_cue_without_meaning": 0.0307,
+          "confound_selectivity": -0.0307,
+          "composite_score": 0.0602
+        },
+        {
+          "latent_id": 13819,
+          "mu_pos": 0.5032,
+          "mu_neg": 0.4041,
+          "raw_gap": 0.0991,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.7,
+          "mu_confound_semantic_no_cue": 0.1421,
+          "mu_confound_cue_without_meaning": 0.0,
+          "confound_selectivity": 0.1421,
+          "composite_score": 0.0942
+        },
+        {
+          "latent_id": 6792,
+          "mu_pos": 1.3646,
+          "mu_neg": 1.2669,
+          "raw_gap": 0.0977,
+          "pos_active_freq": 1.0,
+          "neg_active_freq": 1.0,
+          "mu_confound_semantic_no_cue": 1.0013,
+          "mu_confound_cue_without_meaning": 0.897,
+          "confound_selectivity": 0.1042,
+          "composite_score": 0.1221
+        },
+        {
+          "latent_id": 17462,
+          "mu_pos": 3.1691,
+          "mu_neg": 3.0727,
+          "raw_gap": 0.0964,
+          "pos_active_freq": 1.0,
+          "neg_active_freq": 1.0,
+          "mu_confound_semantic_no_cue": 2.1999,
+          "mu_confound_cue_without_meaning": 3.3089,
+          "confound_selectivity": -1.109,
+          "composite_score": 0.0723
+        }
+      ]
+    },
+    "past_vs_present": {
+      "selected_latent_id": 1786,
+      "position_rule": "last_token",
+      "mu_pos_active": 2.4633,
+      "steering_s": 7.3898,
+      "steering_2s": 14.7796,
+      "dev_baseline_summary": {
+        "dev_pos_mean_logit_diff": 3.9536,
+        "dev_neg_mean_logit_diff": -1.6817,
+        "dev_pair_separation_accuracy": 1.0
+      },
+      "selected_latent_stats": {
+        "latent_id": 1786,
+        "mu_pos": 1.9706,
+        "mu_neg": 1.2975,
+        "raw_gap": 0.6732,
+        "pos_active_freq": 0.8,
+        "neg_active_freq": 0.5,
+        "mu_confound_semantic_no_cue": 1.3105,
+        "mu_confound_cue_without_meaning": 0.5124,
+        "confound_selectivity": 0.7981,
+        "composite_score": 0.7068
+      },
+      "hypotheses": {
+        "hypothesis_A_semantic": "Latent 1786 encodes past-vs-present temporal framing at the subject noun immediately preceding 'was'/'is', generalizing across diverse time expressions.",
+        "hypothesis_B_lexical": "Latent 1786 acts primarily as a detector for explicit Dev temporal phrases ('Last year', 'Yesterday', 'Earlier', 'Back then') rather than general past framing.",
+        "test_family_B_prediction": "If Hypothesis A holds, Latent 1786 should generalize to Test Family B (historical dates/eras + irregular past verbs with zero Dev cues). If Hypothesis B holds, Test Family B activations and causal effects will collapse relative to Test Family A."
+      },
+      "strong_active_dev_examples": [
+        {
+          "prompt_id": "tense_dev_01_pos",
+          "family": "dev_tense_cues",
+          "label": "positive",
+          "confound_type": "",
+          "text": "Last year, the downtown museum",
+          "activation": 4.7221,
+          "baseline_logit_diff": 3.648
+        },
+        {
+          "prompt_id": "tense_conf_sem_04",
+          "family": "dev_confound",
+          "label": "positive",
+          "confound_type": "semantic_no_cue",
+          "text": "Once, the old wooden watchtower",
+          "activation": 4.484,
+          "baseline_logit_diff": 5.1592
+        },
+        {
+          "prompt_id": "tense_dev_01_neg",
+          "family": "dev_tense_cues",
+          "label": "negative",
+          "confound_type": "",
+          "text": "This year, the downtown museum",
+          "activation": 4.4344,
+          "baseline_logit_diff": -0.9244
+        }
+      ],
+      "weak_or_zero_dev_examples": [
+        {
+          "prompt_id": "tense_dev_02_neg",
+          "family": "dev_tense_cues",
+          "label": "negative",
+          "confound_type": "",
+          "text": "Today, the traffic on Main Street",
+          "activation": 0.0,
+          "baseline_logit_diff": -0.6769
+        },
+        {
+          "prompt_id": "tense_dev_03_pos",
+          "family": "dev_tense_cues",
+          "label": "positive",
+          "confound_type": "",
+          "text": "Earlier, the water inside the fountain",
+          "activation": 0.0,
+          "baseline_logit_diff": 4.0831
+        },
+        {
+          "prompt_id": "tense_dev_03_neg",
+          "family": "dev_tense_cues",
+          "label": "negative",
+          "confound_type": "",
+          "text": "Right now, the water inside the fountain",
+          "activation": 0.0,
+          "baseline_logit_diff": -4.0289
+        }
+      ],
+      "weakest_positive_dev_examples": [
+        {
+          "prompt_id": "tense_dev_03_pos",
+          "family": "dev_tense_cues",
+          "label": "positive",
+          "confound_type": "",
+          "text": "Earlier, the water inside the fountain",
+          "activation": 0.0,
+          "baseline_logit_diff": 4.0831
+        },
+        {
+          "prompt_id": "tense_dev_06_pos",
+          "family": "dev_tense_cues",
+          "label": "positive",
+          "confound_type": "",
+          "text": "Last week, the weather along the coast",
+          "activation": 0.0,
+          "baseline_logit_diff": 2.7632
+        },
+        {
+          "prompt_id": "tense_conf_sem_01",
+          "family": "dev_confound",
+          "label": "positive",
+          "confound_type": "semantic_no_cue",
+          "text": "Previously, the stone lighthouse near the cliff",
+          "activation": 0.0,
+          "baseline_logit_diff": 3.817
+        }
+      ],
+      "zero_activation_positive_dev_count": 4,
+      "steering_sweep_dev": [
+        {
+          "multiplier": 0.5,
+          "candidate_s": 1.2316,
+          "dev_neg_mean_delta_score": 0.0384,
+          "dev_neg_mean_kl": 0.0003
+        },
+        {
+          "multiplier": 1.0,
+          "candidate_s": 2.4633,
+          "dev_neg_mean_delta_score": 0.0784,
+          "dev_neg_mean_kl": 0.0011
+        },
+        {
+          "multiplier": 1.5,
+          "candidate_s": 3.6949,
+          "dev_neg_mean_delta_score": 0.1198,
+          "dev_neg_mean_kl": 0.0025
+        },
+        {
+          "multiplier": 2.0,
+          "candidate_s": 4.9265,
+          "dev_neg_mean_delta_score": 0.1629,
+          "dev_neg_mean_kl": 0.0045
+        },
+        {
+          "multiplier": 3.0,
+          "candidate_s": 7.3898,
+          "dev_neg_mean_delta_score": 0.2534,
+          "dev_neg_mean_kl": 0.0102
+        }
+      ],
+      "top_15_by_composite": [
+        {
+          "latent_id": 1786,
+          "mu_pos": 1.9706,
+          "mu_neg": 1.2975,
+          "raw_gap": 0.6732,
+          "pos_active_freq": 0.8,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 1.3105,
+          "mu_confound_cue_without_meaning": 0.5124,
+          "confound_selectivity": 0.7981,
+          "composite_score": 0.7068
+        },
+        {
+          "latent_id": 17131,
+          "mu_pos": 0.4343,
+          "mu_neg": 0.1881,
+          "raw_gap": 0.2462,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.3,
+          "mu_confound_semantic_no_cue": 0.4691,
+          "mu_confound_cue_without_meaning": 0.12,
+          "confound_selectivity": 0.3491,
+          "composite_score": 0.1846
+        },
+        {
+          "latent_id": 17955,
+          "mu_pos": 1.6693,
+          "mu_neg": 1.5194,
+          "raw_gap": 0.15,
+          "pos_active_freq": 0.6,
+          "neg_active_freq": 0.6,
+          "mu_confound_semantic_no_cue": 3.6757,
+          "mu_confound_cue_without_meaning": 0.723,
+          "confound_selectivity": 2.9527,
+          "composite_score": 0.1275
+        },
+        {
+          "latent_id": 3276,
+          "mu_pos": 1.2237,
+          "mu_neg": 0.9215,
+          "raw_gap": 0.3022,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 1.2435,
+          "mu_confound_cue_without_meaning": 3.2807,
+          "confound_selectivity": -2.0373,
+          "composite_score": 0.0756
+        },
+        {
+          "latent_id": 3015,
+          "mu_pos": 1.699,
+          "mu_neg": 1.6271,
+          "raw_gap": 0.0719,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.7,
+          "mu_confound_semantic_no_cue": 2.0252,
+          "mu_confound_cue_without_meaning": 1.9404,
+          "confound_selectivity": 0.0848,
+          "composite_score": 0.0683
+        },
+        {
+          "latent_id": 2533,
+          "mu_pos": 2.9886,
+          "mu_neg": 2.9014,
+          "raw_gap": 0.0873,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 1.3714,
+          "mu_confound_cue_without_meaning": 1.2011,
+          "confound_selectivity": 0.1703,
+          "composite_score": 0.0655
+        },
+        {
+          "latent_id": 13393,
+          "mu_pos": 1.4335,
+          "mu_neg": 1.1912,
+          "raw_gap": 0.2423,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 1.2193,
+          "mu_confound_cue_without_meaning": 3.542,
+          "confound_selectivity": -2.3228,
+          "composite_score": 0.0606
+        },
+        {
+          "latent_id": 23743,
+          "mu_pos": 3.1732,
+          "mu_neg": 3.1507,
+          "raw_gap": 0.0224,
+          "pos_active_freq": 0.9,
+          "neg_active_freq": 0.9,
+          "mu_confound_semantic_no_cue": 2.8829,
+          "mu_confound_cue_without_meaning": 2.5681,
+          "confound_selectivity": 0.3148,
+          "composite_score": 0.0258
+        },
+        {
+          "latent_id": 14784,
+          "mu_pos": 2.1369,
+          "mu_neg": 2.0476,
+          "raw_gap": 0.0894,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.6703,
+          "mu_confound_cue_without_meaning": 3.2693,
+          "confound_selectivity": -2.599,
+          "composite_score": 0.0223
+        },
+        {
+          "latent_id": 19016,
+          "mu_pos": 0.7349,
+          "mu_neg": 0.6593,
+          "raw_gap": 0.0755,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.0873,
+          "mu_confound_cue_without_meaning": 0.7104,
+          "confound_selectivity": -0.6231,
+          "composite_score": 0.0189
+        },
+        {
+          "latent_id": 22662,
+          "mu_pos": 0.4624,
+          "mu_neg": 0.4037,
+          "raw_gap": 0.0588,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.0,
+          "mu_confound_cue_without_meaning": 0.2337,
+          "confound_selectivity": -0.2337,
+          "composite_score": 0.0147
+        },
+        {
+          "latent_id": 14092,
+          "mu_pos": 0.3196,
+          "mu_neg": 0.2746,
+          "raw_gap": 0.0451,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.4,
+          "mu_confound_semantic_no_cue": 0.0614,
+          "mu_confound_cue_without_meaning": 1.4217,
+          "confound_selectivity": -1.3603,
+          "composite_score": 0.0113
+        },
+        {
+          "latent_id": 9873,
+          "mu_pos": 2.2442,
+          "mu_neg": 2.2425,
+          "raw_gap": 0.0017,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 6.2227,
+          "mu_confound_cue_without_meaning": 2.9959,
+          "confound_selectivity": 3.2268,
+          "composite_score": 0.0013
+        }
+      ],
+      "top_15_by_raw_gap": [
+        {
+          "latent_id": 1786,
+          "mu_pos": 1.9706,
+          "mu_neg": 1.2975,
+          "raw_gap": 0.6732,
+          "pos_active_freq": 0.8,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 1.3105,
+          "mu_confound_cue_without_meaning": 0.5124,
+          "confound_selectivity": 0.7981,
+          "composite_score": 0.7068
+        },
+        {
+          "latent_id": 3276,
+          "mu_pos": 1.2237,
+          "mu_neg": 0.9215,
+          "raw_gap": 0.3022,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 1.2435,
+          "mu_confound_cue_without_meaning": 3.2807,
+          "confound_selectivity": -2.0373,
+          "composite_score": 0.0756
+        },
+        {
+          "latent_id": 17131,
+          "mu_pos": 0.4343,
+          "mu_neg": 0.1881,
+          "raw_gap": 0.2462,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.3,
+          "mu_confound_semantic_no_cue": 0.4691,
+          "mu_confound_cue_without_meaning": 0.12,
+          "confound_selectivity": 0.3491,
+          "composite_score": 0.1846
+        },
+        {
+          "latent_id": 13393,
+          "mu_pos": 1.4335,
+          "mu_neg": 1.1912,
+          "raw_gap": 0.2423,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 1.2193,
+          "mu_confound_cue_without_meaning": 3.542,
+          "confound_selectivity": -2.3228,
+          "composite_score": 0.0606
+        },
+        {
+          "latent_id": 17955,
+          "mu_pos": 1.6693,
+          "mu_neg": 1.5194,
+          "raw_gap": 0.15,
+          "pos_active_freq": 0.6,
+          "neg_active_freq": 0.6,
+          "mu_confound_semantic_no_cue": 3.6757,
+          "mu_confound_cue_without_meaning": 0.723,
+          "confound_selectivity": 2.9527,
+          "composite_score": 0.1275
+        },
+        {
+          "latent_id": 14784,
+          "mu_pos": 2.1369,
+          "mu_neg": 2.0476,
+          "raw_gap": 0.0894,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.6703,
+          "mu_confound_cue_without_meaning": 3.2693,
+          "confound_selectivity": -2.599,
+          "composite_score": 0.0223
+        },
+        {
+          "latent_id": 2533,
+          "mu_pos": 2.9886,
+          "mu_neg": 2.9014,
+          "raw_gap": 0.0873,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 1.3714,
+          "mu_confound_cue_without_meaning": 1.2011,
+          "confound_selectivity": 0.1703,
+          "composite_score": 0.0655
+        },
+        {
+          "latent_id": 19016,
+          "mu_pos": 0.7349,
+          "mu_neg": 0.6593,
+          "raw_gap": 0.0755,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.0873,
+          "mu_confound_cue_without_meaning": 0.7104,
+          "confound_selectivity": -0.6231,
+          "composite_score": 0.0189
+        },
+        {
+          "latent_id": 3015,
+          "mu_pos": 1.699,
+          "mu_neg": 1.6271,
+          "raw_gap": 0.0719,
+          "pos_active_freq": 0.7,
+          "neg_active_freq": 0.7,
+          "mu_confound_semantic_no_cue": 2.0252,
+          "mu_confound_cue_without_meaning": 1.9404,
+          "confound_selectivity": 0.0848,
+          "composite_score": 0.0683
+        },
+        {
+          "latent_id": 22662,
+          "mu_pos": 0.4624,
+          "mu_neg": 0.4037,
+          "raw_gap": 0.0588,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 0.0,
+          "mu_confound_cue_without_meaning": 0.2337,
+          "confound_selectivity": -0.2337,
+          "composite_score": 0.0147
+        },
+        {
+          "latent_id": 14092,
+          "mu_pos": 0.3196,
+          "mu_neg": 0.2746,
+          "raw_gap": 0.0451,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.4,
+          "mu_confound_semantic_no_cue": 0.0614,
+          "mu_confound_cue_without_meaning": 1.4217,
+          "confound_selectivity": -1.3603,
+          "composite_score": 0.0113
+        },
+        {
+          "latent_id": 23743,
+          "mu_pos": 3.1732,
+          "mu_neg": 3.1507,
+          "raw_gap": 0.0224,
+          "pos_active_freq": 0.9,
+          "neg_active_freq": 0.9,
+          "mu_confound_semantic_no_cue": 2.8829,
+          "mu_confound_cue_without_meaning": 2.5681,
+          "confound_selectivity": 0.3148,
+          "composite_score": 0.0258
+        },
+        {
+          "latent_id": 9873,
+          "mu_pos": 2.2442,
+          "mu_neg": 2.2425,
+          "raw_gap": 0.0017,
+          "pos_active_freq": 0.5,
+          "neg_active_freq": 0.5,
+          "mu_confound_semantic_no_cue": 6.2227,
+          "mu_confound_cue_without_meaning": 2.9959,
+          "confound_selectivity": 3.2268,
+          "composite_score": 0.0013
+        }
+      ]
+    }
+  }
+}

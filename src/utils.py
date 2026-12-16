@@ -107,8 +107,8 @@ class ResourceTracker:
 
 def load_model_and_sae(device: str = "cpu") -> tuple[Any, Any]:
     """Load frozen GPT-2 Small and SAELens pretrained SAE (v5 and v6+ compatible)."""
-    from sae_lens import SAE
-    from transformer_lens import HookedTransformer
+    from sae_lens import SAE  # type: ignore[import-not-found]
+    from transformer_lens import HookedTransformer  # type: ignore[import-not-found]
 
     torch.set_grad_enabled(False)
     model = HookedTransformer.from_pretrained(MODEL_NAME, device=device)

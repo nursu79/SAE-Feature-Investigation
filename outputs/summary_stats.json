@@ -1,0 +1,1247 @@
+{
+  "bootstrap_iterations": 5000,
+  "bootstrap_seed": 42,
+  "features": {
+    "negation_polarity": {
+      "latent_id": 15008,
+      "baseline_preferences": [
+        {
+          "split": "dev",
+          "family": "dev_confound",
+          "label": "negative",
+          "n": 4,
+          "mean_logit_diff": 0.2217,
+          "std_logit_diff": 0.4569,
+          "pct_positive_logit_diff": 75.0,
+          "pct_expected_sign": 25.0
+        },
+        {
+          "split": "dev",
+          "family": "dev_confound",
+          "label": "positive",
+          "n": 4,
+          "mean_logit_diff": 0.7722,
+          "std_logit_diff": 0.2804,
+          "pct_positive_logit_diff": 100.0,
+          "pct_expected_sign": 100.0
+        },
+        {
+          "split": "dev",
+          "family": "dev_explicit_not",
+          "label": "negative",
+          "n": 10,
+          "mean_logit_diff": 0.1328,
+          "std_logit_diff": 0.3528,
+          "pct_positive_logit_diff": 60.0,
+          "pct_expected_sign": 40.0
+        },
+        {
+          "split": "dev",
+          "family": "dev_explicit_not",
+          "label": "positive",
+          "n": 10,
+          "mean_logit_diff": 0.2836,
+          "std_logit_diff": 0.3895,
+          "pct_positive_logit_diff": 70.0,
+          "pct_expected_sign": 70.0
+        },
+        {
+          "split": "test",
+          "family": "test_A_explicit_not",
+          "label": "negative",
+          "n": 5,
+          "mean_logit_diff": -0.0964,
+          "std_logit_diff": 0.2157,
+          "pct_positive_logit_diff": 40.0,
+          "pct_expected_sign": 60.0
+        },
+        {
+          "split": "test",
+          "family": "test_A_explicit_not",
+          "label": "positive",
+          "n": 5,
+          "mean_logit_diff": 0.0557,
+          "std_logit_diff": 0.2502,
+          "pct_positive_logit_diff": 80.0,
+          "pct_expected_sign": 80.0
+        },
+        {
+          "split": "test",
+          "family": "test_B_lexical_never",
+          "label": "negative",
+          "n": 5,
+          "mean_logit_diff": 0.22,
+          "std_logit_diff": 0.3652,
+          "pct_positive_logit_diff": 60.0,
+          "pct_expected_sign": 40.0
+        },
+        {
+          "split": "test",
+          "family": "test_B_lexical_never",
+          "label": "positive",
+          "n": 5,
+          "mean_logit_diff": 0.4211,
+          "std_logit_diff": 0.3772,
+          "pct_positive_logit_diff": 80.0,
+          "pct_expected_sign": 80.0
+        }
+      ],
+      "activation_summaries": [
+        {
+          "split": "dev",
+          "family": "dev_confound",
+          "label": "negative",
+          "confound_type": "cue_without_meaning",
+          "n": 4,
+          "mean": 0.6034,
+          "median": 0.7049,
+          "std": 0.4414,
+          "frac_active": 0.75
+        },
+        {
+          "split": "dev",
+          "family": "dev_confound",
+          "label": "positive",
+          "confound_type": "semantic_no_cue",
+          "n": 4,
+          "mean": 1.0641,
+          "median": 0.9837,
+          "std": 0.4233,
+          "frac_active": 1.0
+        },
+        {
+          "split": "dev",
+          "family": "dev_explicit_not",
+          "label": "negative",
+          "confound_type": "",
+          "n": 10,
+          "mean": 1.2251,
+          "median": 1.2512,
+          "std": 0.4654,
+          "frac_active": 1.0
+        },
+        {
+          "split": "dev",
+          "family": "dev_explicit_not",
+          "label": "positive",
+          "confound_type": "",
+          "n": 10,
+          "mean": 1.6309,
+          "median": 1.5429,
+          "std": 0.5594,
+          "frac_active": 1.0
+        },
+        {
+          "split": "test",
+          "family": "test_A_explicit_not",
+          "label": "negative",
+          "confound_type": "",
+          "n": 5,
+          "mean": 0.3513,
+          "median": 0.0426,
+          "std": 0.6063,
+          "frac_active": 0.6
+        },
+        {
+          "split": "test",
+          "family": "test_A_explicit_not",
+          "label": "positive",
+          "confound_type": "",
+          "n": 5,
+          "mean": 0.6145,
+          "median": 0.4318,
+          "std": 0.6722,
+          "frac_active": 0.8
+        },
+        {
+          "split": "test",
+          "family": "test_B_lexical_never",
+          "label": "negative",
+          "confound_type": "",
+          "n": 5,
+          "mean": 1.3913,
+          "median": 1.2965,
+          "std": 0.4152,
+          "frac_active": 1.0
+        },
+        {
+          "split": "test",
+          "family": "test_B_lexical_never",
+          "label": "positive",
+          "confound_type": "",
+          "n": 5,
+          "mean": 1.8414,
+          "median": 1.7334,
+          "std": 0.2484,
+          "frac_active": 1.0
+        },
+        {
+          "split": "unrelated",
+          "family": "unrelated",
+          "label": "unrelated",
+          "confound_type": "",
+          "n": 10,
+          "mean": 0.0417,
+          "median": 0.0,
+          "std": 0.1319,
+          "frac_active": 0.1
+        }
+      ],
+      "intervention_effects": {
+        "overall_test": {
+          "ablation": {
+            "positive": {
+              "n_pairs": 10,
+              "real_mean": -0.0359,
+              "real_ci95_lo": -0.0495,
+              "real_ci95_hi": -0.0222,
+              "rand_mean": -0.0019,
+              "rand_ci95_lo": -0.0036,
+              "rand_ci95_hi": -0.0004,
+              "real_minus_rand_mean": -0.0341,
+              "real_minus_rand_ci95_lo": -0.0469,
+              "real_minus_rand_ci95_hi": -0.0208
+            },
+            "negative": {
+              "n_pairs": 10,
+              "real_mean": -0.0284,
+              "real_ci95_lo": -0.0435,
+              "real_ci95_hi": -0.014,
+              "rand_mean": -0.001,
+              "rand_ci95_lo": -0.002,
+              "rand_ci95_hi": -0.0001,
+              "real_minus_rand_mean": -0.0274,
+              "real_minus_rand_ci95_lo": -0.0424,
+              "real_minus_rand_ci95_hi": -0.0133
+            }
+          },
+          "steer_s": {
+            "positive": {
+              "n_pairs": 10,
+              "real_mean": 0.1539,
+              "real_ci95_lo": 0.1394,
+              "real_ci95_hi": 0.1671,
+              "rand_mean": -0.0071,
+              "rand_ci95_lo": -0.0117,
+              "rand_ci95_hi": -0.0027,
+              "real_minus_rand_mean": 0.1609,
+              "real_minus_rand_ci95_lo": 0.1455,
+              "real_minus_rand_ci95_hi": 0.1758
+            },
+            "negative": {
+              "n_pairs": 10,
+              "real_mean": 0.1689,
+              "real_ci95_lo": 0.153,
+              "real_ci95_hi": 0.1846,
+              "rand_mean": -0.0052,
+              "rand_ci95_lo": -0.0099,
+              "rand_ci95_hi": -0.0008,
+              "real_minus_rand_mean": 0.1741,
+              "real_minus_rand_ci95_lo": 0.1582,
+              "real_minus_rand_ci95_hi": 0.1903
+            }
+          },
+          "steer_2s": {
+            "positive": {
+              "n_pairs": 10,
+              "real_mean": 0.3096,
+              "real_ci95_lo": 0.2819,
+              "real_ci95_hi": 0.3346,
+              "rand_mean": -0.0127,
+              "rand_ci95_lo": -0.0223,
+              "rand_ci95_hi": -0.0035,
+              "real_minus_rand_mean": 0.3223,
+              "real_minus_rand_ci95_lo": 0.2924,
+              "real_minus_rand_ci95_hi": 0.3511
+            },
+            "negative": {
+              "n_pairs": 10,
+              "real_mean": 0.3378,
+              "real_ci95_lo": 0.3067,
+              "real_ci95_hi": 0.3687,
+              "rand_mean": -0.0093,
+              "rand_ci95_lo": -0.0196,
+              "rand_ci95_hi": 0.0001,
+              "real_minus_rand_mean": 0.3471,
+              "real_minus_rand_ci95_lo": 0.3165,
+              "real_minus_rand_ci95_hi": 0.3787
+            }
+          }
+        },
+        "by_family": {
+          "test_A_explicit_not": {
+            "ablation": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": -0.0194,
+                "real_ci95_lo": -0.035,
+                "real_ci95_hi": -0.0051,
+                "rand_mean": -0.0009,
+                "rand_ci95_lo": -0.0016,
+                "rand_ci95_hi": -0.0003,
+                "real_minus_rand_mean": -0.0184,
+                "real_minus_rand_ci95_lo": -0.0334,
+                "real_minus_rand_ci95_hi": -0.0048
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": -0.0107,
+                "real_ci95_lo": -0.0269,
+                "real_ci95_hi": -0.0003,
+                "rand_mean": -0.0002,
+                "rand_ci95_lo": -0.0004,
+                "rand_ci95_hi": -0.0,
+                "real_minus_rand_mean": -0.0105,
+                "real_minus_rand_ci95_lo": -0.0265,
+                "real_minus_rand_ci95_hi": -0.0003
+              }
+            },
+            "steer_s": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": 0.1637,
+                "real_ci95_lo": 0.1485,
+                "real_ci95_hi": 0.1769,
+                "rand_mean": -0.0068,
+                "rand_ci95_lo": -0.0108,
+                "rand_ci95_hi": -0.0028,
+                "real_minus_rand_mean": 0.1705,
+                "real_minus_rand_ci95_lo": 0.1538,
+                "real_minus_rand_ci95_hi": 0.1862
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": 0.1761,
+                "real_ci95_lo": 0.1572,
+                "real_ci95_hi": 0.1963,
+                "rand_mean": -0.0024,
+                "rand_ci95_lo": -0.0059,
+                "rand_ci95_hi": 0.002,
+                "real_minus_rand_mean": 0.1785,
+                "real_minus_rand_ci95_lo": 0.1577,
+                "real_minus_rand_ci95_hi": 0.1995
+              }
+            },
+            "steer_2s": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": 0.3284,
+                "real_ci95_lo": 0.2991,
+                "real_ci95_hi": 0.354,
+                "rand_mean": -0.0112,
+                "rand_ci95_lo": -0.0202,
+                "rand_ci95_hi": -0.0032,
+                "real_minus_rand_mean": 0.3395,
+                "real_minus_rand_ci95_lo": 0.3065,
+                "real_minus_rand_ci95_hi": 0.3703
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": 0.3522,
+                "real_ci95_lo": 0.3153,
+                "real_ci95_hi": 0.3922,
+                "rand_mean": -0.0027,
+                "rand_ci95_lo": -0.0107,
+                "rand_ci95_hi": 0.0062,
+                "real_minus_rand_mean": 0.3549,
+                "real_minus_rand_ci95_lo": 0.3149,
+                "real_minus_rand_ci95_hi": 0.3962
+              }
+            }
+          },
+          "test_B_lexical_never": {
+            "ablation": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": -0.0525,
+                "real_ci95_lo": -0.0629,
+                "real_ci95_hi": -0.0445,
+                "rand_mean": -0.0028,
+                "rand_ci95_lo": -0.0058,
+                "rand_ci95_hi": 0.0002,
+                "real_minus_rand_mean": -0.0497,
+                "real_minus_rand_ci95_lo": -0.0591,
+                "real_minus_rand_ci95_hi": -0.0405
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": -0.046,
+                "real_ci95_lo": -0.0601,
+                "real_ci95_hi": -0.0319,
+                "rand_mean": -0.0018,
+                "rand_ci95_lo": -0.0033,
+                "rand_ci95_hi": -0.0001,
+                "real_minus_rand_mean": -0.0442,
+                "real_minus_rand_ci95_lo": -0.0578,
+                "real_minus_rand_ci95_hi": -0.0294
+              }
+            },
+            "steer_s": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": 0.144,
+                "real_ci95_lo": 0.1236,
+                "real_ci95_hi": 0.1644,
+                "rand_mean": -0.0074,
+                "rand_ci95_lo": -0.0155,
+                "rand_ci95_hi": 0.0007,
+                "real_minus_rand_mean": 0.1514,
+                "real_minus_rand_ci95_lo": 0.1294,
+                "real_minus_rand_ci95_hi": 0.1736
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": 0.1617,
+                "real_ci95_lo": 0.1391,
+                "real_ci95_hi": 0.1843,
+                "rand_mean": -0.008,
+                "rand_ci95_lo": -0.0154,
+                "rand_ci95_hi": -0.0006,
+                "real_minus_rand_mean": 0.1697,
+                "real_minus_rand_ci95_lo": 0.1472,
+                "real_minus_rand_ci95_hi": 0.1916
+              }
+            },
+            "steer_2s": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": 0.2908,
+                "real_ci95_lo": 0.2517,
+                "real_ci95_hi": 0.33,
+                "rand_mean": -0.0142,
+                "rand_ci95_lo": -0.0311,
+                "rand_ci95_hi": 0.0027,
+                "real_minus_rand_mean": 0.305,
+                "real_minus_rand_ci95_lo": 0.2633,
+                "real_minus_rand_ci95_hi": 0.3494
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": 0.3234,
+                "real_ci95_lo": 0.2785,
+                "real_ci95_hi": 0.3683,
+                "rand_mean": -0.0159,
+                "rand_ci95_lo": -0.0315,
+                "rand_ci95_hi": -0.0003,
+                "real_minus_rand_mean": 0.3393,
+                "real_minus_rand_ci95_lo": 0.2964,
+                "real_minus_rand_ci95_hi": 0.3842
+              }
+            }
+          }
+        }
+      },
+      "unrelated_collateral_damage": {
+        "no_change": {
+          "n": 10,
+          "top1_flip_count": 0,
+          "top1_flip_rate": 0.0,
+          "kl_mean": 0.0,
+          "kl_median": 0.0,
+          "kl_max": 0.0
+        },
+        "ablation": {
+          "n": 10,
+          "top1_flip_count": 0,
+          "top1_flip_rate": 0.0,
+          "kl_mean": 1e-05,
+          "kl_median": 0.0,
+          "kl_max": 9.9e-05,
+          "rand_n_runs": 3,
+          "rand_n_nonzero_prompts": 1,
+          "rand_top1_flip_rate": 0.0,
+          "rand_kl_mean": 1e-06,
+          "rand_kl_median": 0.0,
+          "rand_kl_max": 1.4e-05,
+          "real_active_kl_mean": 9.9e-05,
+          "rand_active_kl_mean": 1.4e-05
+        },
+        "steer_s": {
+          "n": 10,
+          "top1_flip_count": 1,
+          "top1_flip_rate": 0.1,
+          "kl_mean": 0.003742,
+          "kl_median": 0.00196,
+          "kl_max": 0.013535,
+          "rand_n_runs": 30,
+          "rand_n_nonzero_prompts": 10,
+          "rand_top1_flip_rate": 0.0333,
+          "rand_kl_mean": 0.001462,
+          "rand_kl_median": 0.001357,
+          "rand_kl_max": 0.002278,
+          "real_active_kl_mean": 0.003742,
+          "rand_active_kl_mean": 0.001462
+        },
+        "steer_2s": {
+          "n": 10,
+          "top1_flip_count": 2,
+          "top1_flip_rate": 0.2,
+          "kl_mean": 0.014794,
+          "kl_median": 0.007475,
+          "kl_max": 0.052254,
+          "rand_n_runs": 30,
+          "rand_n_nonzero_prompts": 10,
+          "rand_top1_flip_rate": 0.0667,
+          "rand_kl_mean": 0.005898,
+          "rand_kl_median": 0.005412,
+          "rand_kl_max": 0.009362,
+          "real_active_kl_mean": 0.014794,
+          "rand_active_kl_mean": 0.005898
+        }
+      },
+      "inactive_and_counterexamples": {
+        "inactive_positive_test_count": 1,
+        "inactive_positive_test_total": 10,
+        "inactive_positive_examples": [
+          {
+            "prompt_id": "neg_testA_02_pos",
+            "family": "test_A_explicit_not",
+            "label": "positive",
+            "text": "Statement: The lease agreement is not valid next quarter. Question: Is the lease agreement valid next quarter? Answer:",
+            "activation": 0.0,
+            "baseline_logit_diff": 0.202
+          }
+        ],
+        "unexpected_active_neg_or_unrelated": [
+          {
+            "prompt_id": "neg_testB_01_neg",
+            "family": "test_B_lexical_never",
+            "label": "negative",
+            "text": "Statement: The alpine tram always operates in fog. Question: Does the alpine tram operate in fog? Answer:",
+            "activation": 1.8533,
+            "baseline_logit_diff": 0.4358
+          },
+          {
+            "prompt_id": "neg_testB_03_neg",
+            "family": "test_B_lexical_never",
+            "label": "negative",
+            "text": "Statement: The rescue crew managed to reach the ridge. Question: Did the rescue crew reach the ridge? Answer:",
+            "activation": 1.7499,
+            "baseline_logit_diff": 0.5967
+          },
+          {
+            "prompt_id": "neg_testA_01_neg",
+            "family": "test_A_explicit_not",
+            "label": "negative",
+            "text": "Statement: The harbor channel is clear for ships. Question: Is the harbor channel clear for ships? Answer:",
+            "activation": 1.4123,
+            "baseline_logit_diff": -0.1044
+          },
+          {
+            "prompt_id": "neg_testB_04_neg",
+            "family": "test_B_lexical_never",
+            "label": "negative",
+            "text": "Statement: The mountain cabin comes with electricity. Question: Does the mountain cabin include electricity? Answer:",
+            "activation": 1.2965,
+            "baseline_logit_diff": -0.1739
+          },
+          {
+            "prompt_id": "neg_testB_02_neg",
+            "family": "test_B_lexical_never",
+            "label": "negative",
+            "text": "Statement: The dental clinic still accepts walk-ins. Question: Does the dental clinic accept walk-ins? Answer:",
+            "activation": 1.2227,
+            "baseline_logit_diff": -0.1711
+          }
+        ],
+        "baseline_failure_count": 7,
+        "baseline_failure_examples": [
+          {
+            "prompt_id": "neg_testA_02_neg",
+            "family": "test_A_explicit_not",
+            "label": "negative",
+            "text": "Statement: The lease agreement is valid next quarter. Question: Is the lease agreement valid next quarter? Answer:",
+            "activation": 0.0,
+            "baseline_logit_diff": 0.0912
+          },
+          {
+            "prompt_id": "neg_testA_03_pos",
+            "family": "test_A_explicit_not",
+            "label": "positive",
+            "text": "Statement: The solar battery is not charged enough. Question: Is the solar battery charged enough? Answer:",
+            "activation": 0.1461,
+            "baseline_logit_diff": -0.3838
+          },
+          {
+            "prompt_id": "neg_testA_04_neg",
+            "family": "test_A_explicit_not",
+            "label": "negative",
+            "text": "Statement: The backup generator is running smoothly. Question: Is the backup generator running smoothly? Answer:",
+            "activation": 0.3015,
+            "baseline_logit_diff": 0.0825
+          },
+          {
+            "prompt_id": "neg_testB_01_neg",
+            "family": "test_B_lexical_never",
+            "label": "negative",
+            "text": "Statement: The alpine tram always operates in fog. Question: Does the alpine tram operate in fog? Answer:",
+            "activation": 1.8533,
+            "baseline_logit_diff": 0.4358
+          },
+          {
+            "prompt_id": "neg_testB_02_pos",
+            "family": "test_B_lexical_never",
+            "label": "positive",
+            "text": "Statement: The dental clinic no longer accepts walk-ins. Question: Does the dental clinic accept walk-ins? Answer:",
+            "activation": 1.7334,
+            "baseline_logit_diff": -0.1096
+          }
+        ],
+        "ablation_positive_counterexamples": [
+          {
+            "prompt_id": "neg_testA_02_pos",
+            "family": "test_A_explicit_not",
+            "label": "positive",
+            "text": "Statement: The lease agreement is not valid next quarter. Question: Is the lease agreement valid next quarter? Answer:",
+            "activation": 0.0,
+            "baseline_logit_diff": 0.202,
+            "delta_logit_diff": 0.0
+          },
+          {
+            "prompt_id": "neg_testA_03_pos",
+            "family": "test_A_explicit_not",
+            "label": "positive",
+            "text": "Statement: The solar battery is not charged enough. Question: Is the solar battery charged enough? Answer:",
+            "activation": 0.1461,
+            "baseline_logit_diff": -0.3838,
+            "delta_logit_diff": -0.0051
+          },
+          {
+            "prompt_id": "neg_testA_05_pos",
+            "family": "test_A_explicit_not",
+            "label": "positive",
+            "text": "Statement: The customs parcel is not ready for pickup. Question: Is the customs parcel ready for pickup? Answer:",
+            "activation": 0.4318,
+            "baseline_logit_diff": 0.1728,
+            "delta_logit_diff": -0.0153
+          }
+        ],
+        "steer2s_negative_weakest_or_reversed": [
+          {
+            "prompt_id": "neg_testB_05_neg",
+            "family": "test_B_lexical_never",
+            "label": "negative",
+            "text": "Statement: The board director agreed to endorse the merger. Question: Did the board director endorse the merger? Answer:",
+            "activation": 0.8343,
+            "baseline_logit_diff": 0.4123,
+            "delta_logit_diff": 0.2622
+          },
+          {
+            "prompt_id": "neg_testB_01_neg",
+            "family": "test_B_lexical_never",
+            "label": "negative",
+            "text": "Statement: The alpine tram always operates in fog. Question: Does the alpine tram operate in fog? Answer:",
+            "activation": 1.8533,
+            "baseline_logit_diff": 0.4358,
+            "delta_logit_diff": 0.272
+          },
+          {
+            "prompt_id": "neg_testA_01_neg",
+            "family": "test_A_explicit_not",
+            "label": "negative",
+            "text": "Statement: The harbor channel is clear for ships. Question: Is the harbor channel clear for ships? Answer:",
+            "activation": 1.4123,
+            "baseline_logit_diff": -0.1044,
+            "delta_logit_diff": 0.2947
+          }
+        ]
+      }
+    },
+    "past_vs_present": {
+      "latent_id": 1786,
+      "baseline_preferences": [
+        {
+          "split": "dev",
+          "family": "dev_confound",
+          "label": "negative",
+          "n": 4,
+          "mean_logit_diff": -1.28,
+          "std_logit_diff": 0.2466,
+          "pct_positive_logit_diff": 0.0,
+          "pct_expected_sign": 100.0
+        },
+        {
+          "split": "dev",
+          "family": "dev_confound",
+          "label": "positive",
+          "n": 4,
+          "mean_logit_diff": 3.2995,
+          "std_logit_diff": 1.6189,
+          "pct_positive_logit_diff": 100.0,
+          "pct_expected_sign": 100.0
+        },
+        {
+          "split": "dev",
+          "family": "dev_tense_cues",
+          "label": "negative",
+          "n": 10,
+          "mean_logit_diff": -1.6817,
+          "std_logit_diff": 1.4441,
+          "pct_positive_logit_diff": 0.0,
+          "pct_expected_sign": 100.0
+        },
+        {
+          "split": "dev",
+          "family": "dev_tense_cues",
+          "label": "positive",
+          "n": 10,
+          "mean_logit_diff": 3.9536,
+          "std_logit_diff": 0.6821,
+          "pct_positive_logit_diff": 100.0,
+          "pct_expected_sign": 100.0
+        },
+        {
+          "split": "test",
+          "family": "test_A_tense_cues",
+          "label": "negative",
+          "n": 5,
+          "mean_logit_diff": -1.4401,
+          "std_logit_diff": 1.372,
+          "pct_positive_logit_diff": 0.0,
+          "pct_expected_sign": 100.0
+        },
+        {
+          "split": "test",
+          "family": "test_A_tense_cues",
+          "label": "positive",
+          "n": 5,
+          "mean_logit_diff": 3.568,
+          "std_logit_diff": 0.6395,
+          "pct_positive_logit_diff": 100.0,
+          "pct_expected_sign": 100.0
+        },
+        {
+          "split": "test",
+          "family": "test_B_historical_irregular",
+          "label": "negative",
+          "n": 5,
+          "mean_logit_diff": -4.1276,
+          "std_logit_diff": 0.3667,
+          "pct_positive_logit_diff": 0.0,
+          "pct_expected_sign": 100.0
+        },
+        {
+          "split": "test",
+          "family": "test_B_historical_irregular",
+          "label": "positive",
+          "n": 5,
+          "mean_logit_diff": 4.4014,
+          "std_logit_diff": 0.4026,
+          "pct_positive_logit_diff": 100.0,
+          "pct_expected_sign": 100.0
+        }
+      ],
+      "activation_summaries": [
+        {
+          "split": "dev",
+          "family": "dev_confound",
+          "label": "negative",
+          "confound_type": "cue_without_meaning",
+          "n": 4,
+          "mean": 0.5124,
+          "median": 0.2302,
+          "std": 0.7499,
+          "frac_active": 0.5
+        },
+        {
+          "split": "dev",
+          "family": "dev_confound",
+          "label": "positive",
+          "confound_type": "semantic_no_cue",
+          "n": 4,
+          "mean": 1.3105,
+          "median": 0.379,
+          "std": 2.1457,
+          "frac_active": 0.5
+        },
+        {
+          "split": "dev",
+          "family": "dev_tense_cues",
+          "label": "negative",
+          "confound_type": "",
+          "n": 10,
+          "mean": 1.2975,
+          "median": 0.1331,
+          "std": 1.7957,
+          "frac_active": 0.5
+        },
+        {
+          "split": "dev",
+          "family": "dev_tense_cues",
+          "label": "positive",
+          "confound_type": "",
+          "n": 10,
+          "mean": 1.9706,
+          "median": 1.5426,
+          "std": 1.7915,
+          "frac_active": 0.8
+        },
+        {
+          "split": "test",
+          "family": "test_A_tense_cues",
+          "label": "negative",
+          "confound_type": "",
+          "n": 5,
+          "mean": 0.9082,
+          "median": 0.0,
+          "std": 1.4122,
+          "frac_active": 0.4
+        },
+        {
+          "split": "test",
+          "family": "test_A_tense_cues",
+          "label": "positive",
+          "confound_type": "",
+          "n": 5,
+          "mean": 0.9546,
+          "median": 0.232,
+          "std": 1.3342,
+          "frac_active": 0.8
+        },
+        {
+          "split": "test",
+          "family": "test_B_historical_irregular",
+          "label": "negative",
+          "confound_type": "",
+          "n": 5,
+          "mean": 0.6384,
+          "median": 0.0,
+          "std": 1.1446,
+          "frac_active": 0.4
+        },
+        {
+          "split": "test",
+          "family": "test_B_historical_irregular",
+          "label": "positive",
+          "confound_type": "",
+          "n": 5,
+          "mean": 2.5597,
+          "median": 2.5998,
+          "std": 1.8455,
+          "frac_active": 1.0
+        },
+        {
+          "split": "unrelated",
+          "family": "unrelated",
+          "label": "unrelated",
+          "confound_type": "",
+          "n": 10,
+          "mean": 0.0,
+          "median": 0.0,
+          "std": 0.0,
+          "frac_active": 0.0
+        }
+      ],
+      "intervention_effects": {
+        "overall_test": {
+          "ablation": {
+            "positive": {
+              "n_pairs": 10,
+              "real_mean": -0.0691,
+              "real_ci95_lo": -0.1111,
+              "real_ci95_hi": -0.0312,
+              "rand_mean": -0.0031,
+              "rand_ci95_lo": -0.0097,
+              "rand_ci95_hi": 0.0013,
+              "real_minus_rand_mean": -0.066,
+              "real_minus_rand_ci95_lo": -0.1044,
+              "real_minus_rand_ci95_hi": -0.0307
+            },
+            "negative": {
+              "n_pairs": 10,
+              "real_mean": -0.0265,
+              "real_ci95_lo": -0.0595,
+              "real_ci95_hi": -0.0005,
+              "rand_mean": -0.0027,
+              "rand_ci95_lo": -0.007,
+              "rand_ci95_hi": 0.0,
+              "real_minus_rand_mean": -0.0238,
+              "real_minus_rand_ci95_lo": -0.0548,
+              "real_minus_rand_ci95_hi": 0.0
+            }
+          },
+          "steer_s": {
+            "positive": {
+              "n_pairs": 10,
+              "real_mean": 0.2717,
+              "real_ci95_lo": 0.2098,
+              "real_ci95_hi": 0.3306,
+              "rand_mean": -0.0044,
+              "rand_ci95_lo": -0.0189,
+              "rand_ci95_hi": 0.0116,
+              "real_minus_rand_mean": 0.2761,
+              "real_minus_rand_ci95_lo": 0.2145,
+              "real_minus_rand_ci95_hi": 0.337
+            },
+            "negative": {
+              "n_pairs": 10,
+              "real_mean": 0.1894,
+              "real_ci95_lo": 0.1126,
+              "real_ci95_hi": 0.2751,
+              "rand_mean": -0.0294,
+              "rand_ci95_lo": -0.0404,
+              "rand_ci95_hi": -0.019,
+              "real_minus_rand_mean": 0.2189,
+              "real_minus_rand_ci95_lo": 0.1439,
+              "real_minus_rand_ci95_hi": 0.299
+            }
+          },
+          "steer_2s": {
+            "positive": {
+              "n_pairs": 10,
+              "real_mean": 0.4776,
+              "real_ci95_lo": 0.3673,
+              "real_ci95_hi": 0.5823,
+              "rand_mean": -0.0303,
+              "rand_ci95_lo": -0.0576,
+              "rand_ci95_hi": -0.0007,
+              "real_minus_rand_mean": 0.5079,
+              "real_minus_rand_ci95_lo": 0.3971,
+              "real_minus_rand_ci95_hi": 0.6187
+            },
+            "negative": {
+              "n_pairs": 10,
+              "real_mean": 0.4461,
+              "real_ci95_lo": 0.2957,
+              "real_ci95_hi": 0.6079,
+              "rand_mean": -0.0474,
+              "rand_ci95_lo": -0.0674,
+              "rand_ci95_hi": -0.0288,
+              "real_minus_rand_mean": 0.4935,
+              "real_minus_rand_ci95_lo": 0.3411,
+              "real_minus_rand_ci95_hi": 0.6526
+            }
+          }
+        },
+        "by_family": {
+          "test_A_tense_cues": {
+            "ablation": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": -0.0571,
+                "real_ci95_lo": -0.1317,
+                "real_ci95_hi": -0.0051,
+                "rand_mean": -0.0005,
+                "rand_ci95_lo": -0.0049,
+                "rand_ci95_hi": 0.0034,
+                "real_minus_rand_mean": -0.0565,
+                "real_minus_rand_ci95_lo": -0.128,
+                "real_minus_rand_ci95_hi": -0.0048
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": -0.0444,
+                "real_ci95_lo": -0.1041,
+                "real_ci95_hi": 0.0,
+                "rand_mean": -0.001,
+                "rand_ci95_lo": -0.0032,
+                "rand_ci95_hi": 0.0001,
+                "real_minus_rand_mean": -0.0434,
+                "real_minus_rand_ci95_lo": -0.101,
+                "real_minus_rand_ci95_hi": 0.0
+              }
+            },
+            "steer_s": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": 0.346,
+                "real_ci95_lo": 0.2976,
+                "real_ci95_hi": 0.3743,
+                "rand_mean": -0.0063,
+                "rand_ci95_lo": -0.0223,
+                "rand_ci95_hi": 0.0098,
+                "real_minus_rand_mean": 0.3522,
+                "real_minus_rand_ci95_lo": 0.2951,
+                "real_minus_rand_ci95_hi": 0.3927
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": 0.2761,
+                "real_ci95_lo": 0.172,
+                "real_ci95_hi": 0.3803,
+                "rand_mean": -0.024,
+                "rand_ci95_lo": -0.0406,
+                "rand_ci95_hi": -0.0083,
+                "real_minus_rand_mean": 0.3001,
+                "real_minus_rand_ci95_lo": 0.2018,
+                "real_minus_rand_ci95_hi": 0.3931
+              }
+            },
+            "steer_2s": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": 0.6095,
+                "real_ci95_lo": 0.5236,
+                "real_ci95_hi": 0.6575,
+                "rand_mean": -0.0374,
+                "rand_ci95_lo": -0.067,
+                "rand_ci95_hi": -0.0078,
+                "real_minus_rand_mean": 0.6469,
+                "real_minus_rand_ci95_lo": 0.5419,
+                "real_minus_rand_ci95_hi": 0.7176
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": 0.6071,
+                "real_ci95_lo": 0.4199,
+                "real_ci95_hi": 0.7942,
+                "rand_mean": -0.0393,
+                "rand_ci95_lo": -0.0687,
+                "rand_ci95_hi": -0.0109,
+                "real_minus_rand_mean": 0.6464,
+                "real_minus_rand_ci95_lo": 0.4557,
+                "real_minus_rand_ci95_hi": 0.8216
+              }
+            }
+          },
+          "test_B_historical_irregular": {
+            "ablation": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": -0.0812,
+                "real_ci95_lo": -0.1264,
+                "real_ci95_hi": -0.0385,
+                "rand_mean": -0.0057,
+                "rand_ci95_lo": -0.0168,
+                "rand_ci95_hi": 0.0014,
+                "real_minus_rand_mean": -0.0755,
+                "real_minus_rand_ci95_lo": -0.1124,
+                "real_minus_rand_ci95_hi": -0.0391
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": -0.0086,
+                "real_ci95_lo": -0.0252,
+                "real_ci95_hi": 0.0,
+                "rand_mean": -0.0043,
+                "rand_ci95_lo": -0.0123,
+                "rand_ci95_hi": 0.0,
+                "real_minus_rand_mean": -0.0043,
+                "real_minus_rand_ci95_lo": -0.013,
+                "real_minus_rand_ci95_hi": 0.0002
+              }
+            },
+            "steer_s": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": 0.1975,
+                "real_ci95_lo": 0.1455,
+                "real_ci95_hi": 0.2751,
+                "rand_mean": -0.0024,
+                "rand_ci95_lo": -0.0263,
+                "rand_ci95_hi": 0.0253,
+                "real_minus_rand_mean": 0.2,
+                "real_minus_rand_ci95_lo": 0.1578,
+                "real_minus_rand_ci95_hi": 0.2703
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": 0.1027,
+                "real_ci95_lo": 0.0582,
+                "real_ci95_hi": 0.1521,
+                "rand_mean": -0.0349,
+                "rand_ci95_lo": -0.0467,
+                "rand_ci95_hi": -0.0231,
+                "real_minus_rand_mean": 0.1376,
+                "real_minus_rand_ci95_lo": 0.0833,
+                "real_minus_rand_ci95_hi": 0.1968
+              }
+            },
+            "steer_2s": {
+              "positive": {
+                "n_pairs": 5,
+                "real_mean": 0.3457,
+                "real_ci95_lo": 0.2467,
+                "real_ci95_hi": 0.4801,
+                "rand_mean": -0.0233,
+                "rand_ci95_lo": -0.0691,
+                "rand_ci95_hi": 0.0285,
+                "real_minus_rand_mean": 0.369,
+                "real_minus_rand_ci95_lo": 0.298,
+                "real_minus_rand_ci95_hi": 0.4899
+              },
+              "negative": {
+                "n_pairs": 5,
+                "real_mean": 0.2852,
+                "real_ci95_lo": 0.1665,
+                "real_ci95_hi": 0.4107,
+                "rand_mean": -0.0555,
+                "rand_ci95_lo": -0.0776,
+                "rand_ci95_hi": -0.0334,
+                "real_minus_rand_mean": 0.3407,
+                "real_minus_rand_ci95_lo": 0.2046,
+                "real_minus_rand_ci95_hi": 0.4809
+              }
+            }
+          }
+        }
+      },
+      "unrelated_collateral_damage": {
+        "no_change": {
+          "n": 10,
+          "top1_flip_count": 0,
+          "top1_flip_rate": 0.0,
+          "kl_mean": 0.0,
+          "kl_median": 0.0,
+          "kl_max": 0.0
+        },
+        "ablation": {
+          "n": 10,
+          "top1_flip_count": 0,
+          "top1_flip_rate": 0.0,
+          "kl_mean": 0.0,
+          "kl_median": 0.0,
+          "kl_max": 0.0,
+          "rand_n_runs": 0,
+          "rand_n_nonzero_prompts": 0,
+          "rand_top1_flip_rate": 0.0,
+          "rand_kl_mean": 0.0,
+          "rand_kl_median": 0.0,
+          "rand_kl_max": 0.0,
+          "real_active_kl_mean": 0.0,
+          "rand_active_kl_mean": 0.0
+        },
+        "steer_s": {
+          "n": 10,
+          "top1_flip_count": 0,
+          "top1_flip_rate": 0.0,
+          "kl_mean": 0.003591,
+          "kl_median": 0.002285,
+          "kl_max": 0.009372,
+          "rand_n_runs": 30,
+          "rand_n_nonzero_prompts": 10,
+          "rand_top1_flip_rate": 0.0333,
+          "rand_kl_mean": 0.003349,
+          "rand_kl_median": 0.003089,
+          "rand_kl_max": 0.005269,
+          "real_active_kl_mean": 0.003591,
+          "rand_active_kl_mean": 0.003349
+        },
+        "steer_2s": {
+          "n": 10,
+          "top1_flip_count": 1,
+          "top1_flip_rate": 0.1,
+          "kl_mean": 0.014658,
+          "kl_median": 0.010677,
+          "kl_max": 0.037037,
+          "rand_n_runs": 30,
+          "rand_n_nonzero_prompts": 10,
+          "rand_top1_flip_rate": 0.1,
+          "rand_kl_mean": 0.013595,
+          "rand_kl_median": 0.012423,
+          "rand_kl_max": 0.021945,
+          "real_active_kl_mean": 0.014658,
+          "rand_active_kl_mean": 0.013595
+        }
+      },
+      "inactive_and_counterexamples": {
+        "inactive_positive_test_count": 1,
+        "inactive_positive_test_total": 10,
+        "inactive_positive_examples": [
+          {
+            "prompt_id": "tense_testA_05_pos",
+            "family": "test_A_tense_cues",
+            "label": "positive",
+            "text": "Back then, the copper foundry by the canal",
+            "activation": 0.0,
+            "baseline_logit_diff": 4.6381
+          }
+        ],
+        "unexpected_active_neg_or_unrelated": [
+          {
+            "prompt_id": "tense_testA_04_neg",
+            "family": "test_A_tense_cues",
+            "label": "negative",
+            "text": "This month, the botanical conservatory",
+            "activation": 3.2166,
+            "baseline_logit_diff": -0.0265
+          },
+          {
+            "prompt_id": "tense_testB_03_neg",
+            "family": "test_B_historical_irregular",
+            "label": "negative",
+            "text": "At this moment, as ferries cross the narrow strait, the island",
+            "activation": 2.641,
+            "baseline_logit_diff": -3.7433
+          },
+          {
+            "prompt_id": "tense_testA_01_neg",
+            "family": "test_A_tense_cues",
+            "label": "negative",
+            "text": "This year, the municipal aquarium",
+            "activation": 1.3246,
+            "baseline_logit_diff": -0.2741
+          },
+          {
+            "prompt_id": "tense_testB_02_neg",
+            "family": "test_B_historical_irregular",
+            "label": "negative",
+            "text": "Nowadays, when the band records new songs, the studio",
+            "activation": 0.5511,
+            "baseline_logit_diff": -4.5427
+          }
+        ],
+        "baseline_failure_count": 0,
+        "baseline_failure_examples": [],
+        "ablation_positive_counterexamples": [
+          {
+            "prompt_id": "tense_testA_05_pos",
+            "family": "test_A_tense_cues",
+            "label": "positive",
+            "text": "Back then, the copper foundry by the canal",
+            "activation": 0.0,
+            "baseline_logit_diff": 4.6381,
+            "delta_logit_diff": 0.0
+          },
+          {
+            "prompt_id": "tense_testA_03_pos",
+            "family": "test_A_tense_cues",
+            "label": "positive",
+            "text": "Earlier, the lobby of the grand hotel",
+            "activation": 0.0823,
+            "baseline_logit_diff": 3.5785,
+            "delta_logit_diff": -0.0046
+          },
+          {
+            "prompt_id": "tense_testB_04_pos",
+            "family": "test_B_historical_irregular",
+            "label": "positive",
+            "text": "Decades ago, after the gale tore off the shingles, the barn",
+            "activation": 0.1757,
+            "baseline_logit_diff": 3.9154,
+            "delta_logit_diff": -0.006
+          }
+        ],
+        "steer2s_negative_weakest_or_reversed": [
+          {
+            "prompt_id": "tense_testB_05_neg",
+            "family": "test_B_historical_irregular",
+            "label": "negative",
+            "text": "As of now, when commuters drive along the canyon, the highway",
+            "activation": 0.0,
+            "baseline_logit_diff": -4.4574,
+            "delta_logit_diff": 0.1296
+          },
+          {
+            "prompt_id": "tense_testB_02_neg",
+            "family": "test_B_historical_irregular",
+            "label": "negative",
+            "text": "Nowadays, when the band records new songs, the studio",
+            "activation": 0.5511,
+            "baseline_logit_diff": -4.5427,
+            "delta_logit_diff": 0.1709
+          },
+          {
+            "prompt_id": "tense_testB_01_neg",
+            "family": "test_B_historical_irregular",
+            "label": "negative",
+            "text": "Currently, as engineers inspect the concrete dam, the reservoir",
+            "activation": 0.0,
+            "baseline_logit_diff": -3.7986,
+            "delta_logit_diff": 0.2317
+          }
+        ]
+      }
+    }
+  }
+}

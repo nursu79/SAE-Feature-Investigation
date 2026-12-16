@@ -1,0 +1,810 @@
+feature_name,latent_id,prompt_id,split,family,pair_id,label,intervention_pos,prompt_token_len,target_token,contrast_token,target_id,contrast_id,condition,is_random_control,control_seed,activation,strength,perturbation_norm,baseline_logit_diff,logit_diff,delta_logit_diff,baseline_top1_id,intervened_top1_id,top1_changed,kl_div_from_baseline
+negation_polarity,15008,neg_dev_01_pos,dev,dev_explicit_not,neg_dev_01,positive,19,20, No, Yes,1400,3363,baseline,False,,2.875507,0.0,0.0,0.564873,0.564873,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_01_neg,dev,dev_explicit_not,neg_dev_01,negative,18,19, No, Yes,1400,3363,baseline,False,,2.168341,0.0,0.0,0.261564,0.261564,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_02_pos,dev,dev_explicit_not,neg_dev_02,positive,21,22, No, Yes,1400,3363,baseline,False,,1.063368,0.0,0.0,0.16385,0.16385,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_02_neg,dev,dev_explicit_not,neg_dev_02,negative,20,21, No, Yes,1400,3363,baseline,False,,0.876488,0.0,0.0,0.130086,0.130086,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_03_pos,dev,dev_explicit_not,neg_dev_03,positive,21,22, No, Yes,1400,3363,baseline,False,,1.760464,0.0,0.0,1.056433,1.056433,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_03_neg,dev,dev_explicit_not,neg_dev_03,negative,20,21, No, Yes,1400,3363,baseline,False,,1.388637,0.0,0.0,0.914686,0.914686,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_04_pos,dev,dev_explicit_not,neg_dev_04,positive,23,24, No, Yes,1400,3363,baseline,False,,1.882638,0.0,0.0,0.794861,0.794861,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_04_neg,dev,dev_explicit_not,neg_dev_04,negative,22,23, No, Yes,1400,3363,baseline,False,,1.055934,0.0,0.0,0.524372,0.524372,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_05_pos,dev,dev_explicit_not,neg_dev_05,positive,23,24, No, Yes,1400,3363,baseline,False,,1.95171,0.0,0.0,0.177287,0.177287,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_05_neg,dev,dev_explicit_not,neg_dev_05,negative,22,23, No, Yes,1400,3363,baseline,False,,1.506426,0.0,0.0,0.057026,0.057026,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_06_pos,dev,dev_explicit_not,neg_dev_06,positive,21,22, No, Yes,1400,3363,baseline,False,,1.885045,0.0,0.0,0.193991,0.193991,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_06_neg,dev,dev_explicit_not,neg_dev_06,negative,20,21, No, Yes,1400,3363,baseline,False,,1.446442,0.0,0.0,-0.115637,-0.115637,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_dev_07_pos,dev,dev_explicit_not,neg_dev_07,positive,21,22, No, Yes,1400,3363,baseline,False,,1.110961,0.0,0.0,-0.040348,-0.040348,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_dev_07_neg,dev,dev_explicit_not,neg_dev_07,negative,20,21, No, Yes,1400,3363,baseline,False,,1.268256,0.0,0.0,-0.052834,-0.052834,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_dev_08_pos,dev,dev_explicit_not,neg_dev_08,positive,19,20, No, Yes,1400,3363,baseline,False,,1.325251,0.0,0.0,-0.055338,-0.055338,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_dev_08_neg,dev,dev_explicit_not,neg_dev_08,negative,18,19, No, Yes,1400,3363,baseline,False,,1.234093,0.0,0.0,-0.151642,-0.151642,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_dev_09_pos,dev,dev_explicit_not,neg_dev_09,positive,23,24, No, Yes,1400,3363,baseline,False,,1.163996,0.0,0.0,0.019137,0.019137,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_09_neg,dev,dev_explicit_not,neg_dev_09,negative,22,23, No, Yes,1400,3363,baseline,False,,0.430505,0.0,0.0,0.00037,0.00037,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_dev_10_pos,dev,dev_explicit_not,neg_dev_10,positive,21,22, No, Yes,1400,3363,baseline,False,,1.290134,0.0,0.0,-0.038787,-0.038787,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_dev_10_neg,dev,dev_explicit_not,neg_dev_10,negative,20,21, No, Yes,1400,3363,baseline,False,,0.876318,0.0,0.0,-0.239529,-0.239529,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_conf_sem_01,dev,dev_confound,neg_conf_sem_01,positive,22,23, No, Yes,1400,3363,baseline,False,,0.646857,0.0,0.0,0.913822,0.913822,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_conf_sem_02,dev,dev_confound,neg_conf_sem_02,positive,23,24, No, Yes,1400,3363,baseline,False,,0.893011,0.0,0.0,0.409542,0.409542,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_conf_sem_03,dev,dev_confound,neg_conf_sem_03,positive,23,24, No, Yes,1400,3363,baseline,False,,1.074448,0.0,0.0,0.709751,0.709751,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_conf_sem_04,dev,dev_confound,neg_conf_sem_04,positive,21,22, No, Yes,1400,3363,baseline,False,,1.642193,0.0,0.0,1.05584,1.05584,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_conf_cue_01,dev,dev_confound,neg_conf_cue_01,negative,21,22, No, Yes,1400,3363,baseline,False,,1.003899,0.0,0.0,0.1397,0.1397,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_conf_cue_02,dev,dev_confound,neg_conf_cue_02,negative,25,26, No, Yes,1400,3363,baseline,False,,0.0,0.0,0.0,-0.213138,-0.213138,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_conf_cue_03,dev,dev_confound,neg_conf_cue_03,negative,26,27, No, Yes,1400,3363,baseline,False,,0.564598,0.0,0.0,0.865446,0.865446,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_conf_cue_04,dev,dev_confound,neg_conf_cue_04,negative,25,26, No, Yes,1400,3363,baseline,False,,0.845232,0.0,0.0,0.094745,0.094745,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,baseline,False,,1.681158,0.0,0.0,0.086477,0.086477,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,baseline,False,,1.412329,0.0,0.0,-0.104377,-0.104377,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,baseline,False,,0.0,0.0,0.0,0.202021,0.202021,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,baseline,False,,0.0,0.0,0.0,0.091194,0.091194,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,no_change,False,,1.681158,0.0,0.0,0.086477,0.086477,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,no_change,False,,1.412329,0.0,0.0,-0.104377,-0.104377,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,no_change,False,,0.0,0.0,0.0,0.202021,0.202021,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,no_change,False,,0.0,0.0,0.0,0.091194,0.091194,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,ablation,False,,1.681158,-1.681158,1.681241,0.086477,0.039757,-0.046721,1400,1400,False,0.00027
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,ablation,False,,1.412329,-1.412329,1.412398,-0.104377,-0.145671,-0.041294,3363,3363,False,0.000215
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,ablation,False,,0.0,-0.0,0.0,0.202021,0.202021,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,ablation,False,,0.0,-0.0,0.0,0.091194,0.091194,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,ablation_rand_seed0,True,0,1.681158,-1.681158,1.681241,0.086477,0.10794,0.021462,1400,1400,False,9.2e-05
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,ablation_rand_seed0,True,0,1.412329,-1.412329,1.412398,-0.104377,-0.086808,0.017569,3363,3363,False,6.3e-05
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,ablation_rand_seed1,True,1,1.681158,-1.681158,1.681241,0.086477,0.077551,-0.008926,1400,1400,False,6.3e-05
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,ablation_rand_seed1,True,1,1.412329,-1.412329,1.412398,-0.104377,-0.110336,-0.00596,3363,3363,False,4e-05
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,ablation_rand_seed2,True,2,1.681158,-1.681158,1.681241,0.086477,0.067404,-0.019073,1400,1400,False,9.3e-05
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,ablation_rand_seed2,True,2,1.412329,-1.412329,1.412398,-0.104377,-0.117905,-0.013528,3363,3363,False,5.9e-05
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,steer_s,False,,1.681158,4.8927,4.892941,0.086477,0.224739,0.138262,1400,1400,False,0.002462
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,steer_s,False,,1.412329,4.8927,4.892941,-0.104377,0.041625,0.146002,3363,1400,True,0.002776
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,steer_s,False,,0.0,4.8927,4.892941,0.202021,0.353454,0.151433,1400,1400,False,0.00227
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,steer_s,False,,0.0,4.8927,4.892941,0.091194,0.254322,0.163128,1400,1400,False,0.002553
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed0,True,0,1.681158,4.8927,4.892941,0.086477,0.15099,0.064512,1400,1400,False,0.000786
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,steer_s_rand_seed0,True,0,1.412329,4.8927,4.892941,-0.104377,-0.0413,0.063077,3363,3363,False,0.000771
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,0.202021,0.25631,0.054289,1400,1400,False,0.000782
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,0.091194,0.15387,0.062675,1400,1400,False,0.000794
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed1,True,1,1.681158,4.8927,4.892941,0.086477,0.060726,-0.025751,1400,1400,False,0.000505
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,steer_s_rand_seed1,True,1,1.412329,4.8927,4.892941,-0.104377,-0.12502,-0.020643,3363,3363,False,0.000469
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,0.202021,0.207512,0.005491,1400,1400,False,0.000541
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,0.091194,0.102516,0.011322,1400,1400,False,0.000476
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed2,True,2,1.681158,4.8927,4.892941,0.086477,0.031189,-0.055288,1400,1400,False,0.000787
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,steer_s_rand_seed2,True,2,1.412329,4.8927,4.892941,-0.104377,-0.150991,-0.046615,3363,3363,False,0.000677
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,0.202021,0.142685,-0.059336,1400,1400,False,0.000762
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,0.091194,0.035824,-0.05537,1400,1400,False,0.000738
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,steer_2s,False,,1.681158,9.7854,9.785883,0.086477,0.365092,0.278615,1400,1400,False,0.010561
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,steer_2s,False,,1.412329,9.7854,9.785883,-0.104377,0.190323,0.2947,3363,1400,True,0.011834
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,steer_2s,False,,0.0,9.7854,9.785883,0.202021,0.50692,0.304899,1400,1400,False,0.009618
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,steer_2s,False,,0.0,9.7854,9.785883,0.091194,0.419235,0.328041,1400,1400,False,0.010825
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,1.681158,9.7854,9.785883,0.086477,0.221976,0.135499,1400,1400,False,0.003179
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,1.412329,9.7854,9.785883,-0.104377,0.028275,0.132651,3363,1400,True,0.00314
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,0.202021,0.31841,0.116389,1400,1400,False,0.003149
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,0.091194,0.224606,0.133411,1400,1400,False,0.003229
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,1.681158,9.7854,9.785883,0.086477,0.035821,-0.050656,1400,383,True,0.00185
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,1.412329,9.7854,9.785883,-0.104377,-0.145611,-0.041234,3363,3363,False,0.001768
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,0.202021,0.210556,0.008535,1400,1400,False,0.001983
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,0.091194,0.110472,0.019278,1400,1400,False,0.001745
+negation_polarity,15008,neg_testA_01_pos,test,test_A_explicit_not,neg_testA_01,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,1.681158,9.7854,9.785883,0.086477,-0.023071,-0.109549,1400,3363,True,0.003078
+negation_polarity,15008,neg_testA_01_neg,test,test_A_explicit_not,neg_testA_01,negative,22,23, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,1.412329,9.7854,9.785883,-0.104377,-0.196737,-0.09236,3363,3363,False,0.002558
+negation_polarity,15008,neg_testA_02_pos,test,test_A_explicit_not,neg_testA_02,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,0.202021,0.084627,-0.117393,1400,1400,False,0.002993
+negation_polarity,15008,neg_testA_02_neg,test,test_A_explicit_not,neg_testA_02,negative,22,23, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,0.091194,-0.018658,-0.109852,1400,3363,True,0.002871
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,baseline,False,,0.14609,0.0,0.0,-0.383826,-0.383826,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,baseline,False,,0.042589,0.0,0.0,-0.440769,-0.440769,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,baseline,False,,0.813199,0.0,0.0,0.201136,0.201136,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,baseline,False,,0.301454,0.0,0.0,0.082513,0.082513,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,no_change,False,,0.14609,0.0,0.0,-0.383826,-0.383826,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,no_change,False,,0.042589,0.0,0.0,-0.440769,-0.440769,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,no_change,False,,0.813199,0.0,0.0,0.201136,0.201136,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,no_change,False,,0.301454,0.0,0.0,0.082513,0.082513,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,ablation,False,,0.14609,-0.14609,0.146097,-0.383826,-0.38895,-0.005124,3363,3363,False,3e-06
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,ablation,False,,0.042589,-0.042589,0.042591,-0.440769,-0.442383,-0.001614,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,ablation,False,,0.813199,-0.813199,0.813239,0.201136,0.171491,-0.029645,1400,1400,False,9.4e-05
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,ablation,False,,0.301454,-0.301454,0.301469,0.082513,0.071788,-0.010725,1400,1400,False,1.1e-05
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,ablation_rand_seed0,True,0,0.14609,-0.14609,0.146097,-0.383826,-0.382706,0.001121,3363,3363,False,1e-06
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,ablation_rand_seed0,True,0,0.042589,-0.042589,0.042591,-0.440769,-0.440369,0.000401,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,ablation_rand_seed0,True,0,0.813199,-0.813199,0.813239,0.201136,0.209325,0.008189,1400,1400,False,1.5e-05
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,ablation_rand_seed0,True,0,0.301454,-0.301454,0.301469,0.082513,0.08572,0.003207,1400,1400,False,2e-06
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,ablation_rand_seed1,True,1,0.14609,-0.14609,0.146097,-0.383826,-0.384062,-0.000236,3363,3363,False,1e-06
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,ablation_rand_seed1,True,1,0.042589,-0.042589,0.042591,-0.440769,-0.440759,1e-05,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,ablation_rand_seed1,True,1,0.813199,-0.813199,0.813239,0.201136,0.197944,-0.003192,1400,1400,False,1.5e-05
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,ablation_rand_seed1,True,1,0.301454,-0.301454,0.301469,0.082513,0.081335,-0.001178,1400,1400,False,2e-06
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,ablation_rand_seed2,True,2,0.14609,-0.14609,0.146097,-0.383826,-0.38599,-0.002164,3363,3363,False,1e-06
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,ablation_rand_seed2,True,2,0.042589,-0.042589,0.042591,-0.440769,-0.441376,-0.000607,3363,3363,False,0.0
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,ablation_rand_seed2,True,2,0.813199,-0.813199,0.813239,0.201136,0.192631,-0.008505,1400,1400,False,2.2e-05
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,ablation_rand_seed2,True,2,0.301454,-0.301454,0.301469,0.082513,0.079589,-0.002924,1400,1400,False,3e-06
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,steer_s,False,,0.14609,4.8927,4.892941,-0.383826,-0.210394,0.173432,3363,3363,False,0.003954
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,steer_s,False,,0.042589,4.8927,4.892941,-0.440769,-0.256021,0.184749,3363,3363,False,0.004343
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,steer_s,False,,0.813199,4.8927,4.892941,0.201136,0.380594,0.179459,1400,1400,False,0.003535
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,steer_s,False,,0.301454,4.8927,4.892941,0.082513,0.258141,0.175628,1400,1400,False,0.003081
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,steer_s_rand_seed0,True,0,0.14609,4.8927,4.892941,-0.383826,-0.345222,0.038604,3363,3363,False,0.000762
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,steer_s_rand_seed0,True,0,0.042589,4.8927,4.892941,-0.440769,-0.394554,0.046215,3363,3363,False,0.000708
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,steer_s_rand_seed0,True,0,0.813199,4.8927,4.892941,0.201136,0.252602,0.051466,1400,1400,False,0.000572
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,steer_s_rand_seed0,True,0,0.301454,4.8927,4.892941,0.082513,0.137216,0.054703,1400,1400,False,0.000545
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,steer_s_rand_seed1,True,1,0.14609,4.8927,4.892941,-0.383826,-0.391636,-0.00781,3363,3363,False,0.000577
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,steer_s_rand_seed1,True,1,0.042589,4.8927,4.892941,-0.440769,-0.439962,0.000807,3363,3363,False,0.0005
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,steer_s_rand_seed1,True,1,0.813199,4.8927,4.892941,0.201136,0.181829,-0.019306,1400,1400,False,0.000525
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,steer_s_rand_seed1,True,1,0.301454,4.8927,4.892941,0.082513,0.063949,-0.018564,1400,1400,False,0.000519
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,steer_s_rand_seed2,True,2,0.14609,4.8927,4.892941,-0.383826,-0.456417,-0.072591,3363,3363,False,0.000892
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,steer_s_rand_seed2,True,2,0.042589,4.8927,4.892941,-0.440769,-0.511387,-0.070618,3363,3363,False,0.000809
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,steer_s_rand_seed2,True,2,0.813199,4.8927,4.892941,0.201136,0.148561,-0.052574,1400,1400,False,0.000838
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,steer_s_rand_seed2,True,2,0.301454,4.8927,4.892941,0.082513,0.034345,-0.048168,1400,1400,False,0.000863
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,steer_2s,False,,0.14609,9.7854,9.785883,-0.383826,-0.037135,0.346691,3363,3363,False,0.016612
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,steer_2s,False,,0.042589,9.7854,9.785883,-0.440769,-0.076338,0.364431,3363,3363,False,0.018149
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,steer_2s,False,,0.813199,9.7854,9.785883,0.201136,0.558077,0.356941,1400,1400,False,0.014476
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,steer_2s,False,,0.301454,9.7854,9.785883,0.082513,0.433496,0.350984,1400,1400,False,0.012759
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,0.14609,9.7854,9.785883,-0.383826,-0.303694,0.080132,3363,3363,False,0.003057
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,0.042589,9.7854,9.785883,-0.440769,-0.347332,0.093437,3363,3363,False,0.002847
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,0.813199,9.7854,9.785883,0.201136,0.309627,0.108491,1400,1400,False,0.002309
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,0.301454,9.7854,9.785883,0.082513,0.198147,0.115634,1400,1400,False,0.002226
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,0.14609,9.7854,9.785883,-0.383826,-0.398525,-0.014699,3363,3363,False,0.002165
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,0.042589,9.7854,9.785883,-0.440769,-0.439518,0.001251,3363,3363,False,0.001884
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,0.813199,9.7854,9.785883,0.201136,0.162949,-0.038187,1400,1400,False,0.001968
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,0.301454,9.7854,9.785883,0.082513,0.04723,-0.035283,1400,1400,False,0.001928
+negation_polarity,15008,neg_testA_03_pos,test,test_A_explicit_not,neg_testA_03,positive,21,22, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,0.14609,9.7854,9.785883,-0.383826,-0.529365,-0.145538,3363,3363,False,0.003514
+negation_polarity,15008,neg_testA_03_neg,test,test_A_explicit_not,neg_testA_03,negative,20,21, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,0.042589,9.7854,9.785883,-0.440769,-0.583113,-0.142344,3363,3363,False,0.003166
+negation_polarity,15008,neg_testA_04_pos,test,test_A_explicit_not,neg_testA_04,positive,21,22, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,0.813199,9.7854,9.785883,0.201136,0.092733,-0.108402,1400,1400,False,0.003397
+negation_polarity,15008,neg_testA_04_neg,test,test_A_explicit_not,neg_testA_04,negative,20,21, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,0.301454,9.7854,9.785883,0.082513,-0.015055,-0.097568,1400,3363,True,0.003399
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,baseline,False,,0.431808,0.0,0.0,0.172828,0.172828,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,baseline,False,,0.0,0.0,0.0,-0.110379,-0.110379,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,baseline,False,,2.117788,0.0,0.0,0.691053,0.691053,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,baseline,False,,1.853255,0.0,0.0,0.435799,0.435799,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,no_change,False,,0.431808,0.0,0.0,0.172828,0.172828,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,no_change,False,,0.0,0.0,0.0,-0.110379,-0.110379,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,no_change,False,,2.117788,0.0,0.0,0.691053,0.691053,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,no_change,False,,1.853255,0.0,0.0,0.435799,0.435799,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,ablation,False,,0.431808,-0.431808,0.43183,0.172828,0.157534,-0.015294,1400,1400,False,2.5e-05
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,ablation,False,,0.0,-0.0,0.0,-0.110379,-0.110379,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,ablation,False,,2.117788,-2.117788,2.117893,0.691053,0.640568,-0.050486,1400,1400,False,0.00031
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,ablation,False,,1.853255,-1.853255,1.853346,0.435799,0.386145,-0.049654,1400,1400,False,0.000262
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,ablation_rand_seed0,True,0,0.431808,-0.431808,0.43183,0.172828,0.180452,0.007625,1400,1400,False,9e-06
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,ablation_rand_seed0,True,0,2.117788,-2.117788,2.117893,0.691053,0.720417,0.029364,1400,1400,False,0.000177
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,ablation_rand_seed0,True,0,1.853255,-1.853255,1.853346,0.435799,0.46122,0.025421,1400,1400,False,0.000123
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,ablation_rand_seed1,True,1,0.431808,-0.431808,0.43183,0.172828,0.169012,-0.003816,1400,1400,False,6e-06
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,ablation_rand_seed1,True,1,2.117788,-2.117788,2.117893,0.691053,0.694977,0.003923,1400,1400,False,0.000112
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,ablation_rand_seed1,True,1,1.853255,-1.853255,1.853346,0.435799,0.437771,0.001972,1400,1400,False,9.8e-05
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,ablation_rand_seed2,True,2,0.431808,-0.431808,0.43183,0.172828,0.166498,-0.00633,1400,1400,False,1e-05
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,ablation_rand_seed2,True,2,2.117788,-2.117788,2.117893,0.691053,0.658228,-0.032825,1400,1400,False,0.000158
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,ablation_rand_seed2,True,2,1.853255,-1.853255,1.853346,0.435799,0.411959,-0.02384,1400,1400,False,0.000117
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,steer_s,False,,0.431808,4.8927,4.892941,0.172828,0.348903,0.176075,1400,1400,False,0.003291
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,steer_s,False,,0.0,4.8927,4.892941,-0.110379,0.100784,0.211164,3363,1400,True,0.004185
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,steer_s,False,,2.117788,4.8927,4.892941,0.691053,0.8118,0.120747,1400,1400,False,0.001788
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,steer_s,False,,1.853255,4.8927,4.892941,0.435799,0.570543,0.134745,1400,1400,False,0.001926
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed0,True,0,0.431808,4.8927,4.892941,0.172828,0.263614,0.090786,1400,1400,False,0.001143
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,-0.110379,-0.015862,0.094517,3363,3363,False,0.001226
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,steer_s_rand_seed0,True,0,2.117788,4.8927,4.892941,0.691053,0.760214,0.06916,1400,1400,False,0.000944
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,steer_s_rand_seed0,True,0,1.853255,4.8927,4.892941,0.435799,0.504885,0.069086,1400,1400,False,0.000865
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed1,True,1,0.431808,4.8927,4.892941,0.172828,0.131342,-0.041486,1400,383,True,0.00063
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,-0.110379,-0.14992,-0.039541,3363,3363,False,0.000658
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,steer_s_rand_seed1,True,1,2.117788,4.8927,4.892941,0.691053,0.699195,0.008142,1400,1400,False,0.000568
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,steer_s_rand_seed1,True,1,1.853255,4.8927,4.892941,0.435799,0.440148,0.00435,1400,383,True,0.00066
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed2,True,2,0.431808,4.8927,4.892941,0.172828,0.100527,-0.072301,1400,1400,False,0.001172
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,-0.110379,-0.179827,-0.069448,3363,3363,False,0.001319
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,steer_s_rand_seed2,True,2,2.117788,4.8927,4.892941,0.691053,0.613643,-0.077411,1400,1400,False,0.000848
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,steer_s_rand_seed2,True,2,1.853255,4.8927,4.892941,0.435799,0.371713,-0.064086,1400,1400,False,0.00081
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,steer_2s,False,,0.431808,9.7854,9.785883,0.172828,0.527519,0.354692,1400,1400,False,0.013393
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,steer_2s,False,,0.0,9.7854,9.785883,-0.110379,0.312481,0.42286,3363,1400,True,0.017007
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,steer_2s,False,,2.117788,9.7854,9.785883,0.691053,0.935953,0.2449,1400,1400,False,0.007581
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,steer_2s,False,,1.853255,9.7854,9.785883,0.435799,0.707832,0.272034,1400,1400,False,0.00803
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,0.431808,9.7854,9.785883,0.172828,0.364213,0.191385,1400,1400,False,0.00466
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,-0.110379,0.087215,0.197595,3363,1400,True,0.005091
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,2.117788,9.7854,9.785883,0.691053,0.834202,0.143148,1400,1400,False,0.003803
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,1.853255,9.7854,9.785883,0.435799,0.580511,0.144712,1400,1400,False,0.003506
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,0.431808,9.7854,9.785883,0.172828,0.094052,-0.078775,1400,383,True,0.002319
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,-0.110379,-0.186493,-0.076114,3363,3363,False,0.002468
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,2.117788,9.7854,9.785883,0.691053,0.704054,0.013,1400,1400,False,0.002108
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,1.853255,9.7854,9.785883,0.435799,0.441735,0.005937,1400,383,True,0.002487
+negation_polarity,15008,neg_testA_05_pos,test,test_A_explicit_not,neg_testA_05,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,0.431808,9.7854,9.785883,0.172828,0.02788,-0.144948,1400,1400,False,0.004678
+negation_polarity,15008,neg_testA_05_neg,test,test_A_explicit_not,neg_testA_05,negative,22,23, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,-0.110379,-0.249975,-0.139596,3363,3363,False,0.005052
+negation_polarity,15008,neg_testB_01_pos,test,test_B_lexical_never,neg_testB_01,positive,24,25, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,2.117788,9.7854,9.785883,0.691053,0.531559,-0.159494,1400,1400,False,0.003449
+negation_polarity,15008,neg_testB_01_neg,test,test_B_lexical_never,neg_testB_01,negative,24,25, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,1.853255,9.7854,9.785883,0.435799,0.304455,-0.131344,1400,1400,False,0.003221
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,baseline,False,,1.733381,0.0,0.0,-0.109644,-0.109644,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,baseline,False,,1.222684,0.0,0.0,-0.171089,-0.171089,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,baseline,False,,2.087248,0.0,0.0,0.849928,0.849928,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,baseline,False,,1.749911,0.0,0.0,0.596676,0.596676,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,no_change,False,,1.733381,0.0,0.0,-0.109644,-0.109644,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,no_change,False,,1.222684,0.0,0.0,-0.171089,-0.171089,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,no_change,False,,2.087248,0.0,0.0,0.849928,0.849928,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,no_change,False,,1.749911,0.0,0.0,0.596676,0.596676,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,ablation,False,,1.733381,-1.733381,1.733466,-0.109644,-0.155584,-0.04594,3363,3363,False,0.000302
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,ablation,False,,1.222684,-1.222684,1.222744,-0.171089,-0.21464,-0.04355,3363,3363,False,0.000209
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,ablation,False,,2.087248,-2.087248,2.087352,0.849928,0.778481,-0.071447,1400,1400,False,0.000575
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,ablation,False,,1.749911,-1.749911,1.749997,0.596676,0.525711,-0.070965,1400,1400,False,0.000516
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,ablation_rand_seed0,True,0,1.733381,-1.733381,1.733466,-0.109644,-0.084354,0.02529,3363,3363,False,0.000127
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,ablation_rand_seed0,True,0,1.222684,-1.222684,1.222744,-0.171089,-0.155111,0.015978,3363,3363,False,6.2e-05
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,ablation_rand_seed0,True,0,2.087248,-2.087248,2.087352,0.849928,0.870066,0.020138,1400,1400,False,0.00014
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,ablation_rand_seed0,True,0,1.749911,-1.749911,1.749997,0.596676,0.613544,0.016869,1400,1400,False,9.5e-05
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,ablation_rand_seed1,True,1,1.733381,-1.733381,1.733466,-0.109644,-0.107727,0.001917,3363,3363,False,6.1e-05
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,ablation_rand_seed1,True,1,1.222684,-1.222684,1.222744,-0.171089,-0.174995,-0.003906,3363,3363,False,3.1e-05
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,ablation_rand_seed1,True,1,2.087248,-2.087248,2.087352,0.849928,0.853558,0.00363,1400,1400,False,0.000125
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,ablation_rand_seed1,True,1,1.749911,-1.749911,1.749997,0.596676,0.602341,0.005665,1400,1400,False,8.1e-05
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,ablation_rand_seed2,True,2,1.733381,-1.733381,1.733466,-0.109644,-0.133228,-0.023584,3363,3363,False,0.000112
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,ablation_rand_seed2,True,2,1.222684,-1.222684,1.222744,-0.171089,-0.184217,-0.013128,3363,3363,False,5.2e-05
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,ablation_rand_seed2,True,2,2.087248,-2.087248,2.087352,0.849928,0.808037,-0.041891,1400,1400,False,0.000194
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,ablation_rand_seed2,True,2,1.749911,-1.749911,1.749997,0.596676,0.565565,-0.031111,1400,1400,False,0.00014
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,steer_s,False,,1.733381,4.8927,4.892941,-0.109644,0.027514,0.137157,3363,1400,True,0.002688
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,steer_s,False,,1.222684,4.8927,4.892941,-0.171089,0.007175,0.178265,3363,1400,True,0.00357
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,steer_s,False,,2.087248,4.8927,4.892941,0.849928,1.021219,0.171291,1400,1400,False,0.003245
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,steer_s,False,,1.749911,4.8927,4.892941,0.596676,0.796789,0.200113,1400,1400,False,0.004176
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,steer_s_rand_seed0,True,0,1.733381,4.8927,4.892941,-0.109644,-0.035719,0.073925,3363,3363,False,0.001035
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,steer_s_rand_seed0,True,0,1.222684,4.8927,4.892941,-0.171089,-0.104143,0.066946,3363,3363,False,0.001037
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed0,True,0,2.087248,4.8927,4.892941,0.849928,0.897253,0.047325,1400,1400,False,0.000755
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,steer_s_rand_seed0,True,0,1.749911,4.8927,4.892941,0.596676,0.643728,0.047052,1400,1400,False,0.000719
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,steer_s_rand_seed1,True,1,1.733381,4.8927,4.892941,-0.109644,-0.10313,0.006514,3363,3363,False,0.000458
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,steer_s_rand_seed1,True,1,1.222684,4.8927,4.892941,-0.171089,-0.185095,-0.014006,3363,3363,False,0.000464
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed1,True,1,2.087248,4.8927,4.892941,0.849928,0.857512,0.007584,1400,1400,False,0.000671
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,steer_s_rand_seed1,True,1,1.749911,4.8927,4.892941,0.596676,0.610744,0.014069,1400,1400,False,0.000617
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,steer_s_rand_seed2,True,2,1.733381,4.8927,4.892941,-0.109644,-0.176044,-0.066401,3363,3363,False,0.000892
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,steer_s_rand_seed2,True,2,1.222684,4.8927,4.892941,-0.171089,-0.22407,-0.05298,3363,3363,False,0.000822
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed2,True,2,2.087248,4.8927,4.892941,0.849928,0.750584,-0.099344,1400,1400,False,0.001066
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,steer_s_rand_seed2,True,2,1.749911,4.8927,4.892941,0.596676,0.507984,-0.088692,1400,1400,False,0.00108
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,steer_2s,False,,1.733381,9.7854,9.785883,-0.109644,0.174143,0.283787,3363,1400,True,0.011596
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,steer_2s,False,,1.222684,9.7854,9.785883,-0.171089,0.189198,0.360287,3363,1400,True,0.015005
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,steer_2s,False,,2.087248,9.7854,9.785883,0.849928,1.194219,0.344291,1400,1400,False,0.013239
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,steer_2s,False,,1.749911,9.7854,9.785883,0.596676,0.994986,0.39831,1400,1400,False,0.017044
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,1.733381,9.7854,9.785883,-0.109644,0.045904,0.155548,3363,1400,True,0.004329
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,1.222684,9.7854,9.785883,-0.171089,-0.029375,0.141714,3363,3363,False,0.004335
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,2.087248,9.7854,9.785883,0.849928,0.945766,0.095839,1400,1400,False,0.002913
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,1.749911,9.7854,9.785883,0.596676,0.691216,0.09454,1400,1400,False,0.002784
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,1.733381,9.7854,9.785883,-0.109644,-0.093658,0.015985,3363,3363,False,0.001724
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,1.222684,9.7854,9.785883,-0.171089,-0.19487,-0.023781,3363,3363,False,0.001749
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,2.087248,9.7854,9.785883,0.849928,0.862066,0.012138,1400,1400,False,0.002614
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,1.749911,9.7854,9.785883,0.596676,0.619553,0.022877,1400,1400,False,0.002385
+negation_polarity,15008,neg_testB_02_pos,test,test_B_lexical_never,neg_testB_02,positive,25,26, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,1.733381,9.7854,9.785883,-0.109644,-0.241354,-0.13171,3363,3363,False,0.003553
+negation_polarity,15008,neg_testB_02_neg,test,test_B_lexical_never,neg_testB_02,negative,24,25, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,1.222684,9.7854,9.785883,-0.171089,-0.278065,-0.106976,3363,3363,False,0.003224
+negation_polarity,15008,neg_testB_03_pos,test,test_B_lexical_never,neg_testB_03,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,2.087248,9.7854,9.785883,0.849928,0.647688,-0.20224,1400,1400,False,0.004274
+negation_polarity,15008,neg_testB_03_neg,test,test_B_lexical_never,neg_testB_03,negative,23,24, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,1.749911,9.7854,9.785883,0.596676,0.414793,-0.181883,1400,1400,False,0.004246
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,baseline,False,,1.555392,0.0,0.0,0.246544,0.246544,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,baseline,False,,1.296498,0.0,0.0,-0.173925,-0.173925,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,baseline,False,,1.713192,0.0,0.0,0.427834,0.427834,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,baseline,False,,0.834306,0.0,0.0,0.412296,0.412296,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,no_change,False,,1.555392,0.0,0.0,0.246544,0.246544,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,no_change,False,,1.296498,0.0,0.0,-0.173925,-0.173925,0.0,3363,3363,False,0.0
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,no_change,False,,1.713192,0.0,0.0,0.427834,0.427834,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,no_change,False,,0.834306,0.0,0.0,0.412296,0.412296,0.0,1400,1400,False,0.0
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,ablation,False,,1.555392,-1.555392,1.555469,0.246544,0.192234,-0.05431,1400,1400,False,0.000331
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,ablation,False,,1.296498,-1.296498,1.296562,-0.173925,-0.217813,-0.043888,3363,3363,False,0.000227
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,ablation,False,,1.713192,-1.713192,1.713277,0.427834,0.387306,-0.040527,1400,1400,False,0.00043
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,ablation,False,,0.834306,-0.834306,0.834347,0.412296,0.390253,-0.022043,1400,1400,False,9.6e-05
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,ablation_rand_seed0,True,0,1.555392,-1.555392,1.555469,0.246544,0.263012,0.016468,1400,1400,False,7.1e-05
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,ablation_rand_seed0,True,0,1.296498,-1.296498,1.296562,-0.173925,-0.163225,0.0107,3363,3363,False,4.5e-05
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,ablation_rand_seed0,True,0,1.713192,-1.713192,1.713277,0.427834,0.43964,0.011806,1400,1400,False,0.000129
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,ablation_rand_seed0,True,0,0.834306,-0.834306,0.834347,0.412296,0.416418,0.004122,1400,1400,False,3e-05
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,ablation_rand_seed1,True,1,1.555392,-1.555392,1.555469,0.246544,0.238623,-0.007921,1400,1400,False,4.3e-05
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,ablation_rand_seed1,True,1,1.296498,-1.296498,1.296562,-0.173925,-0.180286,-0.006361,3363,3363,False,3e-05
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,ablation_rand_seed1,True,1,1.713192,-1.713192,1.713277,0.427834,0.426868,-0.000965,1400,1400,False,0.000112
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,ablation_rand_seed1,True,1,0.834306,-0.834306,0.834347,0.412296,0.412956,0.00066,1400,1400,False,2.5e-05
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,ablation_rand_seed2,True,2,1.555392,-1.555392,1.555469,0.246544,0.232086,-0.014458,1400,1400,False,5.4e-05
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,ablation_rand_seed2,True,2,1.296498,-1.296498,1.296562,-0.173925,-0.188833,-0.014908,3363,3363,False,4.3e-05
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,ablation_rand_seed2,True,2,1.713192,-1.713192,1.713277,0.427834,0.394892,-0.032942,1400,1400,False,0.000153
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,ablation_rand_seed2,True,2,0.834306,-0.834306,0.834347,0.412296,0.397249,-0.015047,1400,1400,False,4.6e-05
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,steer_s,False,,1.555392,4.8927,4.892941,0.246544,0.417641,0.171097,1400,1400,False,0.003482
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,steer_s,False,,1.296498,4.8927,4.892941,-0.173925,-0.009403,0.164522,3363,3363,False,0.003425
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,steer_s,False,,1.713192,4.8927,4.892941,0.427834,0.547405,0.119572,1400,1400,False,0.003605
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,steer_s,False,,0.834306,4.8927,4.892941,0.412296,0.543142,0.130846,1400,1400,False,0.00342
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,steer_s_rand_seed0,True,0,1.555392,4.8927,4.892941,0.246544,0.30052,0.053976,1400,1400,False,0.000734
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,steer_s_rand_seed0,True,0,1.296498,4.8927,4.892941,-0.173925,-0.131187,0.042738,3363,3363,False,0.00064
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed0,True,0,1.713192,4.8927,4.892941,0.427834,0.461817,0.033983,1400,1400,False,0.001024
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,steer_s_rand_seed0,True,0,0.834306,4.8927,4.892941,0.412296,0.43605,0.023754,1400,1400,False,0.001004
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,steer_s_rand_seed1,True,1,1.555392,4.8927,4.892941,0.246544,0.221397,-0.025146,1400,1400,False,0.000416
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,steer_s_rand_seed1,True,1,1.296498,4.8927,4.892941,-0.173925,-0.198004,-0.024078,3363,3363,False,0.000392
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed1,True,1,1.713192,4.8927,4.892941,0.427834,0.424894,-0.002939,1400,1400,False,0.000901
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,steer_s_rand_seed1,True,1,0.834306,4.8927,4.892941,0.412296,0.414959,0.002663,1400,1400,False,0.000821
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,steer_s_rand_seed2,True,2,1.555392,4.8927,4.892941,0.246544,0.199852,-0.046692,1400,1400,False,0.000544
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,steer_s_rand_seed2,True,2,1.296498,4.8927,4.892941,-0.173925,-0.231998,-0.058073,3363,3363,False,0.000606
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,steer_s_rand_seed2,True,2,1.713192,4.8927,4.892941,0.427834,0.334181,-0.093653,1400,1400,False,0.001219
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,steer_s_rand_seed2,True,2,0.834306,4.8927,4.892941,0.412296,0.323629,-0.088667,1400,1400,False,0.001557
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,steer_2s,False,,1.555392,9.7854,9.785883,0.246544,0.585236,0.338692,1400,1400,False,0.014572
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,steer_2s,False,,1.296498,9.7854,9.785883,-0.173925,0.150185,0.32411,3363,1400,True,0.014315
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,steer_2s,False,,1.713192,9.7854,9.785883,0.427834,0.670166,0.242332,1400,1400,False,0.014574
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,steer_2s,False,,0.834306,9.7854,9.785883,0.412296,0.674479,0.262182,1400,1400,False,0.013951
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,1.555392,9.7854,9.785883,0.246544,0.360935,0.114391,1400,1400,False,0.003083
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,1.296498,9.7854,9.785883,-0.173925,-0.081606,0.092319,3363,3363,False,0.002691
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,1.713192,9.7854,9.785883,0.427834,0.497177,0.069344,1400,1400,False,0.003949
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,steer_2s_rand_seed0,True,0,0.834306,9.7854,9.785883,0.412296,0.459856,0.04756,1400,1400,False,0.003855
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,1.555392,9.7854,9.785883,0.246544,0.195957,-0.050587,1400,1400,False,0.001611
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,1.296498,9.7854,9.785883,-0.173925,-0.222013,-0.048088,3363,3363,False,0.001494
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,1.713192,9.7854,9.785883,0.427834,0.421606,-0.006227,1400,1400,False,0.003524
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,steer_2s_rand_seed1,True,1,0.834306,9.7854,9.785883,0.412296,0.414879,0.002583,1400,1400,False,0.003143
+negation_polarity,15008,neg_testB_04_pos,test,test_B_lexical_never,neg_testB_04,positive,20,21, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,1.555392,9.7854,9.785883,0.246544,0.150244,-0.0963,1400,1400,False,0.002235
+negation_polarity,15008,neg_testB_04_neg,test,test_B_lexical_never,neg_testB_04,negative,20,21, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,1.296498,9.7854,9.785883,-0.173925,-0.294306,-0.12038,3363,3363,False,0.00244
+negation_polarity,15008,neg_testB_05_pos,test,test_B_lexical_never,neg_testB_05,positive,23,24, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,1.713192,9.7854,9.785883,0.427834,0.242056,-0.185778,1400,1400,False,0.004673
+negation_polarity,15008,neg_testB_05_neg,test,test_B_lexical_never,neg_testB_05,negative,23,24, No, Yes,1400,3363,steer_2s_rand_seed2,True,2,0.834306,9.7854,9.785883,0.412296,0.234266,-0.17803,1400,1400,False,0.005976
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,baseline,False,,0.0,0.0,0.0,,,,783,783,False,0.0
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,baseline,False,,0.0,0.0,0.0,,,,35935,35935,False,0.0
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,baseline,False,,0.0,0.0,0.0,,,,5389,5389,False,0.0
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,baseline,False,,0.0,0.0,0.0,,,,546,546,False,0.0
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,no_change,False,,0.0,0.0,0.0,,,,783,783,False,0.0
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,no_change,False,,0.0,0.0,0.0,,,,35935,35935,False,0.0
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,no_change,False,,0.0,0.0,0.0,,,,5389,5389,False,0.0
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,no_change,False,,0.0,0.0,0.0,,,,546,546,False,0.0
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,ablation,False,,0.0,-0.0,0.0,,,,783,783,False,0.0
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,ablation,False,,0.0,-0.0,0.0,,,,35935,35935,False,0.0
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,ablation,False,,0.0,-0.0,0.0,,,,5389,5389,False,0.0
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,ablation,False,,0.0,-0.0,0.0,,,,546,546,False,0.0
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_s,False,,0.0,4.8927,4.892941,,,,783,783,False,0.00312
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_s,False,,0.0,4.8927,4.892941,,,,35935,35935,False,0.000981
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_s,False,,0.0,4.8927,4.892941,,,,5389,5389,False,0.0014
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_s,False,,0.0,4.8927,4.892941,,,,546,546,False,0.00808
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,,,,783,783,False,0.001181
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,,,,35935,35935,False,0.001347
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,,,,5389,5389,False,0.001193
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,,,,546,546,False,0.001115
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,,,,783,783,False,0.001432
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,,,,35935,35935,False,0.002166
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,,,,5389,5389,False,0.000924
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,,,,546,546,False,0.003403
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,,,,783,1363,True,0.001351
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,,,,35935,35935,False,0.001225
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,,,,5389,5389,False,0.001244
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,,,,546,546,False,0.001076
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_2s,False,,0.0,9.7854,9.785883,,,,783,1363,True,0.013242
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_2s,False,,0.0,9.7854,9.785883,,,,35935,35935,False,0.003797
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_2s,False,,0.0,9.7854,9.785883,,,,5389,5389,False,0.005116
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_2s,False,,0.0,9.7854,9.785883,,,,546,546,False,0.033139
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,,,,783,1363,True,0.004682
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,,,,35935,35935,False,0.005923
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,,,,5389,5389,False,0.004903
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,,,,546,546,False,0.004378
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,,,,783,783,False,0.005898
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,,,,35935,35935,False,0.009145
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,,,,5389,5389,False,0.003709
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,,,,546,546,False,0.013932
+negation_polarity,15008,negation_polarity_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,,,,783,1363,True,0.005347
+negation_polarity,15008,negation_polarity_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,,,,35935,35935,False,0.005424
+negation_polarity,15008,negation_polarity_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,,,,5389,5389,False,0.004532
+negation_polarity,15008,negation_polarity_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,,,,546,546,False,0.004267
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,baseline,False,,0.41711,0.0,0.0,,,,2568,2568,False,0.0
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,baseline,False,,0.0,0.0,0.0,,,,1660,1660,False,0.0
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,baseline,False,,0.0,0.0,0.0,,,,3641,3641,False,0.0
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,baseline,False,,0.0,0.0,0.0,,,,13042,13042,False,0.0
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,no_change,False,,0.41711,0.0,0.0,,,,2568,2568,False,0.0
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,no_change,False,,0.0,0.0,0.0,,,,1660,1660,False,0.0
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,no_change,False,,0.0,0.0,0.0,,,,3641,3641,False,0.0
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,no_change,False,,0.0,0.0,0.0,,,,13042,13042,False,0.0
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,ablation,False,,0.41711,-0.41711,0.417131,,,,2568,2568,False,9.9e-05
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,ablation,False,,0.0,-0.0,0.0,,,,1660,1660,False,0.0
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,ablation,False,,0.0,-0.0,0.0,,,,3641,3641,False,0.0
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,ablation,False,,0.0,-0.0,0.0,,,,13042,13042,False,0.0
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,ablation_rand_seed0,True,0,0.41711,-0.41711,0.417131,,,,2568,2568,False,9e-06
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,ablation_rand_seed1,True,1,0.41711,-0.41711,0.417131,,,,2568,2568,False,1.2e-05
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,ablation_rand_seed2,True,2,0.41711,-0.41711,0.417131,,,,2568,2568,False,2e-05
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_s,False,,0.41711,4.8927,4.892941,,,,2568,6588,True,0.013535
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_s,False,,0.0,4.8927,4.892941,,,,1660,1660,False,0.001144
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_s,False,,0.0,4.8927,4.892941,,,,3641,3641,False,0.00252
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_s,False,,0.0,4.8927,4.892941,,,,13042,13042,False,0.000753
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_s_rand_seed0,True,0,0.41711,4.8927,4.892941,,,,2568,2568,False,0.001195
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,,,,1660,1660,False,0.00164
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,,,,3641,3641,False,0.00139
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,,,,13042,13042,False,0.001107
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_s_rand_seed1,True,1,0.41711,4.8927,4.892941,,,,2568,2568,False,0.001748
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,,,,1660,1660,False,0.001044
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,,,,3641,3641,False,0.001263
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,,,,13042,13042,False,0.000859
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_s_rand_seed2,True,2,0.41711,4.8927,4.892941,,,,2568,2568,False,0.002739
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,,,,1660,1660,False,0.00134
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,,,,3641,3641,False,0.001465
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,,,,13042,13042,False,0.001001
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_2s,False,,0.41711,9.7854,9.785883,,,,2568,6588,True,0.052254
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_2s,False,,0.0,9.7854,9.785883,,,,1660,1660,False,0.004233
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_2s,False,,0.0,9.7854,9.785883,,,,3641,3641,False,0.009833
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_2s,False,,0.0,9.7854,9.785883,,,,13042,13042,False,0.003139
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_2s_rand_seed0,True,0,0.41711,9.7854,9.785883,,,,2568,2568,False,0.004652
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,,,,1660,1660,False,0.006478
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,,,,3641,3641,False,0.005419
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,,,,13042,13042,False,0.004307
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_2s_rand_seed1,True,1,0.41711,9.7854,9.785883,,,,2568,2568,False,0.007092
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,,,,1660,1660,False,0.004356
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,,,,3641,3641,False,0.00509
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,,,,13042,13042,False,0.003621
+negation_polarity,15008,negation_polarity_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_2s_rand_seed2,True,2,0.41711,9.7854,9.785883,,,,2568,2568,False,0.010479
+negation_polarity,15008,negation_polarity_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,,,,1660,1660,False,0.005537
+negation_polarity,15008,negation_polarity_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,,,,3641,3641,False,0.00559
+negation_polarity,15008,negation_polarity_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,,,,13042,13042,False,0.004063
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,baseline,False,,0.0,0.0,0.0,,,,262,262,False,0.0
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,baseline,False,,0.0,0.0,0.0,,,,318,318,False,0.0
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,no_change,False,,0.0,0.0,0.0,,,,262,262,False,0.0
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,no_change,False,,0.0,0.0,0.0,,,,318,318,False,0.0
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,ablation,False,,0.0,-0.0,0.0,,,,262,262,False,0.0
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,ablation,False,,0.0,-0.0,0.0,,,,318,318,False,0.0
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_s,False,,0.0,4.8927,4.892941,,,,262,262,False,0.001236
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_s,False,,0.0,4.8927,4.892941,,,,318,318,False,0.004651
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,,,,262,262,False,0.001443
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_s_rand_seed0,True,0,0.0,4.8927,4.892941,,,,318,318,False,0.000755
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,,,,262,262,False,0.001572
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_s_rand_seed1,True,1,0.0,4.8927,4.892941,,,,318,318,False,0.000652
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,,,,262,262,False,0.003819
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_s_rand_seed2,True,2,0.0,4.8927,4.892941,,,,318,318,False,0.001167
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_2s,False,,0.0,9.7854,9.785883,,,,262,262,False,0.004341
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_2s,False,,0.0,9.7854,9.785883,,,,318,318,False,0.018847
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,,,,262,262,False,0.005568
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_2s_rand_seed0,True,0,0.0,9.7854,9.785883,,,,318,318,False,0.003059
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,,,,262,262,False,0.006187
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_2s_rand_seed1,True,1,0.0,9.7854,9.785883,,,,318,318,False,0.002593
+negation_polarity,15008,negation_polarity_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,,,,262,262,False,0.01633
+negation_polarity,15008,negation_polarity_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_2s_rand_seed2,True,2,0.0,9.7854,9.785883,,,,318,318,False,0.004377
+past_vs_present,1786,tense_dev_01_pos,dev,dev_tense_cues,tense_dev_01,positive,6,7, was, is,373,318,baseline,False,,4.722138,0.0,0.0,3.647966,3.647966,0.0,286,286,False,0.0
+past_vs_present,1786,tense_dev_01_neg,dev,dev_tense_cues,tense_dev_01,negative,6,7, was, is,373,318,baseline,False,,4.434402,0.0,0.0,-0.924355,-0.924355,0.0,481,481,False,0.0
+past_vs_present,1786,tense_dev_02_pos,dev,dev_tense_cues,tense_dev_02,positive,7,8, was, is,373,318,baseline,False,,0.779336,0.0,0.0,4.576045,4.576045,0.0,287,287,False,0.0
+past_vs_present,1786,tense_dev_02_neg,dev,dev_tense_cues,tense_dev_02,negative,7,8, was, is,373,318,baseline,False,,0.0,0.0,0.0,-0.676877,-0.676877,0.0,287,287,False,0.0
+past_vs_present,1786,tense_dev_03_pos,dev,dev_tense_cues,tense_dev_03,positive,7,8, was, is,373,318,baseline,False,,0.0,0.0,0.0,4.083136,4.083136,0.0,373,373,False,0.0
+past_vs_present,1786,tense_dev_03_neg,dev,dev_tense_cues,tense_dev_03,negative,8,9, was, is,373,318,baseline,False,,0.0,0.0,0.0,-4.028928,-4.028928,0.0,318,318,False,0.0
+past_vs_present,1786,tense_dev_04_pos,dev,dev_tense_cues,tense_dev_04,positive,6,7, was, is,373,318,baseline,False,,1.872441,0.0,0.0,4.563918,4.563918,0.0,373,373,False,0.0
+past_vs_present,1786,tense_dev_04_neg,dev,dev_tense_cues,tense_dev_04,negative,6,7, was, is,373,318,baseline,False,,0.0,0.0,0.0,-3.291719,-3.291719,0.0,318,318,False,0.0
+past_vs_present,1786,tense_dev_05_pos,dev,dev_tense_cues,tense_dev_05,positive,6,7, was, is,373,318,baseline,False,,4.152259,0.0,0.0,2.973884,2.973884,0.0,287,287,False,0.0
+past_vs_present,1786,tense_dev_05_neg,dev,dev_tense_cues,tense_dev_05,negative,6,7, was, is,373,318,baseline,False,,4.046501,0.0,0.0,-0.0288,-0.0288,0.0,287,287,False,0.0
+past_vs_present,1786,tense_dev_06_pos,dev,dev_tense_cues,tense_dev_06,positive,8,9, was, is,373,318,baseline,False,,0.0,0.0,0.0,2.763188,2.763188,0.0,286,286,False,0.0
+past_vs_present,1786,tense_dev_06_neg,dev,dev_tense_cues,tense_dev_06,negative,8,9, was, is,373,318,baseline,False,,0.0,0.0,0.0,-0.455189,-0.455189,0.0,286,286,False,0.0
+past_vs_present,1786,tense_dev_07_pos,dev,dev_tense_cues,tense_dev_07,positive,7,8, was, is,373,318,baseline,False,,1.637149,0.0,0.0,3.620915,3.620915,0.0,373,373,False,0.0
+past_vs_present,1786,tense_dev_07_neg,dev,dev_tense_cues,tense_dev_07,negative,7,8, was, is,373,318,baseline,False,,0.266214,0.0,0.0,-1.565707,-1.565707,0.0,318,318,False,0.0
+past_vs_present,1786,tense_dev_08_pos,dev,dev_tense_cues,tense_dev_08,positive,8,9, was, is,373,318,baseline,False,,0.771332,0.0,0.0,4.654813,4.654813,0.0,373,373,False,0.0
+past_vs_present,1786,tense_dev_08_neg,dev,dev_tense_cues,tense_dev_08,negative,9,10, was, is,373,318,baseline,False,,0.0,0.0,0.0,-2.816601,-2.816601,0.0,318,318,False,0.0
+past_vs_present,1786,tense_dev_09_pos,dev,dev_tense_cues,tense_dev_09,positive,7,8, was, is,373,318,baseline,False,,1.448024,0.0,0.0,4.151681,4.151681,0.0,8278,8278,False,0.0
+past_vs_present,1786,tense_dev_09_neg,dev,dev_tense_cues,tense_dev_09,negative,7,8, was, is,373,318,baseline,False,,1.477484,0.0,0.0,-0.193405,-0.193405,0.0,468,468,False,0.0
+past_vs_present,1786,tense_dev_10_pos,dev,dev_tense_cues,tense_dev_10,positive,7,8, was, is,373,318,baseline,False,,4.32344,0.0,0.0,4.500174,4.500174,0.0,373,373,False,0.0
+past_vs_present,1786,tense_dev_10_neg,dev,dev_tense_cues,tense_dev_10,negative,7,8, was, is,373,318,baseline,False,,2.749958,0.0,0.0,-2.835331,-2.835331,0.0,318,318,False,0.0
+past_vs_present,1786,tense_conf_sem_01,dev,dev_confound,tense_conf_sem_01,positive,8,9, was, is,373,318,baseline,False,,0.0,0.0,0.0,3.816955,3.816955,0.0,1589,1589,False,0.0
+past_vs_present,1786,tense_conf_sem_02,dev,dev_confound,tense_conf_sem_02,positive,9,10, was, is,373,318,baseline,False,,0.0,0.0,0.0,2.920651,2.920651,0.0,373,373,False,0.0
+past_vs_present,1786,tense_conf_sem_03,dev,dev_confound,tense_conf_sem_03,positive,8,9, was, is,373,318,baseline,False,,0.757914,0.0,0.0,1.30137,1.30137,0.0,286,286,False,0.0
+past_vs_present,1786,tense_conf_sem_04,dev,dev_confound,tense_conf_sem_04,positive,7,8, was, is,373,318,baseline,False,,4.48403,0.0,0.0,5.159197,5.159197,0.0,373,373,False,0.0
+past_vs_present,1786,tense_conf_cue_01,dev,dev_confound,tense_conf_cue_01,negative,10,11, was, is,373,318,baseline,False,,0.0,0.0,0.0,-1.032546,-1.032546,0.0,286,286,False,0.0
+past_vs_present,1786,tense_conf_cue_02,dev,dev_confound,tense_conf_cue_02,negative,13,14, was, is,373,318,baseline,False,,0.0,0.0,0.0,-1.611763,-1.611763,0.0,286,286,False,0.0
+past_vs_present,1786,tense_conf_cue_03,dev,dev_confound,tense_conf_cue_03,negative,10,11, was, is,373,318,baseline,False,,1.589162,0.0,0.0,-1.299576,-1.299576,0.0,318,318,False,0.0
+past_vs_present,1786,tense_conf_cue_04,dev,dev_confound,tense_conf_cue_04,negative,8,9, was, is,373,318,baseline,False,,0.46046,0.0,0.0,-1.176229,-1.176229,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,baseline,False,,1.313761,0.0,0.0,3.305033,3.305033,0.0,287,287,False,0.0
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,baseline,False,,1.324586,0.0,0.0,-0.274115,-0.274115,0.0,287,287,False,0.0
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,baseline,False,,0.231951,0.0,0.0,3.367626,3.367626,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,baseline,False,,0.0,0.0,0.0,-1.189418,-1.189418,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,no_change,False,,1.313761,0.0,0.0,3.305033,3.305033,0.0,287,287,False,0.0
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,no_change,False,,1.324586,0.0,0.0,-0.274115,-0.274115,0.0,287,287,False,0.0
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,no_change,False,,0.231951,0.0,0.0,3.367626,3.367626,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,no_change,False,,0.0,0.0,0.0,-1.189418,-1.189418,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,ablation,False,,1.313761,-1.313761,1.313814,3.305033,3.229747,-0.075286,287,287,False,0.000515
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,ablation,False,,1.324586,-1.324586,1.32464,-0.274115,-0.346786,-0.072672,287,287,False,0.000617
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,ablation,False,,0.231951,-0.231951,0.231961,3.367626,3.354967,-0.012659,373,373,False,1.1e-05
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,ablation,False,,0.0,-0.0,0.0,-1.189418,-1.189418,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,ablation_rand_seed0,True,0,1.313761,-1.313761,1.313814,3.305033,3.298317,-0.006716,287,287,False,0.00011
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,ablation_rand_seed0,True,0,1.324586,-1.324586,1.32464,-0.274115,-0.268003,0.006111,287,287,False,0.000106
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,ablation_rand_seed0,True,0,0.231951,-0.231951,0.231961,3.367626,3.369024,0.001398,373,373,False,2e-06
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,ablation_rand_seed1,True,1,1.313761,-1.313761,1.313814,3.305033,3.301527,-0.003506,287,287,False,0.000283
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,ablation_rand_seed1,True,1,1.324586,-1.324586,1.32464,-0.274115,-0.268896,0.005219,287,287,False,0.000249
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,ablation_rand_seed1,True,1,0.231951,-0.231951,0.231961,3.367626,3.36567,-0.001956,373,373,False,3e-06
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,ablation_rand_seed2,True,2,1.313761,-1.313761,1.313814,3.305033,3.333055,0.028022,287,287,False,0.000178
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,ablation_rand_seed2,True,2,1.324586,-1.324586,1.32464,-0.274115,-0.284842,-0.010727,287,287,False,0.000139
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,ablation_rand_seed2,True,2,0.231951,-0.231951,0.231961,3.367626,3.366449,-0.001177,373,373,False,3e-06
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,steer_s,False,,1.313761,7.3898,7.3901,3.305033,3.676266,0.371233,287,287,False,0.013969
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,steer_s,False,,1.324586,7.3898,7.3901,-0.274115,0.159643,0.433758,287,287,False,0.019438
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,steer_s,False,,0.231951,7.3898,7.3901,3.367626,3.732552,0.364925,373,287,True,0.010583
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,steer_s,False,,0.0,7.3898,7.3901,-1.189418,-0.882842,0.306576,318,318,False,0.01239
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,steer_s_rand_seed0,True,0,1.313761,7.3898,7.3901,3.305033,3.257466,-0.047566,287,287,False,0.003476
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,steer_s_rand_seed0,True,0,1.324586,7.3898,7.3901,-0.274115,-0.239483,0.034632,287,287,False,0.003301
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,steer_s_rand_seed0,True,0,0.231951,7.3898,7.3901,3.367626,3.404421,0.036795,373,373,False,0.002154
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,-1.189418,-1.177929,0.011489,318,318,False,0.002681
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,steer_s_rand_seed1,True,1,1.313761,7.3898,7.3901,3.305033,3.267765,-0.037268,287,287,False,0.008292
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,steer_s_rand_seed1,True,1,1.324586,7.3898,7.3901,-0.274115,-0.248144,0.02597,287,287,False,0.007289
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,steer_s_rand_seed1,True,1,0.231951,7.3898,7.3901,3.367626,3.294502,-0.073124,373,373,False,0.002736
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,-1.189418,-1.171897,0.017521,318,318,False,0.002705
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,steer_s_rand_seed2,True,2,1.313761,7.3898,7.3901,3.305033,3.451818,0.146786,287,287,False,0.005527
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,steer_s_rand_seed2,True,2,1.324586,7.3898,7.3901,-0.274115,-0.333678,-0.059564,287,287,False,0.004219
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,steer_s_rand_seed2,True,2,0.231951,7.3898,7.3901,3.367626,3.318882,-0.048744,373,373,False,0.002317
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,-1.189418,-1.338648,-0.14923,318,318,False,0.002719
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,steer_2s,False,,1.313761,14.7796,14.780201,3.305033,3.967173,0.66214,287,287,False,0.049227
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,steer_2s,False,,1.324586,14.7796,14.780201,-0.274115,0.636618,0.910732,287,287,False,0.077567
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,steer_2s,False,,0.231951,14.7796,14.780201,3.367626,4.01568,0.648054,373,287,True,0.041921
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,steer_2s,False,,0.0,14.7796,14.780201,-1.189418,-0.526402,0.663016,318,318,False,0.056001
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,steer_2s_rand_seed0,True,0,1.313761,14.7796,14.780201,3.305033,3.186623,-0.11841,287,287,False,0.014139
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,steer_2s_rand_seed0,True,0,1.324586,14.7796,14.780201,-0.274115,-0.203565,0.07055,287,287,False,0.013197
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,steer_2s_rand_seed0,True,0,0.231951,14.7796,14.780201,3.367626,3.423977,0.056351,373,287,True,0.008532
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,-1.189418,-1.173419,0.015999,318,318,False,0.0108
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,steer_2s_rand_seed1,True,1,1.313761,14.7796,14.780201,3.305033,3.186554,-0.118479,287,287,False,0.030217
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,steer_2s_rand_seed1,True,1,1.324586,14.7796,14.780201,-0.274115,-0.229279,0.044836,287,287,False,0.026845
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,steer_2s_rand_seed1,True,1,0.231951,14.7796,14.780201,3.367626,3.200366,-0.16726,373,373,False,0.010587
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,-1.189418,-1.158685,0.030733,318,318,False,0.010183
+past_vs_present,1786,tense_testA_01_pos,test,test_A_tense_cues,tense_testA_01,positive,6,7, was, is,373,318,steer_2s_rand_seed2,True,2,1.313761,14.7796,14.780201,3.305033,3.571537,0.266504,287,287,False,0.021715
+past_vs_present,1786,tense_testA_01_neg,test,test_A_tense_cues,tense_testA_01,negative,6,7, was, is,373,318,steer_2s_rand_seed2,True,2,1.324586,14.7796,14.780201,-0.274115,-0.393395,-0.119281,287,287,False,0.016492
+past_vs_present,1786,tense_testA_02_pos,test,test_A_tense_cues,tense_testA_02,positive,8,9, was, is,373,318,steer_2s_rand_seed2,True,2,0.231951,14.7796,14.780201,3.367626,3.24975,-0.117876,373,373,False,0.0088
+past_vs_present,1786,tense_testA_02_neg,test,test_A_tense_cues,tense_testA_02,negative,8,9, was, is,373,318,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,-1.189418,-1.485957,-0.296539,318,318,False,0.010383
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,baseline,False,,0.082325,0.0,0.0,3.57845,3.57845,0.0,287,287,False,0.0
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,baseline,False,,0.0,0.0,0.0,-2.626586,-2.626586,0.0,287,287,False,0.0
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,baseline,False,,3.144819,0.0,0.0,2.950665,2.950665,0.0,286,286,False,0.0
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,baseline,False,,3.216645,0.0,0.0,-0.02651,-0.02651,0.0,286,286,False,0.0
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,no_change,False,,0.082325,0.0,0.0,3.57845,3.57845,0.0,287,287,False,0.0
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,no_change,False,,0.0,0.0,0.0,-2.626586,-2.626586,0.0,287,287,False,0.0
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,no_change,False,,3.144819,0.0,0.0,2.950665,2.950665,0.0,286,286,False,0.0
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,no_change,False,,3.216645,0.0,0.0,-0.02651,-0.02651,0.0,286,286,False,0.0
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,ablation,False,,0.082325,-0.082325,0.082328,3.57845,3.573883,-0.004567,287,287,False,1e-06
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,ablation,False,,0.0,-0.0,0.0,-2.626586,-2.626586,0.0,287,287,False,0.0
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,ablation,False,,3.144819,-3.144819,3.144947,2.950665,2.757852,-0.192814,286,286,False,0.001655
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,ablation,False,,3.216645,-3.216645,3.216776,-0.02651,-0.175845,-0.149335,286,286,False,0.001993
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,ablation_rand_seed0,True,0,0.082325,-0.082325,0.082328,3.57845,3.578521,7.1e-05,287,287,False,0.0
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,ablation_rand_seed0,True,0,3.144819,-3.144819,3.144947,2.950665,2.945665,-0.005,286,286,False,0.0003
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,ablation_rand_seed0,True,0,3.216645,-3.216645,3.216776,-0.02651,-0.009966,0.016544,286,286,False,0.000287
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,ablation_rand_seed1,True,1,0.082325,-0.082325,0.082328,3.57845,3.579254,0.000804,287,287,False,0.0
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,ablation_rand_seed1,True,1,3.144819,-3.144819,3.144947,2.950665,2.902148,-0.048517,286,286,False,0.000721
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,ablation_rand_seed1,True,1,3.216645,-3.216645,3.216776,-0.02651,-0.036811,-0.010301,286,286,False,0.000742
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,ablation_rand_seed2,True,2,0.082325,-0.082325,0.082328,3.57845,3.57799,-0.000461,287,287,False,0.0
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,ablation_rand_seed2,True,2,3.144819,-3.144819,3.144947,2.950665,2.979879,0.029214,286,286,False,0.000371
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,ablation_rand_seed2,True,2,3.216645,-3.216645,3.216776,-0.02651,-0.048582,-0.022072,286,286,False,0.000351
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,steer_s,False,,0.082325,7.3898,7.3901,3.57845,3.942537,0.364087,287,287,False,0.005957
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,steer_s,False,,0.0,7.3898,7.3901,-2.626586,-2.447725,0.178861,287,287,False,0.002753
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,steer_s,False,,3.144819,7.3898,7.3901,2.950665,3.329578,0.378913,286,286,False,0.008174
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,steer_s,False,,3.216645,7.3898,7.3901,-0.02651,0.337173,0.363684,286,286,False,0.010849
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,steer_s_rand_seed0,True,0,0.082325,7.3898,7.3901,3.57845,3.57022,-0.00823,287,287,False,0.00314
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,-2.626586,-2.552496,0.07409,287,287,False,0.003097
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,steer_s_rand_seed0,True,0,3.144819,7.3898,7.3901,2.950665,2.934386,-0.016279,286,286,False,0.001613
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,steer_s_rand_seed0,True,0,3.216645,7.3898,7.3901,-0.02651,0.011723,0.038233,286,286,False,0.001488
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,steer_s_rand_seed1,True,1,0.082325,7.3898,7.3901,3.57845,3.626768,0.048318,287,287,False,0.006244
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,-2.626586,-2.584079,0.042507,287,287,False,0.006787
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,steer_s_rand_seed1,True,1,3.144819,7.3898,7.3901,2.950665,2.828805,-0.121861,286,286,False,0.004019
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,steer_s_rand_seed1,True,1,3.216645,7.3898,7.3901,-0.02651,-0.052049,-0.025538,286,286,False,0.003979
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,steer_s_rand_seed2,True,2,0.082325,7.3898,7.3901,3.57845,3.520807,-0.057643,287,287,False,0.00282
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,-2.626586,-2.894106,-0.26752,287,287,False,0.00378
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,steer_s_rand_seed2,True,2,3.144819,7.3898,7.3901,2.950665,3.015103,0.064438,286,286,False,0.002086
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,steer_s_rand_seed2,True,2,3.216645,7.3898,7.3901,-0.02651,-0.075963,-0.049453,286,286,False,0.001832
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,steer_2s,False,,0.082325,14.7796,14.780201,3.57845,4.219959,0.641509,287,287,False,0.025491
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,steer_2s,False,,0.0,14.7796,14.780201,-2.626586,-2.178157,0.448429,287,287,False,0.012044
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,steer_2s,False,,3.144819,14.7796,14.780201,2.950665,3.608343,0.657678,286,286,False,0.029886
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,steer_2s,False,,3.216645,14.7796,14.780201,-0.02651,0.716868,0.743379,286,286,False,0.042601
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,steer_2s_rand_seed0,True,0,0.082325,14.7796,14.780201,3.57845,3.534816,-0.043634,287,287,False,0.012469
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,-2.626586,-2.461394,0.165192,287,287,False,0.011974
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,steer_2s_rand_seed0,True,0,3.144819,14.7796,14.780201,2.950665,2.902426,-0.04824,286,286,False,0.006214
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,steer_2s_rand_seed0,True,0,3.216645,14.7796,14.780201,-0.02651,0.050263,0.076774,286,286,False,0.005824
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,steer_2s_rand_seed1,True,1,0.082325,14.7796,14.780201,3.57845,3.624001,0.04555,287,287,False,0.023053
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,-2.626586,-2.512909,0.113677,287,287,False,0.025697
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,steer_2s_rand_seed1,True,1,3.144819,14.7796,14.780201,2.950665,2.679997,-0.270668,286,286,False,0.01635
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,steer_2s_rand_seed1,True,1,3.216645,14.7796,14.780201,-0.02651,-0.08437,-0.057859,286,286,False,0.016316
+past_vs_present,1786,tense_testA_03_pos,test,test_A_tense_cues,tense_testA_03,positive,8,9, was, is,373,318,steer_2s_rand_seed2,True,2,0.082325,14.7796,14.780201,3.57845,3.435771,-0.142679,287,287,False,0.011125
+past_vs_present,1786,tense_testA_03_neg,test,test_A_tense_cues,tense_testA_03,negative,9,10, was, is,373,318,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,-2.626586,-3.132629,-0.506043,287,287,False,0.014688
+past_vs_present,1786,tense_testA_04_pos,test,test_A_tense_cues,tense_testA_04,positive,8,9, was, is,373,318,steer_2s_rand_seed2,True,2,3.144819,14.7796,14.780201,2.950665,3.066449,0.115784,286,286,False,0.008693
+past_vs_present,1786,tense_testA_04_neg,test,test_A_tense_cues,tense_testA_04,negative,8,9, was, is,373,318,steer_2s_rand_seed2,True,2,3.216645,14.7796,14.780201,-0.02651,-0.12154,-0.09503,286,286,False,0.007404
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,baseline,False,,0.0,0.0,0.0,4.638106,4.638106,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,baseline,False,,0.0,0.0,0.0,-3.083673,-3.083673,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,baseline,False,,2.599802,0.0,0.0,4.773991,4.773991,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,baseline,False,,0.0,0.0,0.0,-3.798624,-3.798624,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,no_change,False,,0.0,0.0,0.0,4.638106,4.638106,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,no_change,False,,0.0,0.0,0.0,-3.083673,-3.083673,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,no_change,False,,2.599802,0.0,0.0,4.773991,4.773991,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,no_change,False,,0.0,0.0,0.0,-3.798624,-3.798624,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,ablation,False,,0.0,-0.0,0.0,4.638106,4.638106,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,ablation,False,,0.0,-0.0,0.0,-3.083673,-3.083673,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,ablation,False,,2.599802,-2.599802,2.599909,4.773991,4.705223,-0.068768,373,373,False,0.000912
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,ablation,False,,0.0,-0.0,0.0,-3.798624,-3.798624,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,ablation_rand_seed0,True,0,2.599802,-2.599802,2.599909,4.773991,4.766975,-0.007015,373,373,False,0.000253
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,ablation_rand_seed1,True,1,2.599802,-2.599802,2.599909,4.773991,4.777472,0.003482,373,373,False,0.00042
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,ablation_rand_seed2,True,2,2.599802,-2.599802,2.599909,4.773991,4.769108,-0.004883,373,373,False,0.000327
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,steer_s,False,,0.0,7.3898,7.3901,4.638106,4.888745,0.250639,373,373,False,0.003875
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,steer_s,False,,0.0,7.3898,7.3901,-3.083673,-2.985872,0.097801,318,318,False,0.00339
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,steer_s,False,,2.599802,7.3898,7.3901,4.773991,4.918673,0.144682,373,373,False,0.006233
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,steer_s,False,,0.0,7.3898,7.3901,-3.798624,-3.707531,0.091093,318,318,False,0.004149
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,4.638106,4.642241,0.004134,373,373,False,0.003502
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,-3.083673,-2.97188,0.111794,318,318,False,0.004343
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,steer_s_rand_seed0,True,0,2.599802,7.3898,7.3901,4.773991,4.747187,-0.026804,373,373,False,0.002115
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,-3.798624,-3.76947,0.029154,318,318,False,0.002709
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,4.638106,4.665855,0.027749,373,373,False,0.004589
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,-3.083673,-3.054523,0.02915,318,318,False,0.003588
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,steer_s_rand_seed1,True,1,2.599802,7.3898,7.3901,4.773991,4.777439,0.003448,373,373,False,0.003318
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,-3.798624,-3.733181,0.065443,318,318,False,0.002041
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,4.638106,4.626646,-0.01146,373,373,False,0.00293
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,-3.083673,-3.27755,-0.193876,318,318,False,0.003515
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,steer_s_rand_seed2,True,2,2.599802,7.3898,7.3901,4.773991,4.752481,-0.02151,373,373,False,0.002526
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,-3.798624,-3.96488,-0.166256,318,318,False,0.003218
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,steer_2s,False,,0.0,14.7796,14.780201,4.638106,5.076226,0.43812,373,373,False,0.015802
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,steer_2s,False,,0.0,14.7796,14.780201,-3.083673,-2.813946,0.269728,318,318,False,0.013006
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,steer_2s,False,,2.599802,14.7796,14.780201,4.773991,5.007751,0.233761,373,373,False,0.022786
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,steer_2s,False,,0.0,14.7796,14.780201,-3.798624,-3.566917,0.231707,318,318,False,0.01544
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,4.638106,4.62908,-0.009027,373,373,False,0.013961
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,-3.083673,-2.841166,0.242508,318,318,False,0.017531
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,steer_2s_rand_seed0,True,0,2.599802,14.7796,14.780201,4.773991,4.69919,-0.0748,373,373,False,0.008994
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,-3.798624,-3.729282,0.069342,318,318,False,0.011073
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,4.638106,4.660906,0.022799,373,373,False,0.016242
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,-3.083673,-2.993968,0.089705,318,318,False,0.012684
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,steer_2s_rand_seed1,True,1,2.599802,14.7796,14.780201,4.773991,4.758537,-0.015453,373,373,False,0.012716
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,-3.798624,-3.651926,0.146698,318,318,False,0.007969
+past_vs_present,1786,tense_testA_05_pos,test,test_A_tense_cues,tense_testA_05,positive,10,11, was, is,373,318,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,4.638106,4.606269,-0.031837,373,373,False,0.011293
+past_vs_present,1786,tense_testA_05_neg,test,test_A_tense_cues,tense_testA_05,negative,10,11, was, is,373,318,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,-3.083673,-3.449133,-0.365459,318,318,False,0.013179
+past_vs_present,1786,tense_testB_01_pos,test,test_B_historical_irregular,tense_testB_01,positive,12,13, was, is,373,318,steer_2s_rand_seed2,True,2,2.599802,14.7796,14.780201,4.773991,4.707429,-0.066562,373,373,False,0.009476
+past_vs_present,1786,tense_testB_01_neg,test,test_B_historical_irregular,tense_testB_01,negative,11,12, was, is,373,318,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,-3.798624,-4.116243,-0.317619,318,318,False,0.012651
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,baseline,False,,2.017614,0.0,0.0,4.021004,4.021004,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,baseline,False,,0.551142,0.0,0.0,-4.54265,-4.54265,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,baseline,False,,5.321729,0.0,0.0,4.705806,4.705806,0.0,286,286,False,0.0
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,baseline,False,,2.640957,0.0,0.0,-3.743276,-3.743276,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,no_change,False,,2.017614,0.0,0.0,4.021004,4.021004,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,no_change,False,,0.551142,0.0,0.0,-4.54265,-4.54265,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,no_change,False,,5.321729,0.0,0.0,4.705806,4.705806,0.0,286,286,False,0.0
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,no_change,False,,2.640957,0.0,0.0,-3.743276,-3.743276,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,ablation,False,,2.017614,-2.017614,2.017696,4.021004,3.906163,-0.114841,373,373,False,0.001799
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,ablation,False,,0.551142,-0.551142,0.551165,-4.54265,-4.54401,-0.00136,318,318,False,8.6e-05
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,ablation,False,,5.321729,-5.321729,5.321945,4.705806,4.549237,-0.156569,286,286,False,0.002122
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,ablation,False,,2.640957,-2.640957,2.641065,-3.743276,-3.784837,-0.041561,318,318,False,0.000459
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,ablation_rand_seed0,True,0,2.017614,-2.017614,2.017696,4.021004,4.016779,-0.004225,373,373,False,0.000372
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,ablation_rand_seed0,True,0,0.551142,-0.551142,0.551165,-4.54265,-4.541464,0.001186,318,318,False,1.6e-05
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,ablation_rand_seed0,True,0,5.321729,-5.321729,5.321945,4.705806,4.65196,-0.053845,286,286,False,0.002236
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,ablation_rand_seed0,True,0,2.640957,-2.640957,2.641065,-3.743276,-3.723522,0.019753,318,286,True,0.000524
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,ablation_rand_seed1,True,1,2.017614,-2.017614,2.017696,4.021004,4.019183,-0.001821,373,373,False,0.00042
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,ablation_rand_seed1,True,1,0.551142,-0.551142,0.551165,-4.54265,-4.539646,0.003004,318,318,False,2.6e-05
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,ablation_rand_seed1,True,1,5.321729,-5.321729,5.321945,4.705806,4.723433,0.017627,286,286,False,0.001474
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,ablation_rand_seed1,True,1,2.640957,-2.640957,2.641065,-3.743276,-3.742039,0.001237,318,318,False,0.00051
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,ablation_rand_seed2,True,2,2.017614,-2.017614,2.017696,4.021004,4.035457,0.014453,373,373,False,0.00067
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,ablation_rand_seed2,True,2,0.551142,-0.551142,0.551165,-4.54265,-4.551998,-0.009348,318,318,False,3.3e-05
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,ablation_rand_seed2,True,2,5.321729,-5.321729,5.321945,4.705806,4.659239,-0.046567,286,286,False,0.001684
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,ablation_rand_seed2,True,2,2.640957,-2.640957,2.641065,-3.743276,-3.824106,-0.080831,318,318,False,0.000684
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,steer_s,False,,2.017614,7.3898,7.3901,4.021004,4.361372,0.340368,373,373,False,0.021057
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,steer_s,False,,0.551142,7.3898,7.3901,-4.54265,-4.48754,0.05511,318,318,False,0.013748
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,steer_s,False,,5.321729,7.3898,7.3901,4.705806,4.853717,0.147911,286,286,False,0.004433
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,steer_s,False,,2.640957,7.3898,7.3901,-3.743276,-3.552048,0.191228,318,286,True,0.003158
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,steer_s_rand_seed0,True,0,2.017614,7.3898,7.3901,4.021004,4.000915,-0.020089,373,373,False,0.004855
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,steer_s_rand_seed0,True,0,0.551142,7.3898,7.3901,-4.54265,-4.522766,0.019884,318,318,False,0.002828
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,steer_s_rand_seed0,True,0,5.321729,7.3898,7.3901,4.705806,4.628745,-0.077061,286,286,False,0.004287
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,steer_s_rand_seed0,True,0,2.640957,7.3898,7.3901,-3.743276,-3.684816,0.058459,318,286,True,0.004129
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,steer_s_rand_seed1,True,1,2.017614,7.3898,7.3901,4.021004,4.005515,-0.015489,373,373,False,0.005606
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,steer_s_rand_seed1,True,1,0.551142,7.3898,7.3901,-4.54265,-4.495286,0.047364,318,318,False,0.004379
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,steer_s_rand_seed1,True,1,5.321729,7.3898,7.3901,4.705806,4.728225,0.022419,286,286,False,0.002908
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,steer_s_rand_seed1,True,1,2.640957,7.3898,7.3901,-3.743276,-3.731803,0.011473,318,318,False,0.003948
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,steer_s_rand_seed2,True,2,2.017614,7.3898,7.3901,4.021004,4.068354,0.04735,373,373,False,0.008491
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,steer_s_rand_seed2,True,2,0.551142,7.3898,7.3901,-4.54265,-4.660471,-0.117821,318,318,False,0.005625
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,steer_s_rand_seed2,True,2,5.321729,7.3898,7.3901,4.705806,4.639735,-0.066071,286,286,False,0.003263
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,steer_s_rand_seed2,True,2,2.640957,7.3898,7.3901,-3.743276,-3.963305,-0.220029,318,318,False,0.005318
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,steer_2s,False,,2.017614,14.7796,14.780201,4.021004,4.618892,0.597888,373,373,False,0.079089
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,steer_2s,False,,0.551142,14.7796,14.780201,-4.54265,-4.371777,0.170874,318,318,False,0.049873
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,steer_2s,False,,5.321729,14.7796,14.780201,4.705806,4.947893,0.242087,286,286,False,0.018721
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,steer_2s,False,,2.640957,14.7796,14.780201,-3.743276,-3.248806,0.49447,318,286,True,0.012563
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,steer_2s_rand_seed0,True,0,2.017614,14.7796,14.780201,4.021004,3.969066,-0.051938,373,373,False,0.018696
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,steer_2s_rand_seed0,True,0,0.551142,14.7796,14.780201,-4.54265,-4.495203,0.047447,318,318,False,0.011396
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,steer_2s_rand_seed0,True,0,5.321729,14.7796,14.780201,4.705806,4.536381,-0.169425,286,286,False,0.016761
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,steer_2s_rand_seed0,True,0,2.640957,14.7796,14.780201,-3.743276,-3.614926,0.128349,318,286,True,0.016659
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,steer_2s_rand_seed1,True,1,2.017614,14.7796,14.780201,4.021004,3.964481,-0.056522,373,373,False,0.022128
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,steer_2s_rand_seed1,True,1,0.551142,14.7796,14.780201,-4.54265,-4.432982,0.109668,318,318,False,0.016454
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,steer_2s_rand_seed1,True,1,5.321729,14.7796,14.780201,4.705806,4.734628,0.028822,286,286,False,0.012632
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,steer_2s_rand_seed1,True,1,2.640957,14.7796,14.780201,-3.743276,-3.696104,0.047172,318,318,False,0.015545
+past_vs_present,1786,tense_testB_02_pos,test,test_B_historical_irregular,tense_testB_02,positive,15,16, was, is,373,318,steer_2s_rand_seed2,True,2,2.017614,14.7796,14.780201,4.021004,4.096294,0.075291,373,373,False,0.031223
+past_vs_present,1786,tense_testB_02_neg,test,test_B_historical_irregular,tense_testB_02,negative,12,13, was, is,373,318,steer_2s_rand_seed2,True,2,0.551142,14.7796,14.780201,-4.54265,-4.763187,-0.220537,318,318,False,0.021307
+past_vs_present,1786,tense_testB_03_pos,test,test_B_historical_irregular,tense_testB_03,positive,14,15, was, is,373,318,steer_2s_rand_seed2,True,2,5.321729,14.7796,14.780201,4.705806,4.563397,-0.142408,286,286,False,0.013259
+past_vs_present,1786,tense_testB_03_neg,test,test_B_historical_irregular,tense_testB_03,negative,15,16, was, is,373,318,steer_2s_rand_seed2,True,2,2.640957,14.7796,14.780201,-3.743276,-4.165511,-0.422235,318,318,False,0.021096
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,baseline,False,,0.175706,0.0,0.0,3.915374,3.915374,0.0,82,82,False,0.0
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,baseline,False,,0.0,0.0,0.0,-4.095879,-4.095879,0.0,9413,9413,False,0.0
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,baseline,False,,2.683552,0.0,0.0,4.590844,4.590844,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,baseline,False,,0.0,0.0,0.0,-4.457396,-4.457396,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,no_change,False,,0.175706,0.0,0.0,3.915374,3.915374,0.0,82,82,False,0.0
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,no_change,False,,0.0,0.0,0.0,-4.095879,-4.095879,0.0,9413,9413,False,0.0
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,no_change,False,,2.683552,0.0,0.0,4.590844,4.590844,0.0,373,373,False,0.0
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,no_change,False,,0.0,0.0,0.0,-4.457396,-4.457396,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,ablation,False,,0.175706,-0.175706,0.175714,3.915374,3.909415,-0.005959,82,82,False,5e-06
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,ablation,False,,0.0,-0.0,0.0,-4.095879,-4.095879,0.0,9413,9413,False,0.0
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,ablation,False,,2.683552,-2.683552,2.683662,4.590844,4.531127,-0.059717,373,373,False,0.001316
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,ablation,False,,0.0,-0.0,0.0,-4.457396,-4.457396,0.0,318,318,False,0.0
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,ablation_rand_seed0,True,0,0.175706,-0.175706,0.175714,3.915374,3.916443,0.001069,82,82,False,5e-06
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,ablation_rand_seed0,True,0,2.683552,-2.683552,2.683662,4.590844,4.593349,0.002505,373,373,False,0.000409
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,ablation_rand_seed1,True,1,0.175706,-0.175706,0.175714,3.915374,3.917992,0.002618,82,82,False,7e-06
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,ablation_rand_seed1,True,1,2.683552,-2.683552,2.683662,4.590844,4.587068,-0.003777,373,373,False,0.000508
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,ablation_rand_seed2,True,2,0.175706,-0.175706,0.175714,3.915374,3.916057,0.000683,82,82,False,5e-06
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,ablation_rand_seed2,True,2,2.683552,-2.683552,2.683662,4.590844,4.584939,-0.005905,373,373,False,0.000492
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,steer_s,False,,0.175706,7.3898,7.3901,3.915374,4.125002,0.209628,82,82,False,0.008772
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,steer_s,False,,0.0,7.3898,7.3901,-4.095879,-3.964396,0.131483,9413,9413,False,0.005854
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,steer_s,False,,2.683552,7.3898,7.3901,4.590844,4.735947,0.145103,373,373,False,0.009673
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,steer_s,False,,0.0,7.3898,7.3901,-4.457396,-4.412621,0.044774,318,318,False,0.005306
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,steer_s_rand_seed0,True,0,0.175706,7.3898,7.3901,3.915374,3.947575,0.032201,82,12135,True,0.007396
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,-4.095879,-4.028087,0.067792,9413,9413,False,0.005713
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,steer_s_rand_seed0,True,0,2.683552,7.3898,7.3901,4.590844,4.596178,0.005334,373,373,False,0.003129
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,-4.457396,-4.37486,0.082536,318,318,False,0.003221
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,steer_s_rand_seed1,True,1,0.175706,7.3898,7.3901,3.915374,4.011278,0.095904,82,82,False,0.01345
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,-4.095879,-4.127083,-0.031204,9413,9413,False,0.011694
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,steer_s_rand_seed1,True,1,2.683552,7.3898,7.3901,4.590844,4.577577,-0.013268,373,373,False,0.003881
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,-4.457396,-4.458951,-0.001555,318,318,False,0.002876
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,steer_s_rand_seed2,True,2,0.175706,7.3898,7.3901,3.915374,3.932003,0.016629,82,82,False,0.009107
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,-4.095879,-4.281432,-0.185554,9413,9413,False,0.005245
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,steer_s_rand_seed2,True,2,2.683552,7.3898,7.3901,4.590844,4.571303,-0.019541,373,373,False,0.003574
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,-4.457396,-4.640626,-0.18323,318,318,False,0.003016
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,steer_2s,False,,0.175706,14.7796,14.780201,3.915374,4.288342,0.372969,82,12135,True,0.033927
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,steer_2s,False,,0.0,14.7796,14.780201,-4.095879,-3.696684,0.399195,9413,9413,False,0.022121
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,steer_2s,False,,2.683552,14.7796,14.780201,4.590844,4.872567,0.281723,373,373,False,0.037983
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,steer_2s,False,,0.0,14.7796,14.780201,-4.457396,-4.327767,0.129628,318,318,False,0.020082
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,steer_2s_rand_seed0,True,0,0.175706,14.7796,14.780201,3.915374,3.956468,0.041094,82,12135,True,0.027817
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,-4.095879,-3.949723,0.146155,9413,9413,False,0.021086
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,steer_2s_rand_seed0,True,0,2.683552,14.7796,14.780201,4.590844,4.595352,0.004508,373,373,False,0.012759
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,-4.457396,-4.286534,0.170861,318,318,False,0.013089
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,steer_2s_rand_seed1,True,1,0.175706,14.7796,14.780201,3.915374,4.073808,0.158434,82,82,False,0.054767
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,-4.095879,-4.141179,-0.0453,9413,3420,True,0.047917
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,steer_2s_rand_seed1,True,1,2.683552,14.7796,14.780201,4.590844,4.555002,-0.035842,373,373,False,0.015721
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,-4.457396,-4.449163,0.008232,318,318,False,0.010839
+past_vs_present,1786,tense_testB_04_pos,test,test_B_historical_irregular,tense_testB_04,positive,17,18, was, is,373,318,steer_2s_rand_seed2,True,2,0.175706,14.7796,14.780201,3.915374,3.921824,0.00645,82,82,False,0.040567
+past_vs_present,1786,tense_testB_04_neg,test,test_B_historical_irregular,tense_testB_04,negative,14,15, was, is,373,318,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,-4.095879,-4.446486,-0.350608,9413,9413,False,0.021925
+past_vs_present,1786,tense_testB_05_pos,test,test_B_historical_irregular,tense_testB_05,positive,14,15, was, is,373,318,steer_2s_rand_seed2,True,2,2.683552,14.7796,14.780201,4.590844,4.539993,-0.050851,373,373,False,0.013475
+past_vs_present,1786,tense_testB_05_neg,test,test_B_historical_irregular,tense_testB_05,negative,13,14, was, is,373,318,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,-4.457396,-4.807691,-0.350295,318,318,False,0.011544
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,baseline,False,,0.0,0.0,0.0,,,,783,783,False,0.0
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,baseline,False,,0.0,0.0,0.0,,,,35935,35935,False,0.0
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,baseline,False,,0.0,0.0,0.0,,,,5389,5389,False,0.0
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,baseline,False,,0.0,0.0,0.0,,,,546,546,False,0.0
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,no_change,False,,0.0,0.0,0.0,,,,783,783,False,0.0
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,no_change,False,,0.0,0.0,0.0,,,,35935,35935,False,0.0
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,no_change,False,,0.0,0.0,0.0,,,,5389,5389,False,0.0
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,no_change,False,,0.0,0.0,0.0,,,,546,546,False,0.0
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,ablation,False,,0.0,-0.0,0.0,,,,783,783,False,0.0
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,ablation,False,,0.0,-0.0,0.0,,,,35935,35935,False,0.0
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,ablation,False,,0.0,-0.0,0.0,,,,5389,5389,False,0.0
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,ablation,False,,0.0,-0.0,0.0,,,,546,546,False,0.0
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,783,783,False,0.009372
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,35935,35935,False,0.002192
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,5389,5389,False,0.002307
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,546,546,False,0.004286
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,783,783,False,0.002683
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,35935,35935,False,0.00323
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,5389,5389,False,0.002757
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,546,546,False,0.002517
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,783,783,False,0.003316
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,35935,35935,False,0.005083
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,5389,5389,False,0.002108
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,546,546,False,0.007865
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,783,1363,True,0.003066
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,35935,35935,False,0.002944
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,5389,5389,False,0.002702
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,546,546,False,0.002444
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,783,900,True,0.037037
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,35935,35935,False,0.008157
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,5389,5389,False,0.011623
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,546,546,False,0.017272
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,783,1363,True,0.010542
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,35935,35935,False,0.014693
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,5389,5389,False,0.011552
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,546,546,False,0.009875
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,783,783,False,0.013849
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,35935,35935,False,0.021933
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,5389,5389,False,0.008615
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,546,546,False,0.032249
+past_vs_present,1786,past_vs_present_unrel_01,unrelated,unrelated,unrel_01,unrelated,6,7,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,783,1363,True,0.012038
+past_vs_present,1786,past_vs_present_unrel_02,unrelated,unrelated,unrel_02,unrelated,6,7,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,35935,35935,False,0.013664
+past_vs_present,1786,past_vs_present_unrel_03,unrelated,unrelated,unrel_03,unrelated,6,7,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,5389,5389,False,0.009482
+past_vs_present,1786,past_vs_present_unrel_04,unrelated,unrelated,unrel_04,unrelated,8,9,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,546,546,False,0.00964
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,baseline,False,,0.0,0.0,0.0,,,,2568,2568,False,0.0
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,baseline,False,,0.0,0.0,0.0,,,,1660,1660,False,0.0
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,baseline,False,,0.0,0.0,0.0,,,,3641,3641,False,0.0
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,baseline,False,,0.0,0.0,0.0,,,,13042,13042,False,0.0
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,no_change,False,,0.0,0.0,0.0,,,,2568,2568,False,0.0
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,no_change,False,,0.0,0.0,0.0,,,,1660,1660,False,0.0
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,no_change,False,,0.0,0.0,0.0,,,,3641,3641,False,0.0
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,no_change,False,,0.0,0.0,0.0,,,,13042,13042,False,0.0
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,ablation,False,,0.0,-0.0,0.0,,,,2568,2568,False,0.0
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,ablation,False,,0.0,-0.0,0.0,,,,1660,1660,False,0.0
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,ablation,False,,0.0,-0.0,0.0,,,,3641,3641,False,0.0
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,ablation,False,,0.0,-0.0,0.0,,,,13042,13042,False,0.0
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,2568,2568,False,0.002263
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,1660,1660,False,0.001542
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,3641,3641,False,0.004416
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,13042,13042,False,0.001932
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,2568,2568,False,0.002688
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,1660,1660,False,0.003717
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,3641,3641,False,0.00313
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,13042,13042,False,0.00249
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,2568,2568,False,0.004016
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,1660,1660,False,0.00243
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,3641,3641,False,0.002891
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,13042,13042,False,0.002012
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,2568,2568,False,0.006108
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,1660,1660,False,0.003108
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,3641,3641,False,0.00326
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,13042,13042,False,0.0023
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,2568,2568,False,0.009732
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,1660,1660,False,0.005833
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,3641,3641,False,0.020365
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,13042,13042,False,0.007375
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,2568,2568,False,0.010337
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,1660,1660,False,0.01458
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,3641,3641,False,0.01203
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,13042,13042,False,0.00955
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,2568,2568,False,0.016434
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,1660,1660,False,0.010481
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,3641,3641,False,0.011745
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,13042,13042,False,0.008713
+past_vs_present,1786,past_vs_present_unrel_05,unrelated,unrelated,unrel_05,unrelated,9,10,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,2568,2568,False,0.022861
+past_vs_present,1786,past_vs_present_unrel_06,unrelated,unrelated,unrel_06,unrelated,10,11,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,1660,1660,False,0.013048
+past_vs_present,1786,past_vs_present_unrel_07,unrelated,unrelated,unrel_07,unrelated,8,9,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,3641,3641,False,0.012243
+past_vs_present,1786,past_vs_present_unrel_08,unrelated,unrelated,unrel_08,unrelated,9,10,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,13042,13042,False,0.009434
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,baseline,False,,0.0,0.0,0.0,,,,262,262,False,0.0
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,baseline,False,,0.0,0.0,0.0,,,,318,318,False,0.0
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,no_change,False,,0.0,0.0,0.0,,,,262,262,False,0.0
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,no_change,False,,0.0,0.0,0.0,,,,318,318,False,0.0
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,ablation,False,,0.0,-0.0,0.0,,,,262,262,False,0.0
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,ablation,False,,0.0,-0.0,0.0,,,,318,318,False,0.0
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,262,262,False,0.001917
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_s,False,,0.0,7.3898,7.3901,,,,318,318,False,0.005682
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,262,262,False,0.003228
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_s_rand_seed0,True,0,0.0,7.3898,7.3901,,,,318,318,False,0.001733
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,262,262,False,0.003554
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_s_rand_seed1,True,1,0.0,7.3898,7.3901,,,,318,318,False,0.001481
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,262,262,False,0.009025
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_s_rand_seed2,True,2,0.0,7.3898,7.3901,,,,318,318,False,0.002573
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,262,262,False,0.006478
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_2s,False,,0.0,14.7796,14.780201,,,,318,318,False,0.022711
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,262,5478,True,0.012364
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_2s_rand_seed0,True,0,0.0,14.7796,14.780201,,,,318,318,False,0.007096
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,262,262,False,0.013951
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_2s_rand_seed1,True,1,0.0,14.7796,14.780201,,,,318,318,False,0.00592
+past_vs_present,1786,past_vs_present_unrel_09,unrelated,unrelated,unrel_09,unrelated,7,8,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,262,262,False,0.03952
+past_vs_present,1786,past_vs_present_unrel_10,unrelated,unrelated,unrel_10,unrelated,10,11,,,,,steer_2s_rand_seed2,True,2,0.0,14.7796,14.780201,,,,318,318,False,0.009423
